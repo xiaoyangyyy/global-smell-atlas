@@ -1,0 +1,57 @@
+﻿column,parquet_type,name_en,interpretation_en
+record_id,string,Record key,"Unique within this release. Join sources, context and credits by this value. Source corrections and obfuscated coordinates can change hashes across releases. Do not use it as a person or business identifier."
+source_id,string,Source key,Join to the source register in sources.csv. A single key can include several markets or files. Counts from different channels cannot directly estimate odor incidence.
+observation_type,string,Record type,"Citizen report, site patrol, consumer review, government request or case, community photo caption or map note, nature observation or published account. Specimen annotations are supplemental."
+country,string,Country or area code,Two-letter geographic code from the input or a spatial match. Includes XK. Null if unknown. See regions.csv. Preserve NA for Namibia.
+city,string,City or market label,"A city, district, destination or nearby name. A market may cross municipalities. Missing for country-only evidence."
+area,string,Local area or market key,"Can identify a market, jurisdiction, named place, monitoring station or documentary location. Interpret within source_id."
+location_basis,string,Meaning of the location,"The mapped object may be a listing, photo subject, reported location, rounded or displaced point or administrative center. See location_basis.csv. The emission point is generally unknown."
+latitude,double,Latitude,WGS 84 decimal degrees. Rows without a coordinate pair support regional analysis only.
+longitude,double,Longitude,"WGS 84 decimal degrees. East positive, west negative."
+grid_degrees,double,Rounding interval,Angular step of the released coordinates. A latitude increment of 0.001 degrees is about 111 meters. Upstream displacement and centroid uncertainty are additional.
+place_type,string,Setting,Place or facility type from attributes or dataset context. Does not identify the emission source.
+record_date,date32[day],Source date,Filled when the source gives day-level precision. See record_year and record_month for coarser dates. Check date_basis for the meaning of the date.
+record_time,string,Source clock time,Original or converted local time in HH:MM or HH:MM:SS. A blank indicates an unknown time.
+date_basis,string,Source date semantics,"Distinguishes publication, complaint, observation, incident and other time references. See date_basis.csv."
+record_precision,string,Source time resolution,"Finest supported source timestamp. Some reviews provide only year, month or no reliable date."
+timezone,string,Source time zone,Verified IANA zone or UTC when available. The field tool may provide a signed UTC offset. Null if unspecified or unverified.
+recorded_at_utc,"timestamp[ms, tz=UTC]",Source timestamp in UTC,"Present when a reliable conversion is possible. For administrative requests, this is receipt time. Set the query session to UTC before extracting the UTC year."
+review_date,date32[day],Review date,Available only at day resolution. Use record_year or record_month for coarser publication dates.
+year,int16,Experience or event year,"Year of observation, event onset, stay or visit where supported. No imputation from a publication or receipt date. Check date_basis and quality_flags."
+month,int8,Experience or event month,"Month corresponding to the event or experience. For Booking.com check-in months without a year, see checkin_month."
+day,int8,Experience or event day,Day of month from 1 to 31. No imputation from review date.
+hour,int8,Experience or event hour,Hour from 0 to 23. CMU uses local time. Some Australian event clocks lack time-zone information. Check before pooling.
+time_of_day,string,Time of day,"Morning 05–11, afternoon 12–17, evening 18–20, night otherwise. Text uses local context near the odor description. Conflicts are left blank."
+time_precision,string,Experience resolution,"Finest supported precision among second, minute, day, month, daypart_only and unknown. A daypart alone does not identify a calendar date."
+odor_status,string,Evidence status,"Distinguishes explicit absence, lowest rating, positive report, text mention, inquiry, specific odor menu or ambiguous category. See odor_status.csv."
+odor_category,string,Broad odor class,Descriptive label from odor_taxonomy.csv. Words alone do not establish chemical identity.
+odor_subcategory,string,Specific odor class,Primary term or menu type. Unspecified indicates no detail. Unknown_foul indicates a generic unpleasant smell. See additional_odors for further labels.
+additional_odors,string,Additional labels,Up to four further subcategories separated by vertical bars. Deduplicate by record_id after expansion. Multiple terms may describe one impression.
+intensity,int8,Ordinal intensity,Reported value or ordinal derived from an explicit source label. Compare only within one intensity_scale. Missing values carry no score.
+intensity_scale,string,Intensity scale,"cmu_1_5, dnoses_ordinal_0_6, sentx_0_4, hats_panel_0_4 or field_0_6 for local collection. HATS scores require full panel agreement and no detected conflict."
+intensity_label,string,Original intensity label,Source text grade from D-NOSES. No inferred score from casual review adjectives.
+pleasantness,string,Valence,"Negative, neutral or positive when supported by a structured label or wording near the smell reference. Conflicts and uncertain tone remain null."
+hedonic_label,string,Original valence label,Only populated from structured source labels. Inferred valence is kept separate.
+duration,string,Reported duration,Source duration or interval as given. Service request processing time is excluded.
+source_location,string,Described source setting,"Indoor, outdoor or unknown. A reference to an adjacent unit or downstairs shop alone is insufficient for an outdoor label."
+perception_location,string,Perception setting,Indoor or outdoor where the description or service context supports it. The field form also allows mixed.
+native_category,string,Source category,"Original classification or code. In hk_hats the symbols #, @ and #@ refer to sewage or urine, refuse, or both. Missing symbols do not prove absence."
+native_detail,string,Source subcategory,Specific source field or service option. In hk_sentx this may describe a possible source. Raw reviews and personal profiles are excluded.
+verification,string,Source status,"Review status, administrative processing, case verification or photo acceptance. Case-level decisions may concern several issues."
+extraction_rule,string,Extraction rule,Rule branch used in this release. See extraction_rule.csv and the processing scripts.
+evidence_language,string,Matched language group,"First matching vocabulary group. Some vocabularies cover multiple languages, such as cs_sk, nordic, other_latin and id_ms. This field does not classify the full text."
+extraction_confidence,float,Reserved confidence,Null throughout. No probability calibration is available.
+quality_flags,string,Quality and scope flags,Codes separated by vertical bars. See quality_flags.csv. Null means that none of these checks triggered.
+collection_wave,string,Collection batch,"v1 for the original edition, world for non-US additions and territory_reference for five US territory references. This field describes acquisition order."
+record_year,int16,Source year,"Year under date_basis, such as publication, receipt, visit, observation, recollection or collection. A year-only review may have no other date field."
+record_month,int8,Source month,Calendar month from 1 to 12 when available under date_basis. Null in year-only records.
+checkin_month,int8,Check-in month,Original Booking.com arrival month. There is no arrival year. Do not combine this value with a publication year.
+country_zh,string,Chinese area label,Chinese name linked by the area code in regions.csv.
+comparison_region,string,Comparison region,M49-based grouping into six inhabited regions. Northern America is distinguished from Latin America and the Caribbean. Antarctica lies outside the comparison pool.
+subregion,string,Subregion,Finer geographic grouping. See regions.csv.
+ghsl_2020,int8,Settlement classification,"GHSL 2020 class of the rounded point on a one-kilometer grid. Unavailable for administrative centers, missing coordinates and supplemental layers. See ghsl_classes.csv."
+spatial_scope,string,Spatial resolution,"coarsened_point, area_centre, place_or_district, area_only or country_only. zero_coordinate marks unusable pairs at 0,0. Check country and location_basis."
+is_non_us,bool,Outside US and territories,"True for known areas other than US, AS, GU, MP, PR, UM and VI. Null for unknown geography."
+repeated_wording,bool,Repetition flag,Flags repeated full text or local wording detected in the additional review audit. False does not establish uniqueness. Supplemental layers have uneven checks.
+comparison_ok,bool,Basic screening result,"Applies the status, geography, source verification, negation and repetition filters in METHODS.md. Does not harmonize reporting channels. False on supplemental rows."
+layer,string,Evidence layer,Only in extended_evidence.parquet. main replicates the main table. other_nature covers other or uncertain settlement classes. herbarium contains specimen annotations. undated_review contains reviews without a usable date.

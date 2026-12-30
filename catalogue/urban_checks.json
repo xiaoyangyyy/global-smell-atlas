@@ -1,0 +1,37 @@
+{
+  "grid_crs": "ESRI:54009",
+  "grid_year": 2020,
+  "cell_metres": 1000,
+  "left_m": -18041000,
+  "top_m": 9000000,
+  "zero_based": true,
+  "world": {
+    "records": 980716,
+    "cells": 27597,
+    "areas": 153,
+    "unique_cells": 27595,
+    "screened_cells": 21510,
+    "screened_areas": 82,
+    "nature_markers": 5309,
+    "other_markers": 778,
+    "capped_cells": 4772,
+    "capped_screened": 3607,
+    "capped_nature": 1133,
+    "capped_other": 32
+  },
+  "non_us": {
+    "records": 566960,
+    "cells": 22472,
+    "areas": 151,
+    "unique_cells": 22470,
+    "screened_cells": 16966,
+    "screened_areas": 80,
+    "nature_markers": 5309,
+    "other_markers": 197,
+    "capped_cells": 4669,
+    "capped_screened": 3504,
+    "capped_nature": 1133,
+    "capped_other": 32
+  },
+  "no_repeated_country_cell": true
+}

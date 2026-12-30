@@ -1,0 +1,13 @@
+﻿source_id,before_review,excluded,retained,in_main
+africa_dest,120,0,120,True
+bantabsa,10,0,10,True
+booking_com,29993,3,29990,True
+br_hotels,22737,0,22737,True
+in_attractions,12,2,10,False
+indo_hotel,1400,0,1400,False
+inside_airbnb,161979,27,161952,True
+lanka_dest,172,1,171,True
+riyadh_cafes,16,0,16,False
+salalah_om,453,0,453,True
+saudi_sites,22,0,22,False
+webis_2014,1888,2,1886,True

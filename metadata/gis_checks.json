@@ -1,0 +1,26 @@
+{
+  "all_quick_checks_and_indexes_ok": true,
+  "master_id_and_xy_matched": 1048114,
+  "urban_layer_id_and_xy_matched": 63396,
+  "grid_keys_and_counts_matched": 53538,
+  "layers": {
+    "atlas_points.gpkg": {
+      "administrative_centres": 932,
+      "citizen_reports": 221357,
+      "community_captions": 297,
+      "government_requests": 236734,
+      "mapped_notes": 101,
+      "nature_notes": 9918,
+      "reviews": 578775,
+      "tri_site_years": 7805,
+      "weather_stations": 37
+    },
+    "balanced_urban.gpkg": {
+      "urban_regions_equal": 31698,
+      "urban_regions_non_us": 31698
+    },
+    "review_grid.gpkg": {
+      "review_grid": 53538
+    }
+  }
+}

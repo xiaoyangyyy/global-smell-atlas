@@ -1,0 +1,6 @@
+﻿source_id,country,year,frequency,unit,released,source_url,scope,odor_complaints,sum_regions
+kr_mcee,KR,2021,year,complaints,2026-07-08,https://www.mcee.go.kr/home/web/public_info/read.do?condition.deleteYn=N&condition.publicInfoMasterId=2&maxIndexPages=10&maxPageItems=10&menuId=10123&pagerOffset=0&publicInfoId=1395,total,39397,39397
+kr_mcee,KR,2022,year,complaints,2026-07-08,https://www.mcee.go.kr/home/web/public_info/read.do?condition.deleteYn=N&condition.publicInfoMasterId=2&maxIndexPages=10&maxPageItems=10&menuId=10123&pagerOffset=0&publicInfoId=1395,total,33592,33592
+kr_mcee,KR,2023,year,complaints,2026-07-08,https://www.mcee.go.kr/home/web/public_info/read.do?condition.deleteYn=N&condition.publicInfoMasterId=2&maxIndexPages=10&maxPageItems=10&menuId=10123&pagerOffset=0&publicInfoId=1395,total,39457,39457
+kr_mcee,KR,2024,year,complaints,2026-07-08,https://www.mcee.go.kr/home/web/public_info/read.do?condition.deleteYn=N&condition.publicInfoMasterId=2&maxIndexPages=10&maxPageItems=10&menuId=10123&pagerOffset=0&publicInfoId=1395,total,38438,38438
+kr_mcee,KR,2025,year,complaints,2026-07-08,https://www.mcee.go.kr/home/web/public_info/read.do?condition.deleteYn=N&condition.publicInfoMasterId=2&maxIndexPages=10&maxPageItems=10&menuId=10123&pagerOffset=0&publicInfoId=1395,total,40125,40125

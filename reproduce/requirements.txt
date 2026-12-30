@@ -1,0 +1,21 @@
+# Python 3.11. Versions used for this release. Compatible PyMuPDF builds may be used.
+pyarrow==22.0.0
+pandas==2.2.3
+numpy==2.2.6
+scipy==1.16.3
+requests==2.32.4
+duckdb==1.4.2
+geopandas==1.1.1
+shapely==2.1.2
+pyogrio==0.12.1
+tzdata==2023.3
+tzfpy==2.2.0
+pycountry==26.2.16
+pyahocorasick==2.3.1
+PyMuPDF>=1.24
+lxml==5.3.0
+
+rasterio==1.4.3
+pyproj==3.6.1
+openpyxl==3.1.5
+beautifulsoup4==4.12.3

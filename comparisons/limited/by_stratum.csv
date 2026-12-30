@@ -1,0 +1,21 @@
+﻿sample,stratum,eligible,areas,selected,max_area_count,max_area_pct
+world_six,Africa,6684,25,3176,1588,50.0
+world_six,Asia,53119,41,3176,135,4.25063
+world_six,Europe,356059,45,3176,102,3.211587
+world_six,Latin America and the Caribbean,140870,29,3176,467,14.70403
+world_six,Northern America,34202,3,3176,1588,50.0
+world_six,Oceania,43156,10,3176,1569,49.401763
+world_five,Africa,6684,25,3176,1588,50.0
+world_five,Americas,175072,32,3176,350,11.020151
+world_five,Asia,53119,41,3176,135,4.25063
+world_five,Europe,356059,45,3176,102,3.211587
+world_five,Oceania,43156,10,3176,1569,49.401763
+world_area_2pct,All,634090,153,33755,675,1.999704
+world_area_1pct,All,634090,153,2310,23,0.995671
+non_us_five,Africa,6684,25,3176,1588,50.0
+non_us_five,Americas,159408,31,3176,400,12.594458
+non_us_five,Asia,53119,41,3176,135,4.25063
+non_us_five,Europe,356059,45,3176,102,3.211587
+non_us_five,Oceania,43156,10,3176,1569,49.401763
+non_us_area_2pct,All,618426,152,30952,619,1.999871
+non_us_area_1pct,All,618426,152,2203,22,0.998638

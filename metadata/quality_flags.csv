@@ -1,0 +1,64 @@
+﻿code,meaning_zh,rows_in_release,rows_supplemental
+no_specific_odor_term,找到了嗅觉词，但没有可确认的具体气味词。可能只有愉悦度判断。,320359,810
+combined_menu,该工单选项也可能表示其他问题，例如烟雾、味觉或清洁。,138325,0
+no_coordinates,无可用坐标。区域标签仍可用于统计。,77034,1448
+regional_market,该租房市场跨越多个聚落或行政单元。,63020,0
+country_only,只有国家或地区级位置，未设点。,53962,0
+checkin_month_only,只知道入住月份，未知入住年份。不可与发布日期年份拼接。,29990,0
+zone_unspecified,登记表未明确说明时区，保留原始时钟。,12117,0
+separate_nuisance_clock,另有干扰开始或结束字段，单列在 metadata/amsterdam_clocks.csv，需核对时间顺序。,11661,0
+multi_listing,同一评论编号被多个房源重复收录，日期与正文一致，只计一次。,10450,0
+organism_context,生物观察中的气味线索，不代表城市环境暴露。,9918,19872
+midnight_treated_as_date,疑似只有日期，午夜可能为默认值，保守降至日精度。,4674,0
+negation_in_description,应用或投诉描述出现否定词，推断的气味类型可能受到影响。,2207,0
+unknown_point_accuracy,原记录没有位置精度，公开坐标的舍入位数不代表定位准确度。,2181,10574
+multiple_cue_languages,同条文本命中多个线索语言组，可能为混合用语或同形词。,1880,7
+cultivated_or_captive,来源标为栽培或圈养，可能与自然生境不同。,1505,459
+food_item_odor,圣保罗早期工单涉及食物本身的异味或腐坏，不宜作为街区空气信号。,1307,5
+area_center,来源是行政片区中心，若可定位也不代表当事人所在位置。,1246,0
+handled_specimen,措辞提示采摘、揉碎、切开或接触样本，不能视为自然空气气味。,1183,2198
+cancelled_request,服务请求被取消。保留用于审核，请按目的过滤。,1065,0
+multiple_settings,来源或感知位置出现多种环境，无法唯一判定的字段留空。,1013,0
+setting_reviewed,原有室内外线索不一致，依据上下文复核。见 setting_decisions.csv。该批次以外的评论没有逐条复核位置关系。,950,0
+case_wide_finding,是否属实回答针对整宗案件，可能同时包含噪声、废水等诉求。,898,0
+selected_batches,来自特定环保督察批次的可核对行，不能推广至全年或全国。,898,0
+information_request,来源归类为咨询或信息请求。,837,0
+request_without_key,缺少可用的源工单编号，以公开字段生成键。,837,0
+mixed_valence,同一文本提及不同感受，整体愉悦度留空。,772,1
+multiple_dayparts,多个时段线索冲突，未填单一时段。,692,0
+selected_register,单项公开投诉登记册，不能推广至整州或全国。,456,0
+platform_stay_month,平台提供入住年月。未细化到闻到气味的具体日期。,453,0
+scale_presence_disagree,强度等级与存在性或气味文字不一致。请核对来源和其他标记。,396,0
+nearby_term_only,按同一语境内邻近的气味词或对象归类，关联仍有不确定性。,393,0
+reported_event_start,使用投诉表中报告的事件开始时间，与接收时间分开。,360,0
+conflicting_settings_withheld,来源或感知环境存在歧义，留空一个或两个推断字段。,256,0
+split_ticket,源记录或工单含多条分类、子项或非唯一编号。请勿直接作为独立事件频次。,187,0
+platform_visit_month,平台提供到访年月。未细化到闻到气味的具体日期。,171,0
+explicit_stay_month,评论明确说出入住年份与月份，语境已复核。只代表当次住宿月。,146,0
+nearby_premises,评论者将室内气味与其他经营场所、住户或邻近空间相联系，实际释放环境可能仍在室内，因此来源环境留空。,131,0
+month_only_source,来源只提供月精度，没有补写日。,120,0
+outside_or_opening,叙述支持从外部或经窗、门、通风口等进入室内。不等于已确认排放源。,116,0
+map_note_location,位置对应地图备注，时间对应评论。无法确认体验日期和准确闻味点。,101,0
+source_unverified,上游标记为未审核。,96,0
+sheet_row_limit,该来源文件行数正好达到工作表行数上限，无法保证覆盖整个季度。,79,0
+curated_coverage,按地理缺口检索后选入的一份公开资料。只做来源索引和案例研究，不作为发生率或代表性样本。,69,0
+unresolved_country,没有足够依据赋予两位国家或地区代码，保留坐标。,51,0
+staff_text_only,仅在处理人员的答复中识别出气味，未把它视为投诉人陈述。,45,0
+daypart_withheld,相邻时段词可能描述噪声、睡眠等其他活动。复核后不将其用作气味体验时段。,31,0
+panel_disagreement,同一个站点的三人强度评分不一致。主表统一强度留空，原始值另列。,25,0
+candidate_month_withheld,存在候选年月，但涉及跨月、他人经历、以前住宿、预订或含义不清，不作为当次入住月。,22,0
+possible_test,描述疑似测试记录，保留以便复核上报总量。,22,0
+clock_change_ambiguous,当地夏令时切换造成时间歧义或不可用，未转为 UTC。,9,0
+multiple_field_entries,该站点日有多套现场数据。主表按表 3.1 保留一条，时钟、天气留空。,5,0
+outside_premises,在相关房间或经营场所以外也能闻到的描述。无法由此断定室内向户外排放。,5,0
+appendix_disagreement,现场附表与报告的表 3.1 记载有差异。保留两套值，统一强度留空。,2,0
+candidate_time_withheld,源事件时间的次序异常，体验时间留空。,2,0
+descriptor_missing,巡查给出非零评分但没有气味描述，未从设施用途推断气味种类。,2,0
+event_after_notification,事发时间晚于通知时间，单独标明并保留原值。,2,0
+outside_expected_area,点在城市检查范围外，移除坐标。,2,0
+region_point_mismatch,上报区域与坐标所属国家冲突，去掉区域名，时区按点判断。,2,0
+end_before_start,登记表终止时间早于开始时间，保留原值供核查。,1,0
+listing_spread_over_grid,重复评论关联的房源空间跨度过大，坐标留空。,1,0
+outside_urban_grid,舍入点位未通过 GHSL 2020 城镇或近郊筛选，可能是乡村、水面或未能分类。,0,19872
+specimen_context,植物标本采集或描述，单列为天然气味证据。,0,6338
+undated_source,可用记录缺少可靠的日期，仅放在补充表。,0,1448

@@ -1,0 +1,7 @@
+﻿comparison_region,region_zh,areas,nonzero_areas,eligible_reviews,mentions,pooled_per_10000,equal_country_per_10000_above_threshold,areas_above_threshold
+Africa,非洲,33,25,63641,1036,162.7881,165.6341,5
+Asia,亚洲,44,40,343548,8757,254.8989,244.9813,29
+Europe,欧洲,45,43,980776,15978,162.9118,195.5592,35
+Latin America and the Caribbean,拉丁美洲和加勒比地区,37,28,45371,842,185.5811,185.1534,11
+Northern America,北美地区,3,2,34228,723,211.2306,211.3645,1
+Oceania,大洋洲,13,10,156357,2654,169.7398,143.5544,3

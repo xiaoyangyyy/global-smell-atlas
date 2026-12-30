@@ -1,0 +1,130 @@
+{
+  "geographic_limits": [
+    {
+      "sample": "world_six",
+      "strata": "6",
+      "rows_per_stratum": "3176",
+      "area_ceiling_within_stratum": "1588",
+      "n": "19056",
+      "area_codes": "153",
+      "largest_area": "1588",
+      "largest_area_pct": "8.33333",
+      "us_rows": "1587",
+      "effective_areas": "23.594"
+    },
+    {
+      "sample": "world_five",
+      "strata": "5",
+      "rows_per_stratum": "3176",
+      "area_ceiling_within_stratum": "1588",
+      "n": "15880",
+      "area_codes": "153",
+      "largest_area": "1588",
+      "largest_area_pct": "10.0",
+      "us_rows": "350",
+      "effective_areas": "25.159"
+    },
+    {
+      "sample": "world_area_2pct",
+      "strata": "1",
+      "rows_per_stratum": "33755",
+      "area_ceiling_within_stratum": "675",
+      "n": "33755",
+      "area_codes": "153",
+      "largest_area": "675",
+      "largest_area_pct": "1.9997",
+      "us_rows": "675",
+      "effective_areas": "57.31"
+    },
+    {
+      "sample": "world_area_1pct",
+      "strata": "1",
+      "rows_per_stratum": "2310",
+      "area_ceiling_within_stratum": "23",
+      "n": "2310",
+      "area_codes": "153",
+      "largest_area": "23",
+      "largest_area_pct": "0.99567",
+      "us_rows": "23",
+      "effective_areas": "109.248"
+    },
+    {
+      "sample": "non_us_five",
+      "strata": "5",
+      "rows_per_stratum": "3176",
+      "area_ceiling_within_stratum": "1588",
+      "n": "15880",
+      "area_codes": "152",
+      "largest_area": "1588",
+      "largest_area_pct": "10.0",
+      "us_rows": "0",
+      "effective_areas": "24.813"
+    },
+    {
+      "sample": "non_us_area_2pct",
+      "strata": "1",
+      "rows_per_stratum": "30952",
+      "area_ceiling_within_stratum": "619",
+      "n": "30952",
+      "area_codes": "152",
+      "largest_area": "619",
+      "largest_area_pct": "1.99987",
+      "us_rows": "0",
+      "effective_areas": "57.462"
+    },
+    {
+      "sample": "non_us_area_1pct",
+      "strata": "1",
+      "rows_per_stratum": "2203",
+      "area_ceiling_within_stratum": "22",
+      "n": "2203",
+      "area_codes": "152",
+      "largest_area": "22",
+      "largest_area_pct": "0.99864",
+      "us_rows": "0",
+      "effective_areas": "108.975"
+    }
+  ],
+  "non_us_panels": {
+    "samples": [
+      {
+        "sample": "country_equal_10",
+        "n": 970,
+        "areas": 97,
+        "regions": 6
+      },
+      {
+        "sample": "country_equal_100",
+        "n": 5900,
+        "areas": 59,
+        "regions": 6
+      },
+      {
+        "sample": "same_source_region_year",
+        "n": 23814,
+        "areas": 36,
+        "regions": 6
+      },
+      {
+        "sample": "same_source_fixed",
+        "n": 3078,
+        "areas": 36,
+        "regions": 6
+      }
+    ],
+    "booking": {
+      "areas": 63,
+      "n": 1556691,
+      "matches": 28886,
+      "months_with_zero_mentions": 3
+    },
+    "inside_airbnb": {
+      "markets": 85,
+      "areas": 36,
+      "n": 45664360,
+      "matches": 413873
+    }
+  },
+  "main_fields_checked": 55,
+  "distinct_sample_ids": true
+}

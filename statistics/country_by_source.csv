@@ -1,0 +1,671 @@
+﻿country,country_zh,comparison_region,source_id,observation_type,main_n,added_n,territory_references,mapped,screened_n,codes,non_us,earliest,latest
+AD,安道尔,Europe,booking_com,consumer_review,14,14,0,0,14,1,14,2023,2023
+AE,阿拉伯联合酋长国,Asia,booking_com,consumer_review,407,407,0,0,407,1,407,2023,2023
+AE,阿拉伯联合酋长国,Asia,cmu,citizen_report,1,0,0,1,1,1,1,2024,2024
+AE,阿拉伯联合酋长国,Asia,inat_notes,nature_note,7,7,0,7,0,1,7,2019,2026
+AE,阿拉伯联合酋长国,Asia,osm_notes,community_note,1,1,0,1,1,1,1,2018,2018
+AE,阿拉伯联合酋长国,Asia,webis_2014,consumer_review,7,7,0,0,7,1,7,2009,2012
+AF,阿富汗,Asia,published_accounts,documented_account,1,1,0,0,0,1,1,2026,2026
+AG,安提瓜和巴布达,Latin America and the Caribbean,published_accounts,documented_account,1,1,0,0,0,1,1,2020,2020
+AI,安圭拉,Latin America and the Caribbean,published_accounts,documented_account,1,1,0,0,0,1,1,2025,2025
+AL,阿尔巴尼亚,Europe,booking_com,consumer_review,80,80,0,0,80,1,80,2023,2023
+AL,阿尔巴尼亚,Europe,inat_notes,nature_note,2,2,0,2,0,1,2,2024,2024
+AL,阿尔巴尼亚,Europe,osm_notes,community_note,1,1,0,1,1,1,1,2023,2023
+AM,亚美尼亚,Asia,booking_com,consumer_review,20,20,0,0,20,1,20,2023,2023
+AM,亚美尼亚,Asia,inat_notes,nature_note,1,1,0,1,0,1,1,2026,2026
+AM,亚美尼亚,Asia,webis_2014,consumer_review,1,1,0,0,1,1,1,2010,2010
+AO,安哥拉,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,2026,2026
+AQ,南极洲,Antarctica,published_accounts,documented_account,1,1,0,0,0,1,1,2019,2019
+AR,阿根廷,Latin America and the Caribbean,booking_com,consumer_review,36,36,0,0,36,1,36,2023,2023
+AR,阿根廷,Latin America and the Caribbean,dnoses,citizen_report,4,0,0,4,3,1,4,2019,2021
+AR,阿根廷,Latin America and the Caribbean,inat_notes,nature_note,69,69,0,69,0,1,69,2019,2026
+AR,阿根廷,Latin America and the Caribbean,inside_airbnb,consumer_review,10864,0,0,10864,10864,1,10864,2011,2026
+AR,阿根廷,Latin America and the Caribbean,osm_notes,community_note,2,2,0,2,2,1,2,2017,2024
+AR,阿根廷,Latin America and the Caribbean,webis_2014,consumer_review,19,19,0,0,19,1,19,2005,2013
+AS,美属萨摩亚,Oceania,published_accounts,documented_account,1,0,1,0,0,1,0,1979,1979
+AT,奥地利,Europe,booking_com,consumer_review,269,269,0,0,269,1,269,2023,2023
+AT,奥地利,Europe,dnoses,citizen_report,11,0,0,11,11,1,11,2019,2021
+AT,奥地利,Europe,inat_notes,nature_note,89,89,0,89,0,1,89,2009,2026
+AT,奥地利,Europe,inside_airbnb,consumer_review,6074,0,0,6074,6074,1,6074,2012,2026
+AT,奥地利,Europe,osm_notes,community_note,1,1,0,1,1,1,1,2013,2013
+AT,奥地利,Europe,webis_2014,consumer_review,10,10,0,0,10,1,10,2004,2013
+AU,澳大利亚,Oceania,booking_com,consumer_review,1986,1986,0,0,1986,1,1986,2023,2023
+AU,澳大利亚,Oceania,cmu,citizen_report,14,0,0,14,9,1,14,2019,2026
+AU,澳大利亚,Oceania,dnoses,citizen_report,9,0,0,9,6,1,9,2019,2021
+AU,澳大利亚,Oceania,inat_fields,nature_note,2,2,0,2,0,1,2,2020,2021
+AU,澳大利亚,Oceania,inat_notes,nature_note,934,934,0,934,0,1,934,2008,2026
+AU,澳大利亚,Oceania,inside_airbnb,consumer_review,26874,20811,0,26874,26871,1,26874,2011,2026
+AU,澳大利亚,Oceania,nsw_epa814,government_case,456,0,0,0,432,1,456,2018,2022
+AU,澳大利亚,Oceania,webis_2014,consumer_review,63,63,0,0,63,1,63,2004,2013
+AW,阿鲁巴,Latin America and the Caribbean,booking_com,consumer_review,11,11,0,0,11,1,11,2023,2023
+AW,阿鲁巴,Latin America and the Caribbean,cmu,citizen_report,1,0,0,1,0,1,1,2026,2026
+AX,奥兰群岛,Europe,published_accounts,documented_account,1,1,0,0,0,1,1,2013,2013
+AZ,阿塞拜疆,Asia,booking_com,consumer_review,23,23,0,0,23,1,23,2023,2023
+AZ,阿塞拜疆,Asia,cmu,citizen_report,2,0,0,2,2,1,2,2017,2018
+AZ,阿塞拜疆,Asia,inat_notes,nature_note,3,3,0,3,0,1,3,2023,2024
+BA,波斯尼亚和黑塞哥维那,Europe,booking_com,consumer_review,57,57,0,0,57,1,57,2023,2023
+BA,波斯尼亚和黑塞哥维那,Europe,inat_notes,nature_note,1,1,0,1,0,1,1,2026,2026
+BB,巴巴多斯,Latin America and the Caribbean,booking_com,consumer_review,8,8,0,0,8,1,8,2023,2023
+BD,孟加拉国,Asia,bantabsa,consumer_review,10,10,0,0,8,1,10,2020,2025
+BD,孟加拉国,Asia,booking_com,consumer_review,1,1,0,0,1,1,1,2023,2023
+BD,孟加拉国,Asia,cmu,citizen_report,1,0,0,1,0,1,1,2024,2024
+BD,孟加拉国,Asia,inat_notes,nature_note,5,5,0,5,0,1,5,2021,2025
+BD,孟加拉国,Asia,webis_2014,consumer_review,1,1,0,0,1,1,1,2013,2013
+BE,比利时,Europe,booking_com,consumer_review,264,264,0,0,264,1,264,2023,2023
+BE,比利时,Europe,dnoses,citizen_report,15,0,0,15,15,1,15,2019,2020
+BE,比利时,Europe,inat_notes,nature_note,43,43,0,43,0,1,43,2010,2026
+BE,比利时,Europe,inside_airbnb,consumer_review,6534,2340,0,6534,6534,1,6534,2011,2026
+BE,比利时,Europe,osm_notes,community_note,3,3,0,3,3,1,3,2021,2026
+BE,比利时,Europe,webis_2014,consumer_review,19,19,0,0,19,1,19,2004,2013
+BF,布基纳法索,Africa,dnoses,citizen_report,1,0,0,1,1,1,1,2021,2021
+BF,布基纳法索,Africa,inat_notes,nature_note,1,1,0,1,0,1,1,2023,2023
+BG,保加利亚,Europe,booking_com,consumer_review,195,195,0,0,195,1,195,2023,2023
+BG,保加利亚,Europe,dnoses,citizen_report,12,0,0,12,12,1,12,2019,2021
+BG,保加利亚,Europe,inat_notes,nature_note,4,4,0,4,0,1,4,2024,2026
+BG,保加利亚,Europe,osm_notes,community_note,2,2,0,2,2,1,2,2023,2023
+BH,巴林,Asia,booking_com,consumer_review,69,69,0,0,69,1,69,2023,2023
+BH,巴林,Asia,webis_2014,consumer_review,3,3,0,0,3,1,3,2005,2007
+BI,布隆迪,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,2022,2022
+BJ,贝宁,Africa,inat_notes,nature_note,2,2,0,2,0,1,2,2025,2026
+BL,圣巴泰勒米,Latin America and the Caribbean,published_accounts,documented_account,1,1,0,0,0,1,1,2025,2025
+BM,百慕大,Northern America,inat_notes,nature_note,4,4,0,4,0,1,4,2021,2023
+BN,文莱达鲁萨兰国,Asia,booking_com,consumer_review,1,1,0,0,1,1,1,2023,2023
+BN,文莱达鲁萨兰国,Asia,dnoses,citizen_report,21,0,0,21,5,1,21,2020,2020
+BO,多民族玻利维亚国,Latin America and the Caribbean,booking_com,consumer_review,14,14,0,0,14,1,14,2023,2023
+BO,多民族玻利维亚国,Latin America and the Caribbean,cmu,citizen_report,1,0,0,1,1,1,1,2022,2022
+BO,多民族玻利维亚国,Latin America and the Caribbean,inat_notes,nature_note,52,52,0,52,0,1,52,2012,2025
+BO,多民族玻利维亚国,Latin America and the Caribbean,webis_2014,consumer_review,2,2,0,0,2,1,2,2012,2013
+BQ,博纳尔，圣俄斯塔休斯和萨巴,Latin America and the Caribbean,booking_com,consumer_review,1,1,0,0,1,1,1,2023,2023
+BR,巴西,Latin America and the Caribbean,booking_com,consumer_review,55,55,0,0,55,1,55,2023,2023
+BR,巴西,Latin America and the Caribbean,br_hotels,consumer_review,22737,22737,0,0,22737,1,22737,2006,2018
+BR,巴西,Latin America and the Caribbean,cmu,citizen_report,3,0,0,3,0,1,3,2020,2024
+BR,巴西,Latin America and the Caribbean,inat_notes,nature_note,162,162,0,162,0,1,162,2008,2026
+BR,巴西,Latin America and the Caribbean,inside_airbnb,consumer_review,77484,0,0,77484,77476,1,77484,2012,2026
+BR,巴西,Latin America and the Caribbean,sp156,government_service,6140,0,0,4076,4373,1,6140,2012,2026
+BR,巴西,Latin America and the Caribbean,webis_2014,consumer_review,15,15,0,0,15,1,15,2005,2013
+BS,巴哈马,Latin America and the Caribbean,booking_com,consumer_review,2,2,0,0,2,1,2,2023,2023
+BT,不丹,Asia,inat_notes,nature_note,1,1,0,1,0,1,1,2020,2020
+BV,布维岛,Latin America and the Caribbean,published_accounts,documented_account,1,1,0,0,0,1,1,2012,2012
+BW,博茨瓦纳,Africa,booking_com,consumer_review,1,1,0,0,1,1,1,2023,2023
+BW,博茨瓦纳,Africa,inat_notes,nature_note,3,3,0,3,0,1,3,2023,2025
+BY,白俄罗斯,Europe,cmu,citizen_report,2,0,0,2,2,1,2,2019,2019
+BY,白俄罗斯,Europe,inat_notes,nature_note,3,3,0,3,0,1,3,2018,2026
+BY,白俄罗斯,Europe,webis_2014,consumer_review,1,1,0,0,1,1,1,2011,2011
+BZ,伯利兹,Latin America and the Caribbean,booking_com,consumer_review,4,4,0,0,4,1,4,2023,2023
+BZ,伯利兹,Latin America and the Caribbean,inat_notes,nature_note,1,1,0,1,0,1,1,2019,2019
+BZ,伯利兹,Latin America and the Caribbean,inside_airbnb,consumer_review,816,0,0,816,816,1,816,2014,2026
+BZ,伯利兹,Latin America and the Caribbean,webis_2014,consumer_review,3,3,0,0,3,1,3,2006,2013
+CA,加拿大,Northern America,booking_com,consumer_review,722,722,0,0,722,1,722,2023,2023
+CA,加拿大,Northern America,canada311,government_service,19496,0,0,8118,13343,1,19496,2010,2026
+CA,加拿大,Northern America,cmu,citizen_report,26,0,0,26,16,1,26,2017,2026
+CA,加拿大,Northern America,dnoses,citizen_report,1,0,0,1,1,1,1,2021,2021
+CA,加拿大,Northern America,inat_fields,nature_note,26,26,0,26,0,1,26,2023,2026
+CA,加拿大,Northern America,inat_notes,nature_note,1532,1532,0,1532,0,1,1532,2009,2026
+CA,加拿大,Northern America,inside_airbnb,consumer_review,17679,11243,0,17679,17677,1,17679,2011,2026
+CA,加拿大,Northern America,montreal311,government_service,2114,2114,0,1275,667,1,2114,2014,2026
+CA,加拿大,Northern America,osm_notes,community_note,1,1,0,1,1,1,1,2020,2020
+CA,加拿大,Northern America,webis_2014,consumer_review,138,138,0,0,138,1,138,2002,2013
+CC,科科斯（基林）群岛,Oceania,published_accounts,documented_account,1,1,0,0,0,1,1,2024,2024
+CD,刚果民主共和国,Africa,inat_notes,nature_note,1,1,0,1,0,1,1,2022,2022
+CF,中非共和国,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,2026,2026
+CG,刚果,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,2026,2026
+CH,瑞士,Europe,booking_com,consumer_review,227,227,0,0,227,1,227,2023,2023
+CH,瑞士,Europe,cmu,citizen_report,11,0,0,11,2,1,11,2017,2025
+CH,瑞士,Europe,dnoses,citizen_report,2,0,0,2,2,1,2,2021,2021
+CH,瑞士,Europe,inat_notes,nature_note,113,113,0,113,0,1,113,2014,2026
+CH,瑞士,Europe,inside_airbnb,consumer_review,2032,1241,0,2032,2031,1,2032,2013,2026
+CH,瑞士,Europe,webis_2014,consumer_review,6,6,0,0,6,1,6,2008,2013
+CI,科特迪瓦,Africa,cmu,citizen_report,1,0,0,1,1,1,1,2023,2023
+CK,库克群岛,Oceania,booking_com,consumer_review,2,2,0,0,2,1,2,2023,2023
+CK,库克群岛,Oceania,webis_2014,consumer_review,1,1,0,0,1,1,1,2007,2007
+CL,智利,Latin America and the Caribbean,booking_com,consumer_review,25,25,0,0,25,1,25,2023,2023
+CL,智利,Latin America and the Caribbean,cmu,citizen_report,6,0,0,6,4,1,6,2017,2026
+CL,智利,Latin America and the Caribbean,dnoses,citizen_report,3304,0,0,3304,3214,1,3304,2019,2021
+CL,智利,Latin America and the Caribbean,inat_notes,nature_note,55,55,0,55,0,1,55,2015,2026
+CL,智利,Latin America and the Caribbean,inside_airbnb,consumer_review,7163,0,0,7163,7163,1,7163,2015,2026
+CL,智利,Latin America and the Caribbean,webis_2014,consumer_review,5,5,0,0,5,1,5,2009,2013
+CM,喀麦隆,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,2021,2021
+CN,中国,Asia,booking_com,consumer_review,49,49,0,0,49,1,49,2023,2023
+CN,中国,Asia,cmu,citizen_report,14,0,0,14,8,1,14,2016,2026
+CN,中国,Asia,cn_inspection,government_case,87,0,0,0,86,1,87,2024,2024
+CN,中国,Asia,cn_inspection_more,government_case,811,811,0,0,725,1,811,2019,2025
+CN,中国,Asia,inat_fields,nature_note,52,52,0,52,0,1,52,2017,2017
+CN,中国,Asia,inat_notes,nature_note,29,29,0,29,0,1,29,2017,2026
+CN,中国,Asia,webis_2014,consumer_review,67,67,0,0,67,1,67,2005,2013
+CO,哥伦比亚,Latin America and the Caribbean,booking_com,consumer_review,58,58,0,0,58,1,58,2023,2023
+CO,哥伦比亚,Latin America and the Caribbean,dnoses,citizen_report,139,0,0,139,129,1,139,2019,2021
+CO,哥伦比亚,Latin America and the Caribbean,inat_notes,nature_note,117,117,0,117,0,1,117,2016,2026
+CO,哥伦比亚,Latin America and the Caribbean,inside_airbnb,consumer_review,4111,0,0,4111,4111,1,4111,2013,2026
+CO,哥伦比亚,Latin America and the Caribbean,osm_notes,community_note,5,5,0,5,5,1,5,2018,2025
+CO,哥伦比亚,Latin America and the Caribbean,webis_2014,consumer_review,1,1,0,0,1,1,1,2010,2010
+CR,哥斯达黎加,Latin America and the Caribbean,booking_com,consumer_review,108,108,0,0,108,1,108,2023,2023
+CR,哥斯达黎加,Latin America and the Caribbean,cmu,citizen_report,1,0,0,1,1,1,1,2022,2022
+CR,哥斯达黎加,Latin America and the Caribbean,inat_notes,nature_note,24,24,0,24,0,1,24,2016,2026
+CR,哥斯达黎加,Latin America and the Caribbean,webis_2014,consumer_review,6,6,0,0,6,1,6,2005,2012
+CU,古巴,Latin America and the Caribbean,inat_notes,nature_note,2,2,0,2,0,1,2,2019,2022
+CU,古巴,Latin America and the Caribbean,osm_notes,community_note,1,1,0,1,1,1,1,2020,2020
+CV,佛得角,Africa,booking_com,consumer_review,1,1,0,0,1,1,1,2023,2023
+CV,佛得角,Africa,webis_2014,consumer_review,1,1,0,0,1,1,1,2010,2010
+CW,库拉索,Latin America and the Caribbean,booking_com,consumer_review,6,6,0,0,6,1,6,2023,2023
+CW,库拉索,Latin America and the Caribbean,inat_notes,nature_note,2,2,0,2,0,1,2,2025,2026
+CX,圣诞岛,Oceania,published_accounts,documented_account,1,1,0,0,0,1,1,2026,2026
+CY,塞浦路斯,Asia,booking_com,consumer_review,151,151,0,0,151,1,151,2023,2023
+CY,塞浦路斯,Asia,inat_notes,nature_note,2,2,0,2,0,1,2,2025,2026
+CY,塞浦路斯,Asia,webis_2014,consumer_review,4,4,0,0,4,1,4,2006,2010
+CZ,捷克,Europe,booking_com,consumer_review,221,221,0,0,221,1,221,2023,2023
+CZ,捷克,Europe,cmu,citizen_report,2,0,0,2,1,1,2,2019,2022
+CZ,捷克,Europe,dnoses,citizen_report,1,0,0,1,1,1,1,2020,2020
+CZ,捷克,Europe,inat_notes,nature_note,24,24,0,24,0,1,24,2017,2026
+CZ,捷克,Europe,inside_airbnb,consumer_review,9301,0,0,9301,9300,1,9301,2012,2026
+CZ,捷克,Europe,webis_2014,consumer_review,5,5,0,0,5,1,5,2004,2013
+DE,德国,Europe,booking_com,consumer_review,723,723,0,0,723,1,723,2023,2023
+DE,德国,Europe,cmu,citizen_report,14,0,0,14,8,1,14,2019,2025
+DE,德国,Europe,dnoses,citizen_report,44,0,0,44,17,1,44,2019,2021
+DE,德国,Europe,inat_fields,nature_note,3,3,0,3,0,1,3,2024,2025
+DE,德国,Europe,inat_notes,nature_note,690,690,0,690,0,1,690,2016,2026
+DE,德国,Europe,inside_airbnb,consumer_review,6452,1688,0,6452,6452,1,6452,2012,2026
+DE,德国,Europe,osm_notes,community_note,17,17,0,17,17,1,17,2013,2026
+DE,德国,Europe,webis_2014,consumer_review,49,49,0,0,49,1,49,2004,2013
+DJ,吉布提,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,2022,2022
+DK,丹麦,Europe,booking_com,consumer_review,113,113,0,0,113,1,113,2023,2023
+DK,丹麦,Europe,cmu,citizen_report,2,0,0,2,1,1,2,2025,2026
+DK,丹麦,Europe,dnoses,citizen_report,24,0,0,24,24,1,24,2021,2021
+DK,丹麦,Europe,inat_notes,nature_note,34,34,0,34,0,1,34,2018,2026
+DK,丹麦,Europe,inside_airbnb,consumer_review,2800,0,0,2800,2800,1,2800,2012,2026
+DK,丹麦,Europe,webis_2014,consumer_review,7,7,0,0,7,1,7,2005,2013
+DM,多米尼克,Latin America and the Caribbean,inat_notes,nature_note,2,2,0,2,0,1,2,2011,2023
+DO,多米尼加,Latin America and the Caribbean,booking_com,consumer_review,31,31,0,0,31,1,31,2023,2023
+DO,多米尼加,Latin America and the Caribbean,inat_notes,nature_note,8,8,0,8,0,1,8,2018,2025
+DZ,阿尔及利亚,Africa,booking_com,consumer_review,1,1,0,0,1,1,1,2023,2023
+DZ,阿尔及利亚,Africa,cmu,citizen_report,1,0,0,1,1,1,1,2023,2023
+DZ,阿尔及利亚,Africa,inat_notes,nature_note,1,1,0,1,0,1,1,2026,2026
+EC,厄瓜多尔,Latin America and the Caribbean,booking_com,consumer_review,27,27,0,0,27,1,27,2023,2023
+EC,厄瓜多尔,Latin America and the Caribbean,dnoses,citizen_report,3,0,0,3,3,1,3,2019,2020
+EC,厄瓜多尔,Latin America and the Caribbean,inat_notes,nature_note,307,307,0,307,0,1,307,2014,2026
+EC,厄瓜多尔,Latin America and the Caribbean,osm_notes,community_note,2,2,0,2,2,1,2,2024,2026
+EE,爱沙尼亚,Europe,booking_com,consumer_review,80,80,0,0,80,1,80,2023,2023
+EE,爱沙尼亚,Europe,inat_notes,nature_note,4,4,0,4,0,1,4,2023,2026
+EG,埃及,Africa,booking_com,consumer_review,177,177,0,0,177,1,177,2023,2023
+EG,埃及,Africa,dnoses,citizen_report,3,0,0,3,3,1,3,2020,2021
+EG,埃及,Africa,inat_notes,nature_note,8,8,0,8,0,1,8,2015,2026
+EG,埃及,Africa,webis_2014,consumer_review,6,6,0,0,6,1,6,2007,2013
+EH,西撒哈拉,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,2024,2024
+ER,厄立特里亚,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,2025,2025
+ES,西班牙,Europe,booking_com,consumer_review,1754,1754,0,0,1754,1,1754,2023,2023
+ES,西班牙,Europe,cmu,citizen_report,5,0,0,5,2,1,5,2019,2023
+ES,西班牙,Europe,dnoses,citizen_report,2103,0,0,2103,1982,1,2103,2019,2021
+ES,西班牙,Europe,inat_notes,nature_note,163,163,0,163,0,1,163,2010,2026
+ES,西班牙,Europe,inside_airbnb,consumer_review,65967,39003,0,65967,65958,1,65967,2011,2026
+ES,西班牙,Europe,osm_notes,community_note,5,5,0,5,5,1,5,2021,2026
+ES,西班牙,Europe,webis_2014,consumer_review,124,124,0,0,124,1,124,2005,2013
+ET,埃塞俄比亚,Africa,booking_com,consumer_review,4,4,0,0,4,1,4,2023,2023
+ET,埃塞俄比亚,Africa,inat_notes,nature_note,1,1,0,1,0,1,1,2019,2019
+FI,芬兰,Europe,booking_com,consumer_review,37,37,0,0,37,1,37,2023,2023
+FI,芬兰,Europe,inat_notes,nature_note,203,203,0,203,0,1,203,2018,2026
+FI,芬兰,Europe,webis_2014,consumer_review,3,3,0,0,3,1,3,2006,2012
+FJ,斐济,Oceania,booking_com,consumer_review,12,12,0,0,12,1,12,2023,2023
+FJ,斐济,Oceania,dnoses,citizen_report,1,0,0,1,0,1,1,2021,2021
+FJ,斐济,Oceania,inat_notes,nature_note,1,1,0,1,0,1,1,2024,2024
+FJ,斐济,Oceania,webis_2014,consumer_review,2,2,0,0,2,1,2,2011,2013
+FK,福克兰群岛（马尔维纳斯）,Latin America and the Caribbean,published_accounts,documented_account,1,1,0,0,0,1,1,2025,2025
+FM,密克罗尼西亚联邦,Oceania,inat_notes,nature_note,3,3,0,3,0,1,3,2019,2019
+FO,法罗群岛,Europe,cmu,citizen_report,1,0,0,1,0,1,1,2023,2023
+FO,法罗群岛,Europe,inat_notes,nature_note,3,3,0,3,0,1,3,2026,2026
+FR,法国,Europe,booking_com,consumer_review,1007,1007,0,0,1007,1,1007,2023,2023
+FR,法国,Europe,cmu,citizen_report,2,0,0,2,1,1,2,2025,2025
+FR,法国,Europe,dnoses,citizen_report,10,0,0,10,6,1,10,2019,2021
+FR,法国,Europe,inat_notes,nature_note,318,318,0,318,0,1,318,2011,2026
+FR,法国,Europe,inside_airbnb,consumer_review,35217,9247,0,35217,35215,1,35217,2010,2026
+FR,法国,Europe,osm_notes,community_note,5,5,0,5,5,1,5,2013,2026
+FR,法国,Europe,webis_2014,consumer_review,125,125,0,0,125,1,125,2003,2013
+GA,加蓬,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,2021,2021
+GB,大不列颠及北爱尔兰联合王国,Europe,booking_com,consumer_review,5075,5075,0,0,5075,1,5075,2023,2023
+GB,大不列颠及北爱尔兰联合王国,Europe,cmu,citizen_report,38,0,0,38,24,1,38,2019,2026
+GB,大不列颠及北爱尔兰联合王国,Europe,dnoses,citizen_report,698,0,0,698,539,1,698,2019,2021
+GB,大不列颠及北爱尔兰联合王国,Europe,geograph,community_caption,284,0,0,284,284,1,284,2005,2026
+GB,大不列颠及北爱尔兰联合王国,Europe,inat_fields,nature_note,3,3,0,3,0,1,3,2023,2026
+GB,大不列颠及北爱尔兰联合王国,Europe,inat_notes,nature_note,1271,1271,0,1271,0,1,1271,2012,2026
+GB,大不列颠及北爱尔兰联合王国,Europe,inside_airbnb,consumer_review,30388,8907,0,30388,30385,1,30388,2010,2026
+GB,大不列颠及北爱尔兰联合王国,Europe,osm_notes,community_note,11,11,0,11,11,1,11,2016,2026
+GB,大不列颠及北爱尔兰联合王国,Europe,webis_2014,consumer_review,312,312,0,0,312,1,312,2004,2013
+GD,格林纳达,Latin America and the Caribbean,booking_com,consumer_review,1,1,0,0,1,1,1,2023,2023
+GE,格鲁吉亚,Asia,booking_com,consumer_review,117,117,0,0,117,1,117,2023,2023
+GE,格鲁吉亚,Asia,inat_notes,nature_note,4,4,0,4,0,1,4,2021,2025
+GE,格鲁吉亚,Asia,osm_notes,community_note,1,1,0,1,1,1,1,2026,2026
+GF,法属圭亚那,Latin America and the Caribbean,inat_notes,nature_note,2,2,0,2,0,1,2,2011,2025
+GG,格恩西,Europe,published_accounts,documented_account,1,1,0,0,0,1,1,2019,2019
+GH,加纳,Africa,booking_com,consumer_review,5,5,0,0,5,1,5,2023,2023
+GH,加纳,Africa,inat_notes,nature_note,1,1,0,1,0,1,1,2021,2021
+GI,直布罗陀,Europe,booking_com,consumer_review,1,1,0,0,1,1,1,2023,2023
+GI,直布罗陀,Europe,inat_notes,nature_note,1,1,0,1,0,1,1,2026,2026
+GL,格陵兰,Northern America,booking_com,consumer_review,1,1,0,0,1,1,1,2023,2023
+GM,冈比亚,Africa,booking_com,consumer_review,1,1,0,0,1,1,1,2023,2023
+GN,几内亚,Africa,inat_notes,nature_note,1,1,0,1,0,1,1,2023,2023
+GP,瓜德罗普,Latin America and the Caribbean,published_accounts,documented_account,1,1,0,0,0,1,1,2021,2021
+GQ,赤道几内亚,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,2026,2026
+GR,希腊,Europe,booking_com,consumer_review,673,673,0,0,673,1,673,2023,2023
+GR,希腊,Europe,cmu,citizen_report,4,0,0,4,2,1,4,2020,2024
+GR,希腊,Europe,dnoses,citizen_report,236,0,0,236,223,1,236,2019,2021
+GR,希腊,Europe,inat_notes,nature_note,16,16,0,16,0,1,16,2018,2026
+GR,希腊,Europe,inside_airbnb,consumer_review,18562,11379,0,18562,18561,1,18562,2012,2026
+GR,希腊,Europe,osm_notes,community_note,1,1,0,1,1,1,1,2016,2016
+GR,希腊,Europe,webis_2014,consumer_review,26,26,0,0,26,1,26,2003,2013
+GS,南乔治亚岛和南桑德韦奇岛,Latin America and the Caribbean,published_accounts,documented_account,1,1,0,0,0,1,1,2017,2017
+GT,危地马拉,Latin America and the Caribbean,booking_com,consumer_review,27,27,0,0,27,1,27,2023,2023
+GT,危地马拉,Latin America and the Caribbean,inat_notes,nature_note,32,32,0,32,0,1,32,2019,2026
+GT,危地马拉,Latin America and the Caribbean,webis_2014,consumer_review,1,1,0,0,1,1,1,2012,2012
+GU,关岛,Oceania,published_accounts,documented_account,1,0,1,0,0,1,0,2010,2010
+GW,几内亚比绍,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,2026,2026
+GY,圭亚那,Latin America and the Caribbean,inat_notes,nature_note,1,1,0,1,0,1,1,2021,2021
+HK,中国香港特别行政区,Asia,booking_com,consumer_review,81,81,0,0,81,1,81,2023,2023
+HK,中国香港特别行政区,Asia,cmu,citizen_report,3,0,0,3,0,1,3,2018,2018
+HK,中国香港特别行政区,Asia,hk_hats,odor_patrol,468,468,0,0,0,1,468,2022,2025
+HK,中国香港特别行政区,Asia,hk_sentx,odor_patrol,3487,3487,0,0,0,1,3487,2021,2026
+HK,中国香港特别行政区,Asia,inat_notes,nature_note,25,25,0,25,0,1,25,2017,2026
+HK,中国香港特别行政区,Asia,inside_airbnb,consumer_review,1996,0,0,1996,1996,1,1996,2012,2026
+HK,中国香港特别行政区,Asia,osm_notes,community_note,1,1,0,1,1,1,1,2022,2022
+HM,赫德岛和麦克唐纳岛,Oceania,published_accounts,documented_account,1,1,0,0,0,1,1,2013,2013
+HN,洪都拉斯,Latin America and the Caribbean,booking_com,consumer_review,2,2,0,0,2,1,2,2023,2023
+HN,洪都拉斯,Latin America and the Caribbean,inat_notes,nature_note,26,26,0,26,0,1,26,2018,2026
+HN,洪都拉斯,Latin America and the Caribbean,webis_2014,consumer_review,1,1,0,0,1,1,1,2007,2007
+HR,克罗地亚,Europe,booking_com,consumer_review,226,226,0,0,226,1,226,2023,2023
+HR,克罗地亚,Europe,cmu,citizen_report,1,0,0,1,0,1,1,2019,2019
+HR,克罗地亚,Europe,inat_fields,nature_note,1,1,0,1,0,1,1,2019,2019
+HR,克罗地亚,Europe,inat_notes,nature_note,16,16,0,16,0,1,16,2018,2026
+HR,克罗地亚,Europe,webis_2014,consumer_review,2,2,0,0,2,1,2,2006,2007
+HT,海地,Latin America and the Caribbean,inat_notes,nature_note,5,5,0,5,0,1,5,2013,2026
+HU,匈牙利,Europe,booking_com,consumer_review,200,200,0,0,200,1,200,2023,2023
+HU,匈牙利,Europe,dnoses,citizen_report,6,0,0,6,6,1,6,2019,2019
+HU,匈牙利,Europe,inat_notes,nature_note,86,86,0,86,0,1,86,2018,2026
+HU,匈牙利,Europe,inside_airbnb,consumer_review,13109,0,0,13109,13108,1,13109,2012,2026
+HU,匈牙利,Europe,osm_notes,community_note,1,1,0,1,1,1,1,2023,2023
+HU,匈牙利,Europe,webis_2014,consumer_review,8,8,0,0,8,1,8,2005,2011
+ID,印度尼西亚,Asia,booking_com,consumer_review,1088,1088,0,0,1088,1,1088,2023,2023
+ID,印度尼西亚,Asia,dnoses,citizen_report,1,0,0,1,1,1,1,2019,2019
+ID,印度尼西亚,Asia,inat_notes,nature_note,65,65,0,65,0,1,65,2013,2026
+ID,印度尼西亚,Asia,webis_2014,consumer_review,40,40,0,0,40,1,40,2006,2013
+IE,爱尔兰,Europe,booking_com,consumer_review,314,314,0,0,314,1,314,2023,2023
+IE,爱尔兰,Europe,cmu,citizen_report,1,0,0,1,0,1,1,2025,2025
+IE,爱尔兰,Europe,geograph,community_caption,4,0,0,4,4,1,4,2008,2015
+IE,爱尔兰,Europe,inat_notes,nature_note,14,14,0,14,0,1,14,2013,2026
+IE,爱尔兰,Europe,inside_airbnb,consumer_review,2887,0,0,2887,2887,1,2887,2013,2026
+IE,爱尔兰,Europe,webis_2014,consumer_review,38,38,0,0,38,1,38,2006,2013
+IL,以色列,Asia,booking_com,consumer_review,84,84,0,0,84,1,84,2023,2023
+IL,以色列,Asia,cmu,citizen_report,8,0,0,8,3,1,8,2019,2022
+IL,以色列,Asia,dnoses,citizen_report,1,0,0,1,0,1,1,2021,2021
+IL,以色列,Asia,inat_notes,nature_note,19,19,0,19,0,1,19,2019,2026
+IL,以色列,Asia,webis_2014,consumer_review,6,6,0,0,6,1,6,2009,2012
+IM,马恩岛,Europe,booking_com,consumer_review,1,1,0,0,1,1,1,2023,2023
+IM,马恩岛,Europe,geograph,community_caption,4,0,0,4,4,1,4,2014,2023
+IM,马恩岛,Europe,inat_notes,nature_note,1,1,0,1,0,1,1,2023,2023
+IN,印度,Asia,bbmp_sahaaya,government_service,45,45,0,0,0,1,45,2020,2026
+IN,印度,Asia,booking_com,consumer_review,439,439,0,0,439,1,439,2023,2023
+IN,印度,Asia,cmu,citizen_report,16,0,0,16,9,1,16,2017,2026
+IN,印度,Asia,dnoses,citizen_report,10,0,0,10,10,1,10,2019,2021
+IN,印度,Asia,inat_fields,nature_note,1,1,0,1,0,1,1,2025,2025
+IN,印度,Asia,inat_notes,nature_note,174,174,0,174,0,1,174,2010,2026
+IN,印度,Asia,osm_notes,community_note,2,2,0,2,2,1,2,2017,2019
+IN,印度,Asia,webis_2014,consumer_review,35,35,0,0,35,1,35,2006,2013
+IO,英属印度洋领土,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,1971,1971
+IQ,伊拉克,Asia,booking_com,consumer_review,1,1,0,0,1,1,1,2023,2023
+IQ,伊拉克,Asia,inat_notes,nature_note,3,3,0,3,0,1,3,2025,2025
+IQ,伊拉克,Asia,osm_notes,community_note,1,1,0,1,1,1,1,2023,2023
+IR,伊朗伊斯兰共和国,Asia,cmu,citizen_report,5,0,0,5,4,1,5,2017,2023
+IR,伊朗伊斯兰共和国,Asia,dnoses,citizen_report,5,0,0,5,5,1,5,2020,2020
+IR,伊朗伊斯兰共和国,Asia,inat_notes,nature_note,2,2,0,2,0,1,2,2021,2025
+IR,伊朗伊斯兰共和国,Asia,osm_notes,community_note,1,1,0,1,1,1,1,2020,2020
+IS,冰岛,Europe,booking_com,consumer_review,219,219,0,0,219,1,219,2023,2023
+IS,冰岛,Europe,inat_notes,nature_note,6,6,0,6,0,1,6,2022,2026
+IS,冰岛,Europe,osm_notes,community_note,1,1,0,1,1,1,1,2017,2017
+IS,冰岛,Europe,webis_2014,consumer_review,11,11,0,0,11,1,11,2007,2013
+IT,意大利,Europe,booking_com,consumer_review,1613,1613,0,0,1613,1,1613,2023,2023
+IT,意大利,Europe,cmu,citizen_report,5,0,0,5,3,1,5,2021,2026
+IT,意大利,Europe,dnoses,citizen_report,894,0,0,894,879,1,894,2019,2021
+IT,意大利,Europe,inat_notes,nature_note,85,85,0,85,0,1,85,2013,2026
+IT,意大利,Europe,inside_airbnb,consumer_review,79322,55342,0,79321,79310,1,79322,2011,2026
+IT,意大利,Europe,osm_notes,community_note,2,2,0,2,2,1,2,2019,2026
+IT,意大利,Europe,webis_2014,consumer_review,173,173,0,0,173,1,173,2003,2013
+JE,泽西,Europe,inat_notes,nature_note,3,3,0,3,0,1,3,2026,2026
+JM,牙买加,Latin America and the Caribbean,booking_com,consumer_review,15,15,0,0,15,1,15,2023,2023
+JM,牙买加,Latin America and the Caribbean,cmu,citizen_report,1,0,0,1,1,1,1,2020,2020
+JM,牙买加,Latin America and the Caribbean,inat_notes,nature_note,2,2,0,2,0,1,2,2021,2023
+JO,约旦,Asia,booking_com,consumer_review,94,94,0,0,94,1,94,2023,2023
+JO,约旦,Asia,webis_2014,consumer_review,3,3,0,0,3,1,3,2011,2013
+JP,日本,Asia,booking_com,consumer_review,950,950,0,0,950,1,950,2023,2023
+JP,日本,Asia,cmu,citizen_report,7,0,0,7,2,1,7,2017,2024
+JP,日本,Asia,dnoses,citizen_report,10,0,0,10,10,1,10,2021,2021
+JP,日本,Asia,inat_fields,nature_note,15,15,0,15,0,1,15,2023,2026
+JP,日本,Asia,inat_notes,nature_note,89,89,0,89,0,1,89,2009,2026
+JP,日本,Asia,inside_airbnb,consumer_review,14921,0,0,14921,14920,1,14921,2011,2026
+JP,日本,Asia,osm_notes,community_note,1,1,0,1,1,1,1,2017,2017
+JP,日本,Asia,webis_2014,consumer_review,22,22,0,0,22,1,22,2005,2013
+KE,肯尼亚,Africa,africa_dest,consumer_review,2,2,0,0,2,1,2,2018,2022
+KE,肯尼亚,Africa,booking_com,consumer_review,20,20,0,0,20,1,20,2023,2023
+KE,肯尼亚,Africa,cmu,citizen_report,2,0,0,2,1,1,2,2022,2023
+KE,肯尼亚,Africa,inat_notes,nature_note,11,11,0,11,0,1,11,2015,2026
+KE,肯尼亚,Africa,inside_airbnb,consumer_review,817,0,0,817,817,1,817,2016,2026
+KE,肯尼亚,Africa,osm_notes,community_note,1,1,0,1,1,1,1,2015,2015
+KE,肯尼亚,Africa,webis_2014,consumer_review,3,3,0,0,3,1,3,2010,2011
+KG,吉尔吉斯斯坦,Asia,booking_com,consumer_review,11,11,0,0,11,1,11,2023,2023
+KG,吉尔吉斯斯坦,Asia,inat_notes,nature_note,1,1,0,1,0,1,1,2025,2025
+KH,柬埔寨,Asia,booking_com,consumer_review,97,97,0,0,97,1,97,2023,2023
+KH,柬埔寨,Asia,cmu,citizen_report,1,0,0,1,0,1,1,2023,2023
+KH,柬埔寨,Asia,inat_notes,nature_note,1,1,0,1,0,1,1,2026,2026
+KH,柬埔寨,Asia,webis_2014,consumer_review,5,5,0,0,5,1,5,2012,2013
+KI,基里巴斯,Oceania,dnoses,citizen_report,1,0,0,1,1,1,1,2020,2020
+KM,科摩罗,Africa,inat_notes,nature_note,1,1,0,1,0,1,1,2024,2024
+KN,圣基茨和尼维斯,Latin America and the Caribbean,published_accounts,documented_account,1,1,0,0,0,1,1,2018,2018
+KP,朝鲜民主主义人民共和国,Asia,published_accounts,documented_account,1,1,0,0,0,1,1,2015,2015
+KR,大韩民国,Asia,booking_com,consumer_review,211,211,0,0,211,1,211,2023,2023
+KR,大韩民国,Asia,cmu,citizen_report,2,0,0,2,2,1,2,2019,2023
+KR,大韩民国,Asia,dnoses,citizen_report,1,0,0,1,1,1,1,2019,2019
+KR,大韩民国,Asia,inat_notes,nature_note,5,5,0,5,0,1,5,2016,2026
+KR,大韩民国,Asia,webis_2014,consumer_review,3,3,0,0,3,1,3,2007,2011
+KW,科威特,Asia,booking_com,consumer_review,4,4,0,0,4,1,4,2023,2023
+KW,科威特,Asia,inat_notes,nature_note,1,1,0,1,0,1,1,2019,2019
+KY,开曼群岛,Latin America and the Caribbean,cmu,citizen_report,1,0,0,1,1,1,1,2022,2022
+KY,开曼群岛,Latin America and the Caribbean,inat_notes,nature_note,2,2,0,2,0,1,2,2011,2026
+KZ,哈萨克斯坦,Asia,booking_com,consumer_review,8,8,0,0,8,1,8,2023,2023
+KZ,哈萨克斯坦,Asia,cmu,citizen_report,1,0,0,1,1,1,1,2026,2026
+KZ,哈萨克斯坦,Asia,inat_notes,nature_note,18,18,0,18,0,1,18,2024,2026
+KZ,哈萨克斯坦,Asia,osm_notes,community_note,1,1,0,1,1,1,1,2017,2017
+LA,老挝人民民主共和国,Asia,booking_com,consumer_review,34,34,0,0,34,1,34,2023,2023
+LA,老挝人民民主共和国,Asia,inat_notes,nature_note,1,1,0,1,0,1,1,2026,2026
+LB,黎巴嫩,Asia,booking_com,consumer_review,7,7,0,0,7,1,7,2023,2023
+LB,黎巴嫩,Asia,cmu,citizen_report,1,0,0,1,0,1,1,2025,2025
+LB,黎巴嫩,Asia,inat_notes,nature_note,2,2,0,2,0,1,2,2021,2022
+LB,黎巴嫩,Asia,webis_2014,consumer_review,1,1,0,0,1,1,1,2011,2011
+LC,圣卢西亚,Latin America and the Caribbean,inat_notes,nature_note,2,2,0,2,0,1,2,2016,2026
+LI,列支敦士登,Europe,inat_notes,nature_note,1,1,0,1,0,1,1,2025,2025
+LK,斯里兰卡,Asia,booking_com,consumer_review,155,155,0,0,155,1,155,2023,2023
+LK,斯里兰卡,Asia,inat_notes,nature_note,17,17,0,17,0,1,17,2016,2026
+LK,斯里兰卡,Asia,lanka_dest,consumer_review,171,171,0,0,171,1,171,2011,2023
+LK,斯里兰卡,Asia,webis_2014,consumer_review,3,3,0,0,3,1,3,2007,2009
+LR,利比里亚,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,2020,2020
+LS,莱索托,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,2025,2025
+LT,立陶宛,Europe,booking_com,consumer_review,59,59,0,0,59,1,59,2023,2023
+LT,立陶宛,Europe,cmu,citizen_report,1,0,0,1,1,1,1,2021,2021
+LT,立陶宛,Europe,inat_notes,nature_note,11,11,0,11,0,1,11,2015,2026
+LT,立陶宛,Europe,webis_2014,consumer_review,1,1,0,0,1,1,1,2007,2007
+LU,卢森堡,Europe,booking_com,consumer_review,37,37,0,0,37,1,37,2023,2023
+LU,卢森堡,Europe,inat_notes,nature_note,8,8,0,8,0,1,8,2020,2026
+LU,卢森堡,Europe,webis_2014,consumer_review,5,5,0,0,5,1,5,2009,2013
+LV,拉脱维亚,Europe,booking_com,consumer_review,56,56,0,0,56,1,56,2023,2023
+LV,拉脱维亚,Europe,dnoses,citizen_report,3,0,0,3,3,1,3,2019,2019
+LV,拉脱维亚,Europe,inat_notes,nature_note,10,10,0,10,0,1,10,2021,2026
+LV,拉脱维亚,Europe,inside_airbnb,consumer_review,1921,0,0,1921,1921,1,1921,2014,2026
+LY,利比亚,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,2019,2019
+MA,摩洛哥,Africa,africa_dest,consumer_review,110,110,0,0,110,1,110,2018,2023
+MA,摩洛哥,Africa,booking_com,consumer_review,281,281,0,0,281,1,281,2023,2023
+MA,摩洛哥,Africa,inat_notes,nature_note,2,2,0,2,0,1,2,2024,2026
+MA,摩洛哥,Africa,webis_2014,consumer_review,10,10,0,0,10,1,10,2006,2013
+MC,摩纳哥,Europe,booking_com,consumer_review,1,1,0,0,1,1,1,2023,2023
+MC,摩纳哥,Europe,inat_notes,nature_note,1,1,0,1,0,1,1,2023,2023
+MD,摩尔多瓦共和国,Europe,booking_com,consumer_review,6,6,0,0,6,1,6,2023,2023
+MD,摩尔多瓦共和国,Europe,osm_notes,community_note,2,2,0,2,2,1,2,2017,2020
+ME,黑山,Europe,booking_com,consumer_review,68,68,0,0,68,1,68,2023,2023
+ME,黑山,Europe,cmu,citizen_report,1,0,0,1,0,1,1,2018,2018
+ME,黑山,Europe,osm_notes,community_note,1,1,0,1,1,1,1,2024,2024
+MF,圣马丁（法属）,Latin America and the Caribbean,published_accounts,documented_account,1,1,0,0,0,1,1,2021,2021
+MG,马达加斯加,Africa,booking_com,consumer_review,1,1,0,0,1,1,1,2023,2023
+MG,马达加斯加,Africa,cmu,citizen_report,1,0,0,1,1,1,1,2022,2022
+MG,马达加斯加,Africa,inat_notes,nature_note,2,2,0,2,0,1,2,2020,2024
+MH,马绍尔群岛,Oceania,published_accounts,documented_account,1,1,0,0,0,1,1,2004,2004
+MK,北马其顿,Europe,booking_com,consumer_review,37,37,0,0,37,1,37,2023,2023
+MK,北马其顿,Europe,inat_notes,nature_note,1,1,0,1,0,1,1,2024,2024
+ML,马里,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,2022,2022
+MM,缅甸,Asia,booking_com,consumer_review,3,3,0,0,3,1,3,2023,2023
+MM,缅甸,Asia,inat_notes,nature_note,1,1,0,1,0,1,1,2026,2026
+MM,缅甸,Asia,webis_2014,consumer_review,1,1,0,0,1,1,1,2013,2013
+MN,蒙古,Asia,inat_notes,nature_note,1,1,0,1,0,1,1,2026,2026
+MN,蒙古,Asia,webis_2014,consumer_review,2,2,0,0,2,1,2,2012,2012
+MO,中国澳门特别行政区,Asia,booking_com,consumer_review,18,18,0,0,18,1,18,2023,2023
+MP,北马里亚纳群岛,Oceania,published_accounts,documented_account,1,0,1,0,0,1,0,2017,2017
+MQ,马提尼克,Latin America and the Caribbean,published_accounts,documented_account,1,1,0,0,0,1,1,2017,2017
+MR,毛里塔尼亚,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,2017,2017
+MS,蒙特塞拉特,Latin America and the Caribbean,published_accounts,documented_account,1,1,0,0,0,1,1,2013,2013
+MT,马耳他,Europe,booking_com,consumer_review,78,78,0,0,78,1,78,2023,2023
+MT,马耳他,Europe,inat_notes,nature_note,4,4,0,4,0,1,4,2023,2026
+MT,马耳他,Europe,inside_airbnb,consumer_review,4249,0,0,4249,4249,1,4249,2013,2026
+MT,马耳他,Europe,webis_2014,consumer_review,4,4,0,0,4,1,4,2009,2012
+MU,毛里求斯,Africa,booking_com,consumer_review,19,19,0,0,19,1,19,2023,2023
+MU,毛里求斯,Africa,inat_notes,nature_note,1,1,0,1,0,1,1,2021,2021
+MV,马尔代夫,Asia,booking_com,consumer_review,27,27,0,0,27,1,27,2023,2023
+MW,马拉维,Africa,inat_notes,nature_note,1,1,0,1,0,1,1,2021,2021
+MX,墨西哥,Latin America and the Caribbean,booking_com,consumer_review,307,307,0,0,307,1,307,2023,2023
+MX,墨西哥,Latin America and the Caribbean,cmu,citizen_report,5,0,0,5,5,1,5,2018,2023
+MX,墨西哥,Latin America and the Caribbean,dnoses,citizen_report,3,0,0,3,3,1,3,2019,2019
+MX,墨西哥,Latin America and the Caribbean,inat_notes,nature_note,453,453,0,453,0,1,453,2011,2026
+MX,墨西哥,Latin America and the Caribbean,inside_airbnb,consumer_review,16659,0,0,16659,16659,1,16659,2011,2026
+MX,墨西哥,Latin America and the Caribbean,osm_notes,community_note,1,1,0,1,1,1,1,2015,2015
+MX,墨西哥,Latin America and the Caribbean,webis_2014,consumer_review,138,138,0,0,138,1,138,2003,2013
+MY,马来西亚,Asia,booking_com,consumer_review,1200,1200,0,0,1200,1,1200,2023,2023
+MY,马来西亚,Asia,dnoses,citizen_report,5,0,0,5,5,1,5,2019,2019
+MY,马来西亚,Asia,inat_notes,nature_note,84,84,0,84,0,1,84,2010,2026
+MY,马来西亚,Asia,webis_2014,consumer_review,32,32,0,0,32,1,32,2006,2013
+MZ,莫桑比克,Africa,booking_com,consumer_review,5,5,0,0,5,1,5,2023,2023
+MZ,莫桑比克,Africa,webis_2014,consumer_review,1,1,0,0,1,1,1,2006,2006
+NA,纳米比亚,Africa,booking_com,consumer_review,3,3,0,0,3,1,3,2023,2023
+NA,纳米比亚,Africa,dnoses,citizen_report,1,0,0,1,1,1,1,2019,2019
+NA,纳米比亚,Africa,webis_2014,consumer_review,1,1,0,0,1,1,1,2009,2009
+NC,新喀里多尼亚,Oceania,booking_com,consumer_review,3,3,0,0,3,1,3,2023,2023
+NE,尼日尔,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,2024,2024
+NF,诺福克岛,Oceania,published_accounts,documented_account,1,1,0,0,0,1,1,2025,2025
+NG,尼日利亚,Africa,booking_com,consumer_review,5,5,0,0,5,1,5,2023,2023
+NG,尼日利亚,Africa,cmu,citizen_report,2,0,0,2,2,1,2,2021,2026
+NG,尼日利亚,Africa,dnoses,citizen_report,2,0,0,2,1,1,2,2021,2021
+NG,尼日利亚,Africa,inat_notes,nature_note,4,4,0,4,0,1,4,2017,2025
+NI,尼加拉瓜,Latin America and the Caribbean,booking_com,consumer_review,6,6,0,0,6,1,6,2023,2023
+NI,尼加拉瓜,Latin America and the Caribbean,inat_notes,nature_note,3,3,0,3,0,1,3,2016,2018
+NL,荷兰王国,Europe,amsterdam_mor,government_service,11661,11661,0,11633,5467,1,11661,2019,2026
+NL,荷兰王国,Europe,booking_com,consumer_review,324,324,0,0,324,1,324,2023,2023
+NL,荷兰王国,Europe,cmu,citizen_report,6,0,0,6,3,1,6,2018,2025
+NL,荷兰王国,Europe,dnoses,citizen_report,5,0,0,5,3,1,5,2020,2021
+NL,荷兰王国,Europe,inat_notes,nature_note,67,67,0,67,0,1,67,2018,2026
+NL,荷兰王国,Europe,inside_airbnb,consumer_review,3815,751,0,3815,3815,1,3815,2011,2026
+NL,荷兰王国,Europe,osm_notes,community_note,1,1,0,1,1,1,1,2016,2016
+NL,荷兰王国,Europe,webis_2014,consumer_review,64,64,0,0,64,1,64,2003,2013
+NO,挪威,Europe,booking_com,consumer_review,76,76,0,0,76,1,76,2023,2023
+NO,挪威,Europe,cmu,citizen_report,2,0,0,2,2,1,2,2017,2018
+NO,挪威,Europe,inat_notes,nature_note,9,9,0,9,0,1,9,2019,2026
+NO,挪威,Europe,inside_airbnb,consumer_review,1116,0,0,1116,1116,1,1116,2013,2026
+NO,挪威,Europe,osm_notes,community_note,2,2,0,2,2,1,2,2023,2026
+NO,挪威,Europe,webis_2014,consumer_review,6,6,0,0,6,1,6,2007,2012
+NP,尼泊尔,Asia,booking_com,consumer_review,22,22,0,0,22,1,22,2023,2023
+NP,尼泊尔,Asia,inat_notes,nature_note,13,13,0,13,0,1,13,2019,2026
+NP,尼泊尔,Asia,webis_2014,consumer_review,5,5,0,0,5,1,5,2009,2012
+NR,瑙鲁,Oceania,published_accounts,documented_account,1,1,0,0,0,1,1,2024,2024
+NU,纽埃,Oceania,published_accounts,documented_account,1,1,0,0,0,1,1,2004,2004
+NZ,新西兰,Oceania,booking_com,consumer_review,637,637,0,0,637,1,637,2023,2023
+NZ,新西兰,Oceania,cmu,citizen_report,2,0,0,2,2,1,2,2022,2022
+NZ,新西兰,Oceania,dnoses,citizen_report,6,0,0,6,5,1,6,2020,2021
+NZ,新西兰,Oceania,inat_notes,nature_note,651,651,0,651,0,1,651,2008,2026
+NZ,新西兰,Oceania,inside_airbnb,consumer_review,13538,0,0,13538,13538,1,13538,2013,2026
+NZ,新西兰,Oceania,webis_2014,consumer_review,22,22,0,0,22,1,22,2007,2013
+OM,阿曼,Asia,booking_com,consumer_review,82,82,0,0,82,1,82,2023,2023
+OM,阿曼,Asia,cmu,citizen_report,1,0,0,1,1,1,1,2017,2017
+OM,阿曼,Asia,salalah_om,consumer_review,453,453,0,0,453,1,453,2006,2025
+PA,巴拿马,Latin America and the Caribbean,booking_com,consumer_review,45,45,0,0,45,1,45,2023,2023
+PA,巴拿马,Latin America and the Caribbean,inat_notes,nature_note,17,17,0,17,0,1,17,2019,2026
+PA,巴拿马,Latin America and the Caribbean,webis_2014,consumer_review,4,4,0,0,4,1,4,2006,2013
+PE,秘鲁,Latin America and the Caribbean,booking_com,consumer_review,29,29,0,0,29,1,29,2023,2023
+PE,秘鲁,Latin America and the Caribbean,cmu,citizen_report,1,0,0,1,0,1,1,2019,2019
+PE,秘鲁,Latin America and the Caribbean,dnoses,citizen_report,6,0,0,6,3,1,6,2020,2021
+PE,秘鲁,Latin America and the Caribbean,inat_notes,nature_note,27,27,0,27,0,1,27,2021,2026
+PE,秘鲁,Latin America and the Caribbean,webis_2014,consumer_review,6,6,0,0,6,1,6,2010,2013
+PF,法属波利尼西亚,Oceania,booking_com,consumer_review,4,4,0,0,4,1,4,2023,2023
+PF,法属波利尼西亚,Oceania,inat_notes,nature_note,1,1,0,1,0,1,1,2022,2022
+PF,法属波利尼西亚,Oceania,webis_2014,consumer_review,2,2,0,0,2,1,2,2007,2011
+PG,巴布亚新几内亚,Oceania,booking_com,consumer_review,1,1,0,0,1,1,1,2023,2023
+PG,巴布亚新几内亚,Oceania,dnoses,citizen_report,8,0,0,8,7,1,8,2021,2021
+PG,巴布亚新几内亚,Oceania,inat_notes,nature_note,1,1,0,1,0,1,1,2026,2026
+PH,菲律宾,Asia,booking_com,consumer_review,422,422,0,0,422,1,422,2023,2023
+PH,菲律宾,Asia,inat_notes,nature_note,21,21,0,21,0,1,21,2013,2026
+PH,菲律宾,Asia,webis_2014,consumer_review,9,9,0,0,9,1,9,2006,2012
+PK,巴基斯坦,Asia,booking_com,consumer_review,17,17,0,0,17,1,17,2023,2023
+PK,巴基斯坦,Asia,cmu,citizen_report,1,0,0,1,0,1,1,2017,2017
+PK,巴基斯坦,Asia,inat_notes,nature_note,2,2,0,2,0,1,2,2020,2024
+PL,波兰,Europe,booking_com,consumer_review,427,427,0,0,427,1,427,2023,2023
+PL,波兰,Europe,cmu,citizen_report,5,0,0,5,5,1,5,2025,2025
+PL,波兰,Europe,dnoses,citizen_report,1,0,0,1,1,1,1,2021,2021
+PL,波兰,Europe,inat_notes,nature_note,74,74,0,74,0,1,74,2020,2026
+PL,波兰,Europe,osm_notes,community_note,2,2,0,2,2,1,2,2022,2024
+PL,波兰,Europe,webis_2014,consumer_review,3,3,0,0,3,1,3,2007,2013
+PM,圣皮埃尔和密克隆,Northern America,published_accounts,documented_account,1,1,0,0,0,1,1,1944,1944
+PN,皮特凯恩,Oceania,published_accounts,documented_account,1,1,0,0,0,1,1,2022,2022
+PR,波多黎各,Latin America and the Caribbean,cmu,citizen_report,2,0,0,2,2,1,0,2019,2024
+PR,波多黎各,Latin America and the Caribbean,dnoses,citizen_report,1,0,0,1,1,1,0,2019,2019
+PS,巴勒斯坦国,Asia,published_accounts,documented_account,1,1,0,0,0,1,1,2017,2017
+PT,葡萄牙,Europe,booking_com,consumer_review,803,803,0,0,803,1,803,2023,2023
+PT,葡萄牙,Europe,dnoses,citizen_report,2597,0,0,2597,355,1,2597,2019,2021
+PT,葡萄牙,Europe,inat_notes,nature_note,149,149,0,149,0,1,149,2019,2026
+PT,葡萄牙,Europe,inside_airbnb,consumer_review,48203,0,0,48203,48200,1,48203,2011,2026
+PT,葡萄牙,Europe,webis_2014,consumer_review,19,19,0,0,19,1,19,2005,2013
+PW,帕劳,Oceania,booking_com,consumer_review,1,1,0,0,1,1,1,2023,2023
+PY,巴拉圭,Latin America and the Caribbean,inat_notes,nature_note,1,1,0,1,0,1,1,2019,2019
+QA,卡塔尔,Asia,booking_com,consumer_review,61,61,0,0,61,1,61,2023,2023
+RE,留尼汪,Africa,inat_notes,nature_note,1,1,0,1,0,1,1,2019,2019
+RO,罗马尼亚,Europe,booking_com,consumer_review,192,192,0,0,192,1,192,2023,2023
+RO,罗马尼亚,Europe,cmu,citizen_report,2,0,0,2,2,1,2,2022,2023
+RO,罗马尼亚,Europe,dnoses,citizen_report,1,0,0,1,1,1,1,2019,2019
+RO,罗马尼亚,Europe,inat_notes,nature_note,16,16,0,16,0,1,16,2018,2026
+RO,罗马尼亚,Europe,webis_2014,consumer_review,3,3,0,0,3,1,3,2010,2013
+RS,塞尔维亚,Europe,booking_com,consumer_review,110,110,0,0,110,1,110,2023,2023
+RS,塞尔维亚,Europe,cmu,citizen_report,8,0,0,8,3,1,8,2019,2022
+RS,塞尔维亚,Europe,inat_notes,nature_note,5,5,0,5,0,1,5,2021,2024
+RS,塞尔维亚,Europe,webis_2014,consumer_review,1,1,0,0,1,1,1,2008,2008
+RU,俄罗斯联邦,Europe,cmu,citizen_report,8,0,0,8,3,1,8,2018,2026
+RU,俄罗斯联邦,Europe,dnoses,citizen_report,4,0,0,4,4,1,4,2020,2020
+RU,俄罗斯联邦,Europe,inat_fields,nature_note,2,2,0,2,0,1,2,2026,2026
+RU,俄罗斯联邦,Europe,inat_notes,nature_note,369,369,0,369,0,1,369,2008,2026
+RU,俄罗斯联邦,Europe,osm_notes,community_note,14,14,0,14,14,1,14,2017,2025
+RU,俄罗斯联邦,Europe,webis_2014,consumer_review,2,2,0,0,2,1,2,2012,2012
+RW,卢旺达,Africa,booking_com,consumer_review,1,1,0,0,1,1,1,2023,2023
+RW,卢旺达,Africa,inat_notes,nature_note,2,2,0,2,0,1,2,2016,2016
+SA,沙特阿拉伯,Asia,booking_com,consumer_review,245,245,0,0,245,1,245,2023,2023
+SA,沙特阿拉伯,Asia,cmu,citizen_report,8,0,0,8,3,1,8,2017,2024
+SA,沙特阿拉伯,Asia,inat_notes,nature_note,2,2,0,2,0,1,2,2021,2025
+SB,所罗门群岛,Oceania,published_accounts,documented_account,1,1,0,0,0,1,1,2018,2018
+SC,塞舌尔,Africa,booking_com,consumer_review,4,4,0,0,4,1,4,2023,2023
+SC,塞舌尔,Africa,inat_notes,nature_note,1,1,0,1,0,1,1,2020,2020
+SD,苏丹,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,2026,2026
+SE,瑞典,Europe,booking_com,consumer_review,189,189,0,0,189,1,189,2023,2023
+SE,瑞典,Europe,cmu,citizen_report,3,0,0,3,1,1,3,2022,2025
+SE,瑞典,Europe,dnoses,citizen_report,2,0,0,2,2,1,2,2019,2019
+SE,瑞典,Europe,inat_notes,nature_note,56,56,0,56,0,1,56,2012,2026
+SE,瑞典,Europe,inside_airbnb,consumer_review,1134,0,0,1134,1133,1,1134,2014,2026
+SE,瑞典,Europe,webis_2014,consumer_review,3,3,0,0,3,1,3,2008,2011
+SG,新加坡,Asia,booking_com,consumer_review,171,171,0,0,171,1,171,2023,2023
+SG,新加坡,Asia,cmu,citizen_report,3,0,0,3,2,1,3,2020,2020
+SG,新加坡,Asia,inat_notes,nature_note,35,35,0,35,0,1,35,2015,2026
+SG,新加坡,Asia,inside_airbnb,consumer_review,713,0,0,713,713,1,713,2012,2026
+SG,新加坡,Asia,webis_2014,consumer_review,48,48,0,0,48,1,48,2005,2013
+SH,圣赫勒拿,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,2025,2025
+SI,斯洛文尼亚,Europe,booking_com,consumer_review,93,93,0,0,93,1,93,2023,2023
+SI,斯洛文尼亚,Europe,dnoses,citizen_report,2,0,0,2,2,1,2,2020,2020
+SI,斯洛文尼亚,Europe,inat_fields,nature_note,1,1,0,1,0,1,1,2024,2024
+SI,斯洛文尼亚,Europe,inat_notes,nature_note,18,18,0,18,0,1,18,2022,2026
+SJ,斯瓦尔巴群岛和扬马延岛,Europe,published_accounts,documented_account,1,1,0,0,0,1,1,2025,2025
+SK,斯洛伐克,Europe,booking_com,consumer_review,53,53,0,0,53,1,53,2023,2023
+SK,斯洛伐克,Europe,inat_notes,nature_note,4,4,0,4,0,1,4,2021,2026
+SL,塞拉利昂,Africa,inat_notes,nature_note,1,1,0,1,0,1,1,2020,2020
+SM,圣马力诺,Europe,booking_com,consumer_review,1,1,0,0,1,1,1,2023,2023
+SN,塞内加尔,Africa,booking_com,consumer_review,1,1,0,0,1,1,1,2023,2023
+SO,索马里,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,2019,2019
+SR,苏里南,Latin America and the Caribbean,booking_com,consumer_review,1,1,0,0,1,1,1,2023,2023
+SS,南苏丹,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,2022,2022
+ST,圣多美和普林西比,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,2015,2015
+SV,萨尔瓦多,Latin America and the Caribbean,booking_com,consumer_review,6,6,0,0,6,1,6,2023,2023
+SV,萨尔瓦多,Latin America and the Caribbean,dnoses,citizen_report,1,0,0,1,1,1,1,2020,2020
+SV,萨尔瓦多,Latin America and the Caribbean,inat_notes,nature_note,6,6,0,6,0,1,6,2020,2026
+SX,圣马丁（荷属）,Latin America and the Caribbean,inat_notes,nature_note,2,2,0,2,0,1,2,2018,2019
+SY,阿拉伯叙利亚共和国,Asia,published_accounts,documented_account,1,1,0,0,0,1,1,2026,2026
+SZ,斯威士兰,Africa,booking_com,consumer_review,1,1,0,0,1,1,1,2023,2023
+TC,特克斯和凯科斯群岛,Latin America and the Caribbean,booking_com,consumer_review,2,2,0,0,2,1,2,2023,2023
+TD,乍得,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,2026,2026
+TF,法属南方领地,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,2023,2023
+TG,多哥,Africa,booking_com,consumer_review,1,1,0,0,1,1,1,2023,2023
+TH,泰国,Asia,booking_com,consumer_review,1086,1086,0,0,1086,1,1086,2023,2023
+TH,泰国,Asia,cmu,citizen_report,2,0,0,2,1,1,2,2024,2025
+TH,泰国,Asia,dnoses,citizen_report,1,0,0,1,1,1,1,2020,2020
+TH,泰国,Asia,inat_notes,nature_note,7,7,0,7,0,1,7,2019,2026
+TH,泰国,Asia,inside_airbnb,consumer_review,11053,0,0,11053,11052,1,11053,2013,2026
+TH,泰国,Asia,webis_2014,consumer_review,41,41,0,0,41,1,41,2004,2013
+TJ,塔吉克斯坦,Asia,published_accounts,documented_account,1,1,0,0,0,1,1,2024,2024
+TK,托克劳,Oceania,published_accounts,documented_account,1,1,0,0,0,1,1,2004,2004
+TL,东帝汶,Asia,inat_notes,nature_note,1,1,0,1,0,1,1,2022,2022
+TM,土库曼斯坦,Asia,published_accounts,documented_account,1,1,0,0,0,1,1,2012,2012
+TN,突尼斯,Africa,booking_com,consumer_review,21,21,0,0,21,1,21,2023,2023
+TN,突尼斯,Africa,cmu,citizen_report,1,0,0,1,0,1,1,2017,2017
+TN,突尼斯,Africa,inat_notes,nature_note,10,10,0,10,0,1,10,2022,2024
+TN,突尼斯,Africa,webis_2014,consumer_review,7,7,0,0,7,1,7,2006,2012
+TO,汤加,Oceania,published_accounts,documented_account,1,1,0,0,0,1,1,2022,2022
+TR,土耳其,Asia,booking_com,consumer_review,532,532,0,0,532,1,532,2023,2023
+TR,土耳其,Asia,cmu,citizen_report,2,0,0,2,1,1,2,2023,2024
+TR,土耳其,Asia,dnoses,citizen_report,25,0,0,25,25,1,25,2019,2021
+TR,土耳其,Asia,inat_notes,nature_note,21,21,0,21,0,1,21,2023,2026
+TR,土耳其,Asia,inside_airbnb,consumer_review,10485,0,0,10485,10484,1,10485,2011,2026
+TR,土耳其,Asia,osm_notes,community_note,3,3,0,3,3,1,3,2018,2023
+TR,土耳其,Asia,webis_2014,consumer_review,10,10,0,0,10,1,10,2007,2013
+TT,特立尼达和多巴哥,Latin America and the Caribbean,booking_com,consumer_review,2,2,0,0,2,1,2,2023,2023
+TT,特立尼达和多巴哥,Latin America and the Caribbean,cmu,citizen_report,1,0,0,1,1,1,1,2019,2019
+TT,特立尼达和多巴哥,Latin America and the Caribbean,inat_notes,nature_note,2,2,0,2,0,1,2,2019,2024
+TV,图瓦卢,Oceania,published_accounts,documented_account,1,1,0,0,0,1,1,2020,2020
+TW,台湾,Asia,booking_com,consumer_review,225,225,0,0,225,1,225,2023,2023
+TW,台湾,Asia,cmu,citizen_report,4,0,0,4,2,1,4,2016,2020
+TW,台湾,Asia,inat_notes,nature_note,35,35,0,35,0,1,35,2015,2026
+TW,台湾,Asia,inside_airbnb,consumer_review,4194,0,0,4194,4193,1,4194,2013,2026
+TW,台湾,Asia,webis_2014,consumer_review,2,2,0,0,2,1,2,2009,2009
+TZ,坦桑尼亚联合共和国,Africa,africa_dest,consumer_review,5,5,0,0,5,1,5,2018,2021
+TZ,坦桑尼亚联合共和国,Africa,booking_com,consumer_review,61,61,0,0,61,1,61,2023,2023
+TZ,坦桑尼亚联合共和国,Africa,inat_notes,nature_note,2,2,0,2,0,1,2,2019,2025
+TZ,坦桑尼亚联合共和国,Africa,webis_2014,consumer_review,6,6,0,0,6,1,6,2007,2011
+UA,乌克兰,Europe,booking_com,consumer_review,3,3,0,0,3,1,3,2023,2023
+UA,乌克兰,Europe,cmu,citizen_report,4,0,0,4,0,1,4,2017,2022
+UA,乌克兰,Europe,dnoses,citizen_report,1,0,0,1,1,1,1,2019,2019
+UA,乌克兰,Europe,inat_notes,nature_note,92,92,0,92,0,1,92,2020,2026
+UA,乌克兰,Europe,osm_notes,community_note,2,2,0,2,2,1,2,2014,2022
+UA,乌克兰,Europe,webis_2014,consumer_review,2,2,0,0,2,1,2,2007,2009
+UG,乌干达,Africa,booking_com,consumer_review,1,1,0,0,1,1,1,2023,2023
+UG,乌干达,Africa,dnoses,citizen_report,18,0,0,18,18,1,18,2020,2021
+UM,美国本土外小岛屿,Oceania,published_accounts,documented_account,1,0,1,0,0,1,0,2017,2017
+US,美利坚合众国,Northern America,cmu,citizen_report,210684,0,0,210684,190018,1,0,2016,2026
+US,美利坚合众国,Northern America,dnoses,citizen_report,51,0,0,51,49,1,0,2019,2021
+US,美利坚合众国,Northern America,inside_airbnb,consumer_review,15664,0,0,15664,15664,1,0,2009,2026
+US,美利坚合众国,Northern America,nyc311,government_service,214499,0,0,212564,83669,1,0,2010,2026
+UY,乌拉圭,Latin America and the Caribbean,booking_com,consumer_review,11,11,0,0,11,1,11,2023,2023
+UY,乌拉圭,Latin America and the Caribbean,inat_notes,nature_note,5,5,0,5,0,1,5,2022,2026
+UZ,乌兹别克斯坦,Asia,booking_com,consumer_review,20,20,0,0,20,1,20,2023,2023
+UZ,乌兹别克斯坦,Asia,osm_notes,community_note,1,1,0,1,1,1,1,2016,2016
+VA,教廷,Europe,published_accounts,documented_account,1,1,0,0,0,1,1,2005,2005
+VC,圣文森特和格林纳丁斯,Latin America and the Caribbean,booking_com,consumer_review,2,2,0,0,2,1,2,2023,2023
+VE,委内瑞拉玻利瓦尔共和国,Latin America and the Caribbean,inat_notes,nature_note,6,6,0,6,0,1,6,2021,2026
+VE,委内瑞拉玻利瓦尔共和国,Latin America and the Caribbean,webis_2014,consumer_review,1,1,0,0,1,1,1,2005,2005
+VG,英属维尔京群岛,Latin America and the Caribbean,published_accounts,documented_account,1,1,0,0,0,1,1,2020,2020
+VI,美属维尔京群岛,Latin America and the Caribbean,published_accounts,documented_account,1,0,1,0,0,1,0,2021,2021
+VN,越南,Asia,booking_com,consumer_review,524,524,0,0,524,1,524,2023,2023
+VN,越南,Asia,cmu,citizen_report,1,0,0,1,1,1,1,2019,2019
+VN,越南,Asia,inat_notes,nature_note,3,3,0,3,0,1,3,2024,2026
+VN,越南,Asia,osm_notes,community_note,1,1,0,1,1,1,1,2020,2020
+VN,越南,Asia,webis_2014,consumer_review,21,21,0,0,21,1,21,2006,2013
+VU,瓦努阿图,Oceania,booking_com,consumer_review,1,1,0,0,1,1,1,2023,2023
+VU,瓦努阿图,Oceania,webis_2014,consumer_review,2,2,0,0,2,1,2,2012,2012
+WF,瓦利斯群岛和富图纳群岛,Oceania,published_accounts,documented_account,1,1,0,0,0,1,1,2014,2014
+WS,萨摩亚,Oceania,booking_com,consumer_review,7,7,0,0,7,1,7,2023,2023
+WS,萨摩亚,Oceania,webis_2014,consumer_review,1,1,0,0,1,1,1,2010,2010
+XK,科索沃,Europe,booking_com,consumer_review,2,2,0,0,2,1,2,2023,2023
+XK,科索沃,Europe,inat_notes,nature_note,1,1,0,1,0,1,1,2024,2024
+YE,也门,Asia,published_accounts,documented_account,1,1,0,0,0,1,1,2016,2016
+YT,马约特,Africa,published_accounts,documented_account,1,1,0,0,0,1,1,2025,2025
+ZA,南非,Africa,africa_dest,consumer_review,3,3,0,0,3,1,3,2018,2020
+ZA,南非,Africa,booking_com,consumer_review,417,417,0,0,417,1,417,2023,2023
+ZA,南非,Africa,cmu,citizen_report,29,0,0,29,22,1,29,2022,2026
+ZA,南非,Africa,inat_notes,nature_note,436,436,0,436,0,1,436,2008,2026
+ZA,南非,Africa,inside_airbnb,consumer_review,4662,0,0,4662,4662,1,4662,2012,2026
+ZA,南非,Africa,webis_2014,consumer_review,14,14,0,0,14,1,14,2006,2013
+ZM,赞比亚,Africa,booking_com,consumer_review,1,1,0,0,1,1,1,2023,2023
+ZW,津巴布韦,Africa,booking_com,consumer_review,3,3,0,0,3,1,3,2023,2023
+ZW,津巴布韦,Africa,inat_notes,nature_note,6,6,0,6,0,1,6,2021,2025
+,,,cmu,citizen_report,40,0,0,38,0,0,,2017,2024
+,,,dnoses,citizen_report,6,0,0,6,0,0,,2019,2021
+,,,geograph,community_caption,5,0,0,5,0,0,,2008,2019

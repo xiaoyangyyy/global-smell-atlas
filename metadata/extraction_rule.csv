@@ -1,0 +1,19 @@
+﻿code,meaning_zh,rows_in_release,rows_supplemental
+review_affirmative_cue,多语种线索和否定、转述、歧义、语境规则。时间和地点线索另判。,634133,1410
+service_menu,固定类目筛选。混合选项另作标记。,253910,0
+app_description_lexicon,从应用的气味描述中提取关键词。并非化学鉴定。,148205,0
+app_scale,只有应用评分或没有可用气味描述。,62833,0
+native_menu,按结构化气味大类与小类转换为统一词表。,10321,0
+organism_note_context,筛选生物观察备注中的气味语境，保留来源与许可。,9812,19768
+patrol_reading,按香港新界东南项目公开查询系统的巡查点与当地时钟抽取。保留 0 级。,3487,0
+complaint_column_terms,只检索政府公开表中的反映事项，排除仅在处理答复出现的气味。,811,0
+patrol_panel,香港净化海港计划报告表 3.1。每个站点日合为一行，原始三份评分列在 patrols/hk_hats.csv。,468,0
+notification_detail_cue,澳洲登记册 EVENTDETAILS 含明确嗅觉词，从邻近描述提取关键词。,456,0
+caption_context_reviewed,社区照片说明先经线索筛选，再由模型复核语境，排除非气味用法和明显同次重复。,297,0
+organism_structured,从 iNaturalist 结构化气味字段中提取，包括明确表示无味的记录。,106,104
+mapped_note_screen,检索地图备注气味句并逐条筛查入选上下文。,101,0
+complaint_column_curated,只阅读中国大陆抽样批次的交办问题栏，逐条甄别明显气味描述，核实列单独保存。,87,0
+document_review,依据地名、原文气味语境及时间证据择取有出处的资料，中文摘要和场所编码见 published_accounts.csv。,69,0
+response_context_reviewed,复核工单处理答复中的气味措辞，单列为跟进提及。,45,0
+local_review_context,在公开评价研究语料中使用邻近词、排除规则及复核清单。,10,38
+botanical_remarks,筛选标本字段里的气味描述，剔除仅指物种名称或地名的匹配。,0,6338

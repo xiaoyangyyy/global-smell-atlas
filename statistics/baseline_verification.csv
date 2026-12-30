@@ -1,0 +1,13 @@
+﻿region,utc_year,local_zone,reference_reports,actual_reports,reference_peak_hour,reference_peak_reports,actual_peak_hour,actual_peak_reports,match_supplied_fields
+Allegheny County,2017,America/New_York,8377,8377,8,1210,8,1210,True
+Allegheny County,2018,America/New_York,9390,9390,8,1200,8,1200,True
+Allegheny County,2019,America/New_York,18350,18350,8,2336,8,2336,True
+Allegheny County,2020,America/New_York,19459,19459,8,2441,8,2441,True
+Allegheny County,2021,America/New_York,12693,12693,8,1738,8,1738,True
+Allegheny County,2022,America/New_York,10815,10815,8,1352,8,1352,True
+Allegheny County,2023,America/New_York,11387,11387,8,1481,8,1481,True
+Allegheny County,2024,America/New_York,11609,11609,8,1372,8,1372,True
+Allegheny County,2025,America/New_York,9287,9287,8,1094,8,1094,True
+Jefferson County,2024,America/Kentucky/Louisville,2012,2012,,,8,164,True
+Portland Area,2024,America/Los_Angeles,60,60,,,21,8,True
+Bay Area,2024,America/Los_Angeles,23,23,,,9,5,True

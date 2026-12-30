@@ -1,0 +1,10 @@
+﻿layer,rows,crs,purpose
+citizen_reports,221357,EPSG:4326,市民嗅觉上报，含未闻到或最低评分。坐标经过模糊处理
+reviews,578775,EPSG:4326,住宿评论，点位为房源网格或同一条评论关联的房源集群中心
+government_requests,236734,EPSG:4326,政府工单，按 odor_status 识别混合选项和咨询
+administrative_centres,932,EPSG:4326,行政区中心点，禁止用作精确投诉位置
+mapped_notes,101,EPSG:4326,地图备注描述，位置为标注对象。
+nature_notes,9918,EPSG:4326,位置舍入后的生物观察，仅含城市和近郊网格。不可当作环境浓度。
+community_captions,297,EPSG:4326,Geograph 照片主题位置。署名见 metadata/geograph_attribution.csv
+weather_stations,37,EPSG:4326,美国与加拿大气象站。关联键 station
+tri_site_years,7805,EPSG:4326,美国 EPA TRI 设施年度子集。按 inventory_year 与 tri_id 连接。原基准见 datum 字段，位置用于邻近性计算

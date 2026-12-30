@@ -1,0 +1,181 @@
+﻿source_country,country,eligible_reviews,in_scope
+Albania,AL,7208,True
+Algeria,DZ,42,True
+Andorra,AD,597,True
+Angola,AO,14,True
+Antigua and Barbuda,AG,94,True
+Argentina,AR,2122,True
+Armenia,AM,1312,True
+Aruba,AW,347,True
+Australia,AU,114995,True
+Austria,AT,16858,True
+Azerbaijan,AZ,905,True
+Bahamas,BS,116,True
+Bahrain,BH,1651,True
+Bangladesh,BD,139,True
+Barbados,BB,589,True
+Belgium,BE,11638,True
+Belize,BZ,622,True
+Benin,BJ,30,True
+Bermuda,BM,26,True
+Bhutan,BT,28,True
+Bolivia,BO,909,True
+"Bonaire, Saint Eustatius and Saba",BQ,62,True
+Bosnia and Herzegovina,BA,2315,True
+Botswana,BW,129,True
+Brazil,BR,2464,True
+Brunei Darussalam,BN,18,True
+Bulgaria,BG,6058,True
+Burundi,BI,11,True
+Cambodia,KH,4782,True
+Canada,CA,34159,True
+Cape Verde,CV,138,True
+Cayman Islands,KY,80,True
+Chile,CL,2380,True
+China,CN,1932,True
+Colombia,CO,4772,True
+Cook Islands,CK,483,True
+Costa Rica,CR,6645,True
+Cote d'Ivoire,CI,11,True
+Croatia,HR,15996,True
+Curaçao,CW,197,True
+Cyprus,CY,6147,True
+Czech Republic,CZ,11616,True
+Denmark,DK,5700,True
+Djibouti,DJ,11,True
+Dominica,DM,59,True
+Dominican Republic,DO,1029,True
+Ecuador,EC,1669,True
+Egypt,EG,12009,True
+El Salvador,SV,323,True
+Estonia,EE,3590,True
+Ethiopia,ET,247,True
+Faroe Islands,FO,96,True
+Fiji,FJ,1312,True
+Finland,FI,3669,True
+France,FR,57691,True
+French Polynesia,PF,429,True
+Gambia,GM,54,True
+Georgia,GE,5386,True
+Germany,DE,41574,True
+Ghana,GH,197,True
+Gibraltar,GI,128,True
+Greece,GR,51658,True
+Greenland,GL,43,True
+Grenada,GD,159,True
+Guadeloupe,GP,10,True
+Guam,GU,82,False
+Guatemala,GT,1258,True
+Haiti,HT,16,True
+Honduras,HN,132,True
+Hong Kong,HK,3045,True
+Hungary,HU,8550,True
+Iceland,IS,10262,True
+India,IN,25851,True
+Indonesia,ID,33327,True
+Iraq,IQ,45,True
+Ireland,IE,29088,True
+Isle of Man,IM,13,True
+Israel,IL,4058,True
+Italy,IT,119945,True
+Jamaica,JM,737,True
+Japan,JP,46610,True
+Jordan,JO,5715,True
+Kazakhstan,KZ,411,True
+Kenya,KE,1627,True
+"Korea, South",KR,7611,True
+Kosovo,XK,394,True
+Kuwait,KW,439,True
+Kyrgyzstan,KG,569,True
+Laos,LA,2066,True
+Latvia,LV,2257,True
+Lebanon,LB,513,True
+Liechtenstein,LI,147,True
+Lithuania,LT,2426,True
+Luxembourg,LU,1278,True
+Macau,MO,345,True
+Macedonia,MK,1873,True
+Madagascar,MG,84,True
+Malawi,MW,33,True
+Malaysia,MY,30285,True
+Maldives,MV,1276,True
+Malta,MT,4001,True
+Mauritius,MU,856,True
+Mexico,MX,11928,True
+Moldova,MD,171,True
+Monaco,MC,105,True
+Mongolia,MN,89,True
+Montenegro,ME,3813,True
+Morocco,MA,12901,True
+Mozambique,MZ,177,True
+Myanmar,MM,77,True
+Namibia,NA,882,True
+Nepal,NP,1649,True
+Netherlands,NL,17176,True
+New Caledonia,NC,75,True
+New Zealand,NZ,38259,True
+Nicaragua,NI,675,True
+Nigeria,NG,123,True
+Norfolk Island,NF,37,True
+Northern Cyprus,CY,524,True
+Norway,NO,6361,True
+Oman,OM,2388,True
+Pakistan,PK,928,True
+Palau,PW,10,True
+Palestine,PS,73,True
+Panama,PA,2163,True
+Papua New Guinea,PG,45,True
+Paraguay,PY,43,True
+Peru,PE,2598,True
+Philippines,PH,12788,True
+Poland,PL,16650,True
+Portugal,PT,37750,True
+Puerto Rico,PR,1227,False
+Qatar,QA,2450,True
+Reunion,RE,11,True
+Romania,RO,6998,True
+Rwanda,RW,234,True
+Saint Lucia,LC,260,True
+Saint Martin,MF,23,True
+Saint Vincent and the Grenadines,VC,52,True
+Samoa,WS,410,True
+San Marino,SM,92,True
+Sao Tome and Principe,ST,11,True
+Saudi Arabia,SA,8643,True
+Senegal,SN,88,True
+Serbia,RS,3527,True
+Seychelles,SC,745,True
+Singapore,SG,6264,True
+Slovakia,SK,2762,True
+Slovenia,SI,6336,True
+Solomon Islands,SB,19,True
+South Africa,ZA,27875,True
+Spain,ES,83785,True
+Sri Lanka,LK,10201,True
+Suriname,SR,30,True
+Swaziland,SZ,181,True
+Sweden,SE,9471,True
+Switzerland,CH,15046,True
+Taiwan,TW,5831,True
+Tajikistan,TJ,28,True
+Tanzania,TZ,3203,True
+Thailand,TH,39149,True
+Togo,TG,13,True
+Tonga,TO,53,True
+Trinidad and Tobago,TT,243,True
+Tunisia,TN,803,True
+Turkey,TR,25284,True
+Turks and Caicos Islands,TC,125,True
+Uganda,UG,284,True
+Ukraine,UA,365,True
+United Arab Emirates,AE,16044,True
+United Kingdom,GB,353742,True
+United States of America,US,206528,False
+Uruguay,UY,427,True
+Uzbekistan,UZ,1348,True
+Vanuatu,VU,230,True
+Venezuela,VE,13,True
+Vietnam,VN,25324,True
+"Virgin Islands, U.S.",VI,102,False
+Zambia,ZM,315,True
+Zimbabwe,ZW,302,True

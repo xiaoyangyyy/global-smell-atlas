@@ -1,0 +1,8 @@
+﻿sample,strata,rows_per_stratum,area_ceiling_within_stratum,n,area_codes,largest_area,largest_area_pct,us_rows,effective_areas
+world_six,6,3176,1588,19056,153,1588,8.33333,1587,23.594
+world_five,5,3176,1588,15880,153,1588,10.0,350,25.159
+world_area_2pct,1,33755,675,33755,153,675,1.9997,675,57.31
+world_area_1pct,1,2310,23,2310,153,23,0.99567,23,109.248
+non_us_five,5,3176,1588,15880,152,1588,10.0,0,24.813
+non_us_area_2pct,1,30952,619,30952,152,619,1.99987,0,57.462
+non_us_area_1pct,1,2203,22,2203,152,22,0.99864,0,108.975

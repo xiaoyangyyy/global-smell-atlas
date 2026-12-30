@@ -1,0 +1,9 @@
+﻿ghsl_2020,settlement_type,name_zh,urban_or_periurban
+10,water,水面,False
+11,very_low_density_rural,极低密度农村,False
+12,low_density_rural,低密度农村,False
+13,rural_cluster,农村聚落,False
+21,suburban_or_periurban,近郊或城郊,True
+22,semi_dense_urban_cluster,中等密度城镇聚落,True
+23,dense_urban_cluster,高密度城镇聚落,True
+30,urban_centre,城市中心区,True

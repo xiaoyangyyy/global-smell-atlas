@@ -1,0 +1,27 @@
+﻿code,meaning_zh,rows_in_release,rows_supplemental
+listing_point_and_market,房源公布位置舍入到 0.01 度，城市按来源市场名。位置并非气味来源。,568326,0
+service_site,政府工单指向的地点。可能缺坐标，可能为设施、投诉对象或服务位置。,227155,0
+offset_point_reported_postal_place,应用已扰动的上报点，城市取附近的美国邮政地名。邮编在空间容差内时使用。,210467,0
+accommodation_country,住宿设施所在国家或地区，非旅客国籍。无可核实城市时留空。,53962,0
+service_display_point,工单系统公开显示的地理位置，可能已经处理。,11633,0
+ward_or_city,按选区或城市归属。没有构造中心点。,10990,0
+listing_cluster_midpoint_and_market,一条评论关联多个近邻房源，取坐标范围中点后舍入到 0.01 度。,10449,0
+app_point_nearest_populated_place,应用点及同国邻近聚居地名称。,10308,0
+nature_nearest_populated_place,生物观测点，地名来自附近聚居地，无行政边界保证。,9806,16465
+patrol_checkpoint,实地巡查站号，见 patrols。原表无数值经纬度，未用设施或城市中心代替，亦非气味的源头坐标。,3955,0
+district_or_city,按辖区或城市归属。没有构造中心点。,2931,0
+review_city,评论对应的住宿、景点或设施所在城市。无可靠点位时不地理编码。,1400,1447
+case_administrative_area,案件行政区范围，无坐标。,1354,0
+neighbourhood_center,来源给出的片区代表坐标，部分缺失。不得按事发点理解。,1246,0
+offset_point_nearest_populated_place,应用已扰动的上报点和最近的同国聚居地，非严格行政区。,527,0
+photo_subject_nearest_populated_place,照片主题点，并按同国最近聚居地标名。不是相机或气味源位置。,282,0
+nature_point_only,舍入后的生物观测点，未指定城市。,112,3407
+note_nearest_populated_place,备注位置及附近聚居地。不能等同于气味来源。,98,0
+reported_area,原文明确提及的城市、社区、区域或岛屿，未给资料补坐标。,69,0
+offset_point_point_only,应用已扰动的上报点，缺少可靠的城市匹配。,44,0
+photo_subject_point_only,照片主题点，无可靠聚居地匹配。,15,0
+app_point_point_only,应用点，无可靠城市匹配。,13,0
+review_region,评价所涉的地区或目的地，无精确点位。,5,1
+note_point_only,地图备注位置，未指定聚居地。,3,0
+market_only,仅能确认属于某市场。,1,0
+specimen_grid,标本点位按 0.1 度舍入。不能解释为居民报告点。,0,6338

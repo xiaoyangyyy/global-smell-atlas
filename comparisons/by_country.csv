@@ -1,0 +1,706 @@
+﻿sample,comparison_region,country,n,first_year,last_year
+booking_2023_equal_10,Africa,EG,10,2023,2023
+booking_2023_equal_10,Africa,KE,10,2023,2023
+booking_2023_equal_10,Africa,MA,10,2023,2023
+booking_2023_equal_10,Africa,MU,10,2023,2023
+booking_2023_equal_10,Africa,TN,10,2023,2023
+booking_2023_equal_10,Africa,TZ,10,2023,2023
+booking_2023_equal_10,Africa,ZA,10,2023,2023
+booking_2023_equal_10,Asia,AE,10,2023,2023
+booking_2023_equal_10,Asia,AM,10,2023,2023
+booking_2023_equal_10,Asia,AZ,10,2023,2023
+booking_2023_equal_10,Asia,BH,10,2023,2023
+booking_2023_equal_10,Asia,CN,10,2023,2023
+booking_2023_equal_10,Asia,CY,10,2023,2023
+booking_2023_equal_10,Asia,GE,10,2023,2023
+booking_2023_equal_10,Asia,HK,10,2023,2023
+booking_2023_equal_10,Asia,ID,10,2023,2023
+booking_2023_equal_10,Asia,IL,10,2023,2023
+booking_2023_equal_10,Asia,IN,10,2023,2023
+booking_2023_equal_10,Asia,JO,10,2023,2023
+booking_2023_equal_10,Asia,JP,10,2023,2023
+booking_2023_equal_10,Asia,KG,10,2023,2023
+booking_2023_equal_10,Asia,KH,10,2023,2023
+booking_2023_equal_10,Asia,KR,10,2023,2023
+booking_2023_equal_10,Asia,LA,10,2023,2023
+booking_2023_equal_10,Asia,LK,10,2023,2023
+booking_2023_equal_10,Asia,MO,10,2023,2023
+booking_2023_equal_10,Asia,MV,10,2023,2023
+booking_2023_equal_10,Asia,MY,10,2023,2023
+booking_2023_equal_10,Asia,NP,10,2023,2023
+booking_2023_equal_10,Asia,OM,10,2023,2023
+booking_2023_equal_10,Asia,PH,10,2023,2023
+booking_2023_equal_10,Asia,PK,10,2023,2023
+booking_2023_equal_10,Asia,QA,10,2023,2023
+booking_2023_equal_10,Asia,SA,10,2023,2023
+booking_2023_equal_10,Asia,SG,10,2023,2023
+booking_2023_equal_10,Asia,TH,10,2023,2023
+booking_2023_equal_10,Asia,TR,10,2023,2023
+booking_2023_equal_10,Asia,TW,10,2023,2023
+booking_2023_equal_10,Asia,UZ,10,2023,2023
+booking_2023_equal_10,Asia,VN,10,2023,2023
+booking_2023_equal_10,Europe,AD,10,2023,2023
+booking_2023_equal_10,Europe,AL,10,2023,2023
+booking_2023_equal_10,Europe,AT,10,2023,2023
+booking_2023_equal_10,Europe,BA,10,2023,2023
+booking_2023_equal_10,Europe,BE,10,2023,2023
+booking_2023_equal_10,Europe,BG,10,2023,2023
+booking_2023_equal_10,Europe,CH,10,2023,2023
+booking_2023_equal_10,Europe,CZ,10,2023,2023
+booking_2023_equal_10,Europe,DE,10,2023,2023
+booking_2023_equal_10,Europe,DK,10,2023,2023
+booking_2023_equal_10,Europe,EE,10,2023,2023
+booking_2023_equal_10,Europe,ES,10,2023,2023
+booking_2023_equal_10,Europe,FI,10,2023,2023
+booking_2023_equal_10,Europe,FR,10,2023,2023
+booking_2023_equal_10,Europe,GB,10,2023,2023
+booking_2023_equal_10,Europe,GR,10,2023,2023
+booking_2023_equal_10,Europe,HR,10,2023,2023
+booking_2023_equal_10,Europe,HU,10,2023,2023
+booking_2023_equal_10,Europe,IE,10,2023,2023
+booking_2023_equal_10,Europe,IS,10,2023,2023
+booking_2023_equal_10,Europe,IT,10,2023,2023
+booking_2023_equal_10,Europe,LT,10,2023,2023
+booking_2023_equal_10,Europe,LU,10,2023,2023
+booking_2023_equal_10,Europe,LV,10,2023,2023
+booking_2023_equal_10,Europe,ME,10,2023,2023
+booking_2023_equal_10,Europe,MK,10,2023,2023
+booking_2023_equal_10,Europe,MT,10,2023,2023
+booking_2023_equal_10,Europe,NL,10,2023,2023
+booking_2023_equal_10,Europe,NO,10,2023,2023
+booking_2023_equal_10,Europe,PL,10,2023,2023
+booking_2023_equal_10,Europe,PT,10,2023,2023
+booking_2023_equal_10,Europe,RO,10,2023,2023
+booking_2023_equal_10,Europe,RS,10,2023,2023
+booking_2023_equal_10,Europe,SE,10,2023,2023
+booking_2023_equal_10,Europe,SI,10,2023,2023
+booking_2023_equal_10,Europe,SK,10,2023,2023
+booking_2023_equal_10,Latin America and the Caribbean,AR,10,2023,2023
+booking_2023_equal_10,Latin America and the Caribbean,AW,10,2023,2023
+booking_2023_equal_10,Latin America and the Caribbean,BO,10,2023,2023
+booking_2023_equal_10,Latin America and the Caribbean,BR,10,2023,2023
+booking_2023_equal_10,Latin America and the Caribbean,CL,10,2023,2023
+booking_2023_equal_10,Latin America and the Caribbean,CO,10,2023,2023
+booking_2023_equal_10,Latin America and the Caribbean,CR,10,2023,2023
+booking_2023_equal_10,Latin America and the Caribbean,DO,10,2023,2023
+booking_2023_equal_10,Latin America and the Caribbean,EC,10,2023,2023
+booking_2023_equal_10,Latin America and the Caribbean,GT,10,2023,2023
+booking_2023_equal_10,Latin America and the Caribbean,JM,10,2023,2023
+booking_2023_equal_10,Latin America and the Caribbean,MX,10,2023,2023
+booking_2023_equal_10,Latin America and the Caribbean,PA,10,2023,2023
+booking_2023_equal_10,Latin America and the Caribbean,PE,10,2023,2023
+booking_2023_equal_10,Latin America and the Caribbean,UY,10,2023,2023
+booking_2023_equal_10,Northern America,CA,10,2023,2023
+booking_2023_equal_10,Oceania,AU,10,2023,2023
+booking_2023_equal_10,Oceania,FJ,10,2023,2023
+booking_2023_equal_10,Oceania,NZ,10,2023,2023
+country_equal_10,Africa,EG,10,2007,2023
+country_equal_10,Africa,KE,10,2021,2026
+country_equal_10,Africa,MA,10,2012,2023
+country_equal_10,Africa,MU,10,2023,2023
+country_equal_10,Africa,TN,10,2006,2023
+country_equal_10,Africa,TZ,10,2011,2023
+country_equal_10,Africa,ZA,10,2021,2026
+country_equal_10,Asia,AE,10,2023,2023
+country_equal_10,Asia,AM,10,2023,2023
+country_equal_10,Asia,AZ,10,2023,2023
+country_equal_10,Asia,BD,10,2013,2025
+country_equal_10,Asia,BH,10,2005,2023
+country_equal_10,Asia,CN,10,2007,2023
+country_equal_10,Asia,CY,10,2023,2023
+country_equal_10,Asia,GE,10,2023,2023
+country_equal_10,Asia,HK,10,2016,2026
+country_equal_10,Asia,ID,10,2010,2023
+country_equal_10,Asia,IL,10,2023,2023
+country_equal_10,Asia,IN,10,2023,2023
+country_equal_10,Asia,JO,10,2023,2023
+country_equal_10,Asia,JP,10,2022,2026
+country_equal_10,Asia,KG,10,2023,2023
+country_equal_10,Asia,KH,10,2023,2023
+country_equal_10,Asia,KR,10,2010,2023
+country_equal_10,Asia,LA,10,2023,2023
+country_equal_10,Asia,LK,10,2016,2023
+country_equal_10,Asia,MO,10,2023,2023
+country_equal_10,Asia,MV,10,2023,2023
+country_equal_10,Asia,MY,10,2012,2023
+country_equal_10,Asia,NP,10,2010,2023
+country_equal_10,Asia,OM,10,2015,2024
+country_equal_10,Asia,PH,10,2023,2023
+country_equal_10,Asia,PK,10,2023,2023
+country_equal_10,Asia,QA,10,2023,2023
+country_equal_10,Asia,SA,10,2023,2023
+country_equal_10,Asia,SG,10,2007,2026
+country_equal_10,Asia,TH,10,2017,2026
+country_equal_10,Asia,TR,10,2022,2026
+country_equal_10,Asia,TW,10,2023,2026
+country_equal_10,Asia,UZ,10,2023,2023
+country_equal_10,Asia,VN,10,2023,2023
+country_equal_10,Europe,AD,10,2023,2023
+country_equal_10,Europe,AL,10,2023,2023
+country_equal_10,Europe,AT,10,2022,2026
+country_equal_10,Europe,BA,10,2023,2023
+country_equal_10,Europe,BE,10,2018,2026
+country_equal_10,Europe,BG,10,2023,2023
+country_equal_10,Europe,CH,10,2018,2026
+country_equal_10,Europe,CZ,10,2017,2026
+country_equal_10,Europe,DE,10,2007,2026
+country_equal_10,Europe,DK,10,2019,2026
+country_equal_10,Europe,EE,10,2023,2023
+country_equal_10,Europe,ES,10,2018,2026
+country_equal_10,Europe,FI,10,2006,2023
+country_equal_10,Europe,FR,10,2018,2026
+country_equal_10,Europe,GB,10,2020,2026
+country_equal_10,Europe,GR,10,2018,2026
+country_equal_10,Europe,HR,10,2007,2023
+country_equal_10,Europe,HU,10,2019,2026
+country_equal_10,Europe,IE,10,2023,2026
+country_equal_10,Europe,IS,10,2023,2023
+country_equal_10,Europe,IT,10,2017,2026
+country_equal_10,Europe,LT,10,2023,2023
+country_equal_10,Europe,LU,10,2009,2023
+country_equal_10,Europe,LV,10,2019,2026
+country_equal_10,Europe,ME,10,2023,2023
+country_equal_10,Europe,MK,10,2023,2023
+country_equal_10,Europe,MT,10,2014,2026
+country_equal_10,Europe,NL,10,2007,2026
+country_equal_10,Europe,NO,10,2020,2026
+country_equal_10,Europe,PL,10,2023,2023
+country_equal_10,Europe,PT,10,2016,2025
+country_equal_10,Europe,RO,10,2023,2023
+country_equal_10,Europe,RS,10,2023,2023
+country_equal_10,Europe,SE,10,2022,2026
+country_equal_10,Europe,SI,10,2023,2023
+country_equal_10,Europe,SK,10,2023,2023
+country_equal_10,Latin America and the Caribbean,AR,10,2018,2026
+country_equal_10,Latin America and the Caribbean,AW,10,2023,2023
+country_equal_10,Latin America and the Caribbean,BO,10,2012,2023
+country_equal_10,Latin America and the Caribbean,BR,10,2014,2026
+country_equal_10,Latin America and the Caribbean,BZ,10,2018,2026
+country_equal_10,Latin America and the Caribbean,CL,10,2018,2026
+country_equal_10,Latin America and the Caribbean,CO,10,2023,2026
+country_equal_10,Latin America and the Caribbean,CR,10,2023,2023
+country_equal_10,Latin America and the Caribbean,DO,10,2023,2023
+country_equal_10,Latin America and the Caribbean,EC,10,2023,2023
+country_equal_10,Latin America and the Caribbean,GT,10,2012,2023
+country_equal_10,Latin America and the Caribbean,JM,10,2023,2023
+country_equal_10,Latin America and the Caribbean,MX,10,2022,2026
+country_equal_10,Latin America and the Caribbean,PA,10,2010,2023
+country_equal_10,Latin America and the Caribbean,PE,10,2012,2023
+country_equal_10,Latin America and the Caribbean,UY,10,2023,2023
+country_equal_10,Northern America,CA,10,2019,2026
+country_equal_10,Northern America,US,10,2019,2026
+country_equal_10,Oceania,AU,10,2023,2026
+country_equal_10,Oceania,FJ,10,2011,2023
+country_equal_10,Oceania,NZ,10,2019,2026
+country_equal_100,Africa,EG,100,2007,2023
+country_equal_100,Africa,KE,100,2017,2026
+country_equal_100,Africa,MA,100,2010,2023
+country_equal_100,Africa,ZA,100,2010,2026
+country_equal_100,Asia,AE,100,2010,2023
+country_equal_100,Asia,CN,100,2006,2023
+country_equal_100,Asia,CY,100,2006,2023
+country_equal_100,Asia,GE,100,2023,2023
+country_equal_100,Asia,HK,100,2014,2026
+country_equal_100,Asia,ID,100,2007,2023
+country_equal_100,Asia,IN,100,2010,2023
+country_equal_100,Asia,JP,100,2015,2026
+country_equal_100,Asia,KH,100,2012,2023
+country_equal_100,Asia,KR,100,2007,2023
+country_equal_100,Asia,LK,100,2009,2023
+country_equal_100,Asia,MY,100,2012,2023
+country_equal_100,Asia,OM,100,2010,2024
+country_equal_100,Asia,PH,100,2011,2023
+country_equal_100,Asia,SA,100,2023,2023
+country_equal_100,Asia,SG,100,2007,2026
+country_equal_100,Asia,TH,100,2016,2026
+country_equal_100,Asia,TR,100,2013,2026
+country_equal_100,Asia,TW,100,2015,2026
+country_equal_100,Asia,VN,100,2009,2023
+country_equal_100,Europe,AT,100,2016,2026
+country_equal_100,Europe,BE,100,2015,2026
+country_equal_100,Europe,BG,100,2023,2023
+country_equal_100,Europe,CH,100,2016,2026
+country_equal_100,Europe,CZ,100,2017,2026
+country_equal_100,Europe,DE,100,2007,2026
+country_equal_100,Europe,DK,100,2013,2026
+country_equal_100,Europe,ES,100,2015,2026
+country_equal_100,Europe,FR,100,2017,2026
+country_equal_100,Europe,GB,100,2012,2026
+country_equal_100,Europe,GR,100,2016,2026
+country_equal_100,Europe,HR,100,2007,2023
+country_equal_100,Europe,HU,100,2016,2026
+country_equal_100,Europe,IE,100,2017,2026
+country_equal_100,Europe,IS,100,2007,2023
+country_equal_100,Europe,IT,100,2008,2026
+country_equal_100,Europe,LV,100,2016,2026
+country_equal_100,Europe,MT,100,2014,2026
+country_equal_100,Europe,NL,100,2007,2026
+country_equal_100,Europe,NO,100,2016,2026
+country_equal_100,Europe,PL,100,2007,2023
+country_equal_100,Europe,PT,100,2016,2026
+country_equal_100,Europe,RO,100,2011,2023
+country_equal_100,Europe,RS,100,2008,2023
+country_equal_100,Europe,SE,100,2018,2026
+country_equal_100,Latin America and the Caribbean,AR,100,2013,2026
+country_equal_100,Latin America and the Caribbean,BR,100,2013,2026
+country_equal_100,Latin America and the Caribbean,BZ,100,2016,2026
+country_equal_100,Latin America and the Caribbean,CL,100,2012,2026
+country_equal_100,Latin America and the Caribbean,CO,100,2017,2026
+country_equal_100,Latin America and the Caribbean,CR,100,2005,2023
+country_equal_100,Latin America and the Caribbean,MX,100,2003,2026
+country_equal_100,Northern America,CA,100,2006,2026
+country_equal_100,Northern America,US,100,2012,2026
+country_equal_100,Oceania,AU,100,2015,2026
+country_equal_100,Oceania,NZ,100,2017,2026
+regions_equal,Africa,BW,1,2023,2023
+regions_equal,Africa,CV,2,2010,2023
+regions_equal,Africa,DZ,1,2023,2023
+regions_equal,Africa,EG,183,2007,2023
+regions_equal,Africa,ET,4,2023,2023
+regions_equal,Africa,GH,5,2023,2023
+regions_equal,Africa,GM,1,2023,2023
+regions_equal,Africa,KE,842,2010,2026
+regions_equal,Africa,MA,401,2006,2023
+regions_equal,Africa,MG,1,2023,2023
+regions_equal,Africa,MU,19,2023,2023
+regions_equal,Africa,MZ,6,2006,2023
+regions_equal,Africa,NA,4,2009,2023
+regions_equal,Africa,NG,5,2023,2023
+regions_equal,Africa,RW,1,2023,2023
+regions_equal,Africa,SC,4,2023,2023
+regions_equal,Africa,SN,1,2023,2023
+regions_equal,Africa,SZ,1,2023,2023
+regions_equal,Africa,TG,1,2023,2023
+regions_equal,Africa,TN,28,2006,2023
+regions_equal,Africa,TZ,72,2007,2023
+regions_equal,Africa,UG,1,2023,2023
+regions_equal,Africa,ZA,5096,2006,2026
+regions_equal,Africa,ZM,1,2023,2023
+regions_equal,Africa,ZW,3,2023,2023
+regions_equal,Asia,AE,373,2009,2023
+regions_equal,Asia,AM,21,2010,2023
+regions_equal,Asia,AZ,23,2023,2023
+regions_equal,Asia,BD,10,2013,2025
+regions_equal,Asia,BH,72,2005,2023
+regions_equal,Asia,BN,1,2023,2023
+regions_equal,Asia,CN,116,2005,2023
+regions_equal,Asia,CY,155,2006,2023
+regions_equal,Asia,GE,117,2023,2023
+regions_equal,Asia,HK,373,2013,2026
+regions_equal,Asia,ID,373,2007,2023
+regions_equal,Asia,IL,90,2009,2023
+regions_equal,Asia,IN,373,2008,2023
+regions_equal,Asia,IQ,1,2023,2023
+regions_equal,Asia,JO,97,2011,2023
+regions_equal,Asia,JP,374,2015,2026
+regions_equal,Asia,KG,11,2023,2023
+regions_equal,Asia,KH,102,2012,2023
+regions_equal,Asia,KR,214,2007,2023
+regions_equal,Asia,KW,4,2023,2023
+regions_equal,Asia,KZ,8,2023,2023
+regions_equal,Asia,LA,34,2023,2023
+regions_equal,Asia,LB,8,2011,2023
+regions_equal,Asia,LK,329,2007,2023
+regions_equal,Asia,MM,4,2013,2023
+regions_equal,Asia,MN,2,2012,2012
+regions_equal,Asia,MO,18,2023,2023
+regions_equal,Asia,MV,27,2023,2023
+regions_equal,Asia,MY,373,2006,2023
+regions_equal,Asia,NP,27,2009,2023
+regions_equal,Asia,OM,373,2010,2025
+regions_equal,Asia,PH,373,2006,2023
+regions_equal,Asia,PK,17,2023,2023
+regions_equal,Asia,QA,61,2023,2023
+regions_equal,Asia,SA,245,2023,2023
+regions_equal,Asia,SG,373,2005,2026
+regions_equal,Asia,TH,373,2010,2026
+regions_equal,Asia,TR,373,2013,2026
+regions_equal,Asia,TW,373,2014,2026
+regions_equal,Asia,UZ,20,2023,2023
+regions_equal,Asia,VN,373,2006,2023
+regions_equal,Europe,AD,14,2023,2023
+regions_equal,Europe,AL,80,2023,2023
+regions_equal,Europe,AT,254,2014,2026
+regions_equal,Europe,BA,57,2023,2023
+regions_equal,Europe,BE,254,2015,2026
+regions_equal,Europe,BG,195,2023,2023
+regions_equal,Europe,BY,1,2011,2011
+regions_equal,Europe,CH,254,2013,2026
+regions_equal,Europe,CZ,254,2013,2026
+regions_equal,Europe,DE,254,2007,2026
+regions_equal,Europe,DK,254,2011,2026
+regions_equal,Europe,EE,80,2023,2023
+regions_equal,Europe,ES,254,2013,2026
+regions_equal,Europe,FI,40,2006,2023
+regions_equal,Europe,FR,254,2012,2026
+regions_equal,Europe,GB,254,2006,2026
+regions_equal,Europe,GI,1,2023,2023
+regions_equal,Europe,GR,254,2016,2026
+regions_equal,Europe,HR,228,2006,2023
+regions_equal,Europe,HU,254,2016,2026
+regions_equal,Europe,IE,254,2011,2026
+regions_equal,Europe,IM,1,2023,2023
+regions_equal,Europe,IS,230,2007,2023
+regions_equal,Europe,IT,255,2008,2026
+regions_equal,Europe,LT,60,2007,2023
+regions_equal,Europe,LU,42,2009,2023
+regions_equal,Europe,LV,254,2016,2026
+regions_equal,Europe,MC,1,2023,2023
+regions_equal,Europe,MD,6,2023,2023
+regions_equal,Europe,ME,68,2023,2023
+regions_equal,Europe,MK,37,2023,2023
+regions_equal,Europe,MT,254,2014,2026
+regions_equal,Europe,NL,254,2007,2026
+regions_equal,Europe,NO,254,2011,2026
+regions_equal,Europe,PL,254,2007,2023
+regions_equal,Europe,PT,254,2015,2026
+regions_equal,Europe,RO,195,2010,2023
+regions_equal,Europe,RS,111,2008,2023
+regions_equal,Europe,RU,2,2012,2012
+regions_equal,Europe,SE,254,2008,2026
+regions_equal,Europe,SI,93,2023,2023
+regions_equal,Europe,SK,53,2023,2023
+regions_equal,Europe,SM,1,2023,2023
+regions_equal,Europe,UA,5,2007,2023
+regions_equal,Europe,XK,2,2023,2023
+regions_equal,Latin America and the Caribbean,AR,1097,2007,2026
+regions_equal,Latin America and the Caribbean,AW,11,2023,2023
+regions_equal,Latin America and the Caribbean,BB,8,2023,2023
+regions_equal,Latin America and the Caribbean,BO,16,2012,2023
+regions_equal,Latin America and the Caribbean,BQ,1,2023,2023
+regions_equal,Latin America and the Caribbean,BR,1097,2006,2026
+regions_equal,Latin America and the Caribbean,BS,2,2023,2023
+regions_equal,Latin America and the Caribbean,BZ,823,2006,2026
+regions_equal,Latin America and the Caribbean,CL,1096,2009,2026
+regions_equal,Latin America and the Caribbean,CO,1096,2010,2026
+regions_equal,Latin America and the Caribbean,CR,114,2005,2023
+regions_equal,Latin America and the Caribbean,CW,6,2023,2023
+regions_equal,Latin America and the Caribbean,DO,31,2023,2023
+regions_equal,Latin America and the Caribbean,EC,27,2023,2023
+regions_equal,Latin America and the Caribbean,GD,1,2023,2023
+regions_equal,Latin America and the Caribbean,GT,28,2012,2023
+regions_equal,Latin America and the Caribbean,HN,3,2007,2023
+regions_equal,Latin America and the Caribbean,JM,15,2023,2023
+regions_equal,Latin America and the Caribbean,MX,1097,2003,2026
+regions_equal,Latin America and the Caribbean,NI,6,2023,2023
+regions_equal,Latin America and the Caribbean,PA,49,2006,2023
+regions_equal,Latin America and the Caribbean,PE,35,2010,2023
+regions_equal,Latin America and the Caribbean,SR,1,2023,2023
+regions_equal,Latin America and the Caribbean,SV,6,2023,2023
+regions_equal,Latin America and the Caribbean,TC,2,2023,2023
+regions_equal,Latin America and the Caribbean,TT,2,2023,2023
+regions_equal,Latin America and the Caribbean,UY,11,2023,2023
+regions_equal,Latin America and the Caribbean,VC,2,2023,2023
+regions_equal,Latin America and the Caribbean,VE,1,2005,2005
+regions_equal,Northern America,CA,3342,2004,2026
+regions_equal,Northern America,GL,1,2023,2023
+regions_equal,Northern America,US,3341,2011,2026
+regions_equal,Oceania,AU,3323,2012,2026
+regions_equal,Oceania,CK,3,2007,2023
+regions_equal,Oceania,FJ,14,2011,2023
+regions_equal,Oceania,NC,3,2023,2023
+regions_equal,Oceania,NZ,3322,2007,2026
+regions_equal,Oceania,PF,6,2007,2023
+regions_equal,Oceania,PG,1,2023,2023
+regions_equal,Oceania,PW,1,2023,2023
+regions_equal,Oceania,VU,3,2012,2023
+regions_equal,Oceania,WS,8,2010,2023
+regions_equal_non_us,Africa,BW,1,2023,2023
+regions_equal_non_us,Africa,CV,2,2010,2023
+regions_equal_non_us,Africa,DZ,1,2023,2023
+regions_equal_non_us,Africa,EG,183,2007,2023
+regions_equal_non_us,Africa,ET,4,2023,2023
+regions_equal_non_us,Africa,GH,5,2023,2023
+regions_equal_non_us,Africa,GM,1,2023,2023
+regions_equal_non_us,Africa,KE,842,2010,2026
+regions_equal_non_us,Africa,MA,401,2006,2023
+regions_equal_non_us,Africa,MG,1,2023,2023
+regions_equal_non_us,Africa,MU,19,2023,2023
+regions_equal_non_us,Africa,MZ,6,2006,2023
+regions_equal_non_us,Africa,NA,4,2009,2023
+regions_equal_non_us,Africa,NG,5,2023,2023
+regions_equal_non_us,Africa,RW,1,2023,2023
+regions_equal_non_us,Africa,SC,4,2023,2023
+regions_equal_non_us,Africa,SN,1,2023,2023
+regions_equal_non_us,Africa,SZ,1,2023,2023
+regions_equal_non_us,Africa,TG,1,2023,2023
+regions_equal_non_us,Africa,TN,28,2006,2023
+regions_equal_non_us,Africa,TZ,72,2007,2023
+regions_equal_non_us,Africa,UG,1,2023,2023
+regions_equal_non_us,Africa,ZA,5096,2006,2026
+regions_equal_non_us,Africa,ZM,1,2023,2023
+regions_equal_non_us,Africa,ZW,3,2023,2023
+regions_equal_non_us,Asia,AE,373,2009,2023
+regions_equal_non_us,Asia,AM,21,2010,2023
+regions_equal_non_us,Asia,AZ,23,2023,2023
+regions_equal_non_us,Asia,BD,10,2013,2025
+regions_equal_non_us,Asia,BH,72,2005,2023
+regions_equal_non_us,Asia,BN,1,2023,2023
+regions_equal_non_us,Asia,CN,116,2005,2023
+regions_equal_non_us,Asia,CY,155,2006,2023
+regions_equal_non_us,Asia,GE,117,2023,2023
+regions_equal_non_us,Asia,HK,373,2013,2026
+regions_equal_non_us,Asia,ID,373,2007,2023
+regions_equal_non_us,Asia,IL,90,2009,2023
+regions_equal_non_us,Asia,IN,373,2008,2023
+regions_equal_non_us,Asia,IQ,1,2023,2023
+regions_equal_non_us,Asia,JO,97,2011,2023
+regions_equal_non_us,Asia,JP,374,2015,2026
+regions_equal_non_us,Asia,KG,11,2023,2023
+regions_equal_non_us,Asia,KH,102,2012,2023
+regions_equal_non_us,Asia,KR,214,2007,2023
+regions_equal_non_us,Asia,KW,4,2023,2023
+regions_equal_non_us,Asia,KZ,8,2023,2023
+regions_equal_non_us,Asia,LA,34,2023,2023
+regions_equal_non_us,Asia,LB,8,2011,2023
+regions_equal_non_us,Asia,LK,329,2007,2023
+regions_equal_non_us,Asia,MM,4,2013,2023
+regions_equal_non_us,Asia,MN,2,2012,2012
+regions_equal_non_us,Asia,MO,18,2023,2023
+regions_equal_non_us,Asia,MV,27,2023,2023
+regions_equal_non_us,Asia,MY,373,2006,2023
+regions_equal_non_us,Asia,NP,27,2009,2023
+regions_equal_non_us,Asia,OM,373,2010,2025
+regions_equal_non_us,Asia,PH,373,2006,2023
+regions_equal_non_us,Asia,PK,17,2023,2023
+regions_equal_non_us,Asia,QA,61,2023,2023
+regions_equal_non_us,Asia,SA,245,2023,2023
+regions_equal_non_us,Asia,SG,373,2005,2026
+regions_equal_non_us,Asia,TH,373,2010,2026
+regions_equal_non_us,Asia,TR,373,2013,2026
+regions_equal_non_us,Asia,TW,373,2014,2026
+regions_equal_non_us,Asia,UZ,20,2023,2023
+regions_equal_non_us,Asia,VN,373,2006,2023
+regions_equal_non_us,Europe,AD,14,2023,2023
+regions_equal_non_us,Europe,AL,80,2023,2023
+regions_equal_non_us,Europe,AT,254,2014,2026
+regions_equal_non_us,Europe,BA,57,2023,2023
+regions_equal_non_us,Europe,BE,254,2015,2026
+regions_equal_non_us,Europe,BG,195,2023,2023
+regions_equal_non_us,Europe,BY,1,2011,2011
+regions_equal_non_us,Europe,CH,254,2013,2026
+regions_equal_non_us,Europe,CZ,254,2013,2026
+regions_equal_non_us,Europe,DE,254,2007,2026
+regions_equal_non_us,Europe,DK,254,2011,2026
+regions_equal_non_us,Europe,EE,80,2023,2023
+regions_equal_non_us,Europe,ES,254,2013,2026
+regions_equal_non_us,Europe,FI,40,2006,2023
+regions_equal_non_us,Europe,FR,254,2012,2026
+regions_equal_non_us,Europe,GB,254,2006,2026
+regions_equal_non_us,Europe,GI,1,2023,2023
+regions_equal_non_us,Europe,GR,254,2016,2026
+regions_equal_non_us,Europe,HR,228,2006,2023
+regions_equal_non_us,Europe,HU,254,2016,2026
+regions_equal_non_us,Europe,IE,254,2011,2026
+regions_equal_non_us,Europe,IM,1,2023,2023
+regions_equal_non_us,Europe,IS,230,2007,2023
+regions_equal_non_us,Europe,IT,255,2008,2026
+regions_equal_non_us,Europe,LT,60,2007,2023
+regions_equal_non_us,Europe,LU,42,2009,2023
+regions_equal_non_us,Europe,LV,254,2016,2026
+regions_equal_non_us,Europe,MC,1,2023,2023
+regions_equal_non_us,Europe,MD,6,2023,2023
+regions_equal_non_us,Europe,ME,68,2023,2023
+regions_equal_non_us,Europe,MK,37,2023,2023
+regions_equal_non_us,Europe,MT,254,2014,2026
+regions_equal_non_us,Europe,NL,254,2007,2026
+regions_equal_non_us,Europe,NO,254,2011,2026
+regions_equal_non_us,Europe,PL,254,2007,2023
+regions_equal_non_us,Europe,PT,254,2015,2026
+regions_equal_non_us,Europe,RO,195,2010,2023
+regions_equal_non_us,Europe,RS,111,2008,2023
+regions_equal_non_us,Europe,RU,2,2012,2012
+regions_equal_non_us,Europe,SE,254,2008,2026
+regions_equal_non_us,Europe,SI,93,2023,2023
+regions_equal_non_us,Europe,SK,53,2023,2023
+regions_equal_non_us,Europe,SM,1,2023,2023
+regions_equal_non_us,Europe,UA,5,2007,2023
+regions_equal_non_us,Europe,XK,2,2023,2023
+regions_equal_non_us,Latin America and the Caribbean,AR,1097,2007,2026
+regions_equal_non_us,Latin America and the Caribbean,AW,11,2023,2023
+regions_equal_non_us,Latin America and the Caribbean,BB,8,2023,2023
+regions_equal_non_us,Latin America and the Caribbean,BO,16,2012,2023
+regions_equal_non_us,Latin America and the Caribbean,BQ,1,2023,2023
+regions_equal_non_us,Latin America and the Caribbean,BR,1097,2006,2026
+regions_equal_non_us,Latin America and the Caribbean,BS,2,2023,2023
+regions_equal_non_us,Latin America and the Caribbean,BZ,823,2006,2026
+regions_equal_non_us,Latin America and the Caribbean,CL,1096,2009,2026
+regions_equal_non_us,Latin America and the Caribbean,CO,1096,2010,2026
+regions_equal_non_us,Latin America and the Caribbean,CR,114,2005,2023
+regions_equal_non_us,Latin America and the Caribbean,CW,6,2023,2023
+regions_equal_non_us,Latin America and the Caribbean,DO,31,2023,2023
+regions_equal_non_us,Latin America and the Caribbean,EC,27,2023,2023
+regions_equal_non_us,Latin America and the Caribbean,GD,1,2023,2023
+regions_equal_non_us,Latin America and the Caribbean,GT,28,2012,2023
+regions_equal_non_us,Latin America and the Caribbean,HN,3,2007,2023
+regions_equal_non_us,Latin America and the Caribbean,JM,15,2023,2023
+regions_equal_non_us,Latin America and the Caribbean,MX,1097,2003,2026
+regions_equal_non_us,Latin America and the Caribbean,NI,6,2023,2023
+regions_equal_non_us,Latin America and the Caribbean,PA,49,2006,2023
+regions_equal_non_us,Latin America and the Caribbean,PE,35,2010,2023
+regions_equal_non_us,Latin America and the Caribbean,SR,1,2023,2023
+regions_equal_non_us,Latin America and the Caribbean,SV,6,2023,2023
+regions_equal_non_us,Latin America and the Caribbean,TC,2,2023,2023
+regions_equal_non_us,Latin America and the Caribbean,TT,2,2023,2023
+regions_equal_non_us,Latin America and the Caribbean,UY,11,2023,2023
+regions_equal_non_us,Latin America and the Caribbean,VC,2,2023,2023
+regions_equal_non_us,Latin America and the Caribbean,VE,1,2005,2005
+regions_equal_non_us,Northern America,CA,6683,2004,2026
+regions_equal_non_us,Northern America,GL,1,2023,2023
+regions_equal_non_us,Oceania,AU,3323,2012,2026
+regions_equal_non_us,Oceania,CK,3,2007,2023
+regions_equal_non_us,Oceania,FJ,14,2011,2023
+regions_equal_non_us,Oceania,NC,3,2023,2023
+regions_equal_non_us,Oceania,NZ,3322,2007,2026
+regions_equal_non_us,Oceania,PF,6,2007,2023
+regions_equal_non_us,Oceania,PG,1,2023,2023
+regions_equal_non_us,Oceania,PW,1,2023,2023
+regions_equal_non_us,Oceania,VU,3,2012,2023
+regions_equal_non_us,Oceania,WS,8,2010,2023
+same_source_fixed,Africa,KE,168,2017,2025
+same_source_fixed,Africa,ZA,345,2017,2025
+same_source_fixed,Asia,HK,83,2017,2025
+same_source_fixed,Asia,JP,91,2017,2025
+same_source_fixed,Asia,SG,77,2017,2025
+same_source_fixed,Asia,TH,90,2017,2025
+same_source_fixed,Asia,TR,89,2017,2025
+same_source_fixed,Asia,TW,83,2017,2025
+same_source_fixed,Europe,AT,27,2017,2025
+same_source_fixed,Europe,BE,27,2017,2025
+same_source_fixed,Europe,CH,27,2017,2025
+same_source_fixed,Europe,CZ,27,2017,2025
+same_source_fixed,Europe,DE,27,2017,2025
+same_source_fixed,Europe,DK,27,2017,2025
+same_source_fixed,Europe,ES,27,2017,2025
+same_source_fixed,Europe,FR,27,2017,2025
+same_source_fixed,Europe,GB,27,2017,2025
+same_source_fixed,Europe,GR,27,2017,2025
+same_source_fixed,Europe,HU,27,2017,2025
+same_source_fixed,Europe,IE,27,2017,2025
+same_source_fixed,Europe,IT,27,2017,2025
+same_source_fixed,Europe,LV,27,2017,2025
+same_source_fixed,Europe,MT,27,2017,2025
+same_source_fixed,Europe,NL,27,2017,2025
+same_source_fixed,Europe,NO,27,2017,2025
+same_source_fixed,Europe,PT,27,2017,2025
+same_source_fixed,Europe,SE,27,2017,2025
+same_source_fixed,Latin America and the Caribbean,AR,89,2017,2025
+same_source_fixed,Latin America and the Caribbean,BR,90,2017,2025
+same_source_fixed,Latin America and the Caribbean,BZ,79,2017,2025
+same_source_fixed,Latin America and the Caribbean,CL,82,2017,2025
+same_source_fixed,Latin America and the Caribbean,CO,83,2017,2025
+same_source_fixed,Latin America and the Caribbean,MX,90,2017,2025
+same_source_fixed,Northern America,CA,254,2017,2025
+same_source_fixed,Northern America,US,259,2017,2025
+same_source_fixed,Oceania,AU,261,2017,2025
+same_source_fixed,Oceania,NZ,252,2017,2025
+same_source_region_year,Africa,KE,573,2017,2025
+same_source_region_year,Africa,ZA,3396,2017,2025
+same_source_region_year,Asia,HK,669,2017,2025
+same_source_region_year,Asia,JP,703,2017,2025
+same_source_region_year,Asia,SG,498,2017,2025
+same_source_region_year,Asia,TH,702,2017,2025
+same_source_region_year,Asia,TR,700,2017,2025
+same_source_region_year,Asia,TW,697,2017,2025
+same_source_region_year,Europe,AT,211,2017,2025
+same_source_region_year,Europe,BE,207,2017,2025
+same_source_region_year,Europe,CH,207,2017,2025
+same_source_region_year,Europe,CZ,210,2017,2025
+same_source_region_year,Europe,DE,209,2017,2025
+same_source_region_year,Europe,DK,207,2017,2025
+same_source_region_year,Europe,ES,212,2017,2025
+same_source_region_year,Europe,FR,212,2017,2025
+same_source_region_year,Europe,GB,211,2017,2025
+same_source_region_year,Europe,GR,212,2017,2025
+same_source_region_year,Europe,HU,211,2017,2025
+same_source_region_year,Europe,IE,205,2017,2025
+same_source_region_year,Europe,IT,212,2017,2025
+same_source_region_year,Europe,LV,205,2017,2025
+same_source_region_year,Europe,MT,209,2017,2025
+same_source_region_year,Europe,NL,207,2017,2025
+same_source_region_year,Europe,NO,205,2017,2025
+same_source_region_year,Europe,PT,212,2017,2025
+same_source_region_year,Europe,SE,205,2017,2025
+same_source_region_year,Latin America and the Caribbean,AR,698,2017,2025
+same_source_region_year,Latin America and the Caribbean,BR,701,2017,2025
+same_source_region_year,Latin America and the Caribbean,BZ,479,2017,2025
+same_source_region_year,Latin America and the Caribbean,CL,696,2017,2025
+same_source_region_year,Latin America and the Caribbean,CO,696,2017,2025
+same_source_region_year,Latin America and the Caribbean,MX,699,2017,2025
+same_source_region_year,Northern America,CA,1983,2017,2025
+same_source_region_year,Northern America,US,1986,2017,2025
+same_source_region_year,Oceania,AU,1985,2017,2025
+same_source_region_year,Oceania,NZ,1984,2017,2025
+urban_regions_equal,Africa,KE,814,2016,2026
+urban_regions_equal,Africa,ZA,4469,2012,2026
+urban_regions_equal,Asia,HK,914,2012,2026
+urban_regions_equal,Asia,JP,915,2015,2026
+urban_regions_equal,Asia,SG,711,2012,2026
+urban_regions_equal,Asia,TH,915,2013,2026
+urban_regions_equal,Asia,TR,914,2013,2026
+urban_regions_equal,Asia,TW,914,2013,2026
+urban_regions_equal,Europe,AT,278,2014,2026
+urban_regions_equal,Europe,BE,278,2015,2026
+urban_regions_equal,Europe,CH,278,2013,2026
+urban_regions_equal,Europe,CZ,278,2013,2026
+urban_regions_equal,Europe,DE,278,2014,2026
+urban_regions_equal,Europe,DK,278,2013,2026
+urban_regions_equal,Europe,ES,278,2013,2026
+urban_regions_equal,Europe,FR,278,2016,2026
+urban_regions_equal,Europe,GB,278,2014,2026
+urban_regions_equal,Europe,GR,278,2016,2026
+urban_regions_equal,Europe,HU,278,2015,2026
+urban_regions_equal,Europe,IE,278,2013,2026
+urban_regions_equal,Europe,IT,278,2015,2026
+urban_regions_equal,Europe,LV,278,2016,2026
+urban_regions_equal,Europe,MT,278,2014,2026
+urban_regions_equal,Europe,NL,278,2014,2026
+urban_regions_equal,Europe,NO,278,2016,2026
+urban_regions_equal,Europe,PT,279,2015,2026
+urban_regions_equal,Europe,SE,278,2014,2026
+urban_regions_equal,Latin America and the Caribbean,AR,1023,2011,2026
+urban_regions_equal,Latin America and the Caribbean,BR,1024,2012,2026
+urban_regions_equal,Latin America and the Caribbean,BZ,166,2015,2026
+urban_regions_equal,Latin America and the Caribbean,CL,1023,2015,2026
+urban_regions_equal,Latin America and the Caribbean,CO,1023,2016,2026
+urban_regions_equal,Latin America and the Caribbean,MX,1024,2015,2026
+urban_regions_equal,Northern America,CA,2642,2013,2026
+urban_regions_equal,Northern America,US,2641,2012,2026
+urban_regions_equal,Oceania,AU,2642,2012,2026
+urban_regions_equal,Oceania,NZ,2641,2013,2026
+urban_regions_non_us,Africa,KE,814,2016,2026
+urban_regions_non_us,Africa,ZA,4469,2012,2026
+urban_regions_non_us,Asia,HK,914,2012,2026
+urban_regions_non_us,Asia,JP,915,2015,2026
+urban_regions_non_us,Asia,SG,711,2012,2026
+urban_regions_non_us,Asia,TH,915,2013,2026
+urban_regions_non_us,Asia,TR,914,2013,2026
+urban_regions_non_us,Asia,TW,914,2013,2026
+urban_regions_non_us,Europe,AT,278,2014,2026
+urban_regions_non_us,Europe,BE,278,2015,2026
+urban_regions_non_us,Europe,CH,278,2013,2026
+urban_regions_non_us,Europe,CZ,278,2013,2026
+urban_regions_non_us,Europe,DE,278,2014,2026
+urban_regions_non_us,Europe,DK,278,2013,2026
+urban_regions_non_us,Europe,ES,278,2013,2026
+urban_regions_non_us,Europe,FR,278,2016,2026
+urban_regions_non_us,Europe,GB,278,2014,2026
+urban_regions_non_us,Europe,GR,278,2016,2026
+urban_regions_non_us,Europe,HU,278,2015,2026
+urban_regions_non_us,Europe,IE,278,2013,2026
+urban_regions_non_us,Europe,IT,278,2015,2026
+urban_regions_non_us,Europe,LV,278,2016,2026
+urban_regions_non_us,Europe,MT,278,2014,2026
+urban_regions_non_us,Europe,NL,278,2014,2026
+urban_regions_non_us,Europe,NO,278,2016,2026
+urban_regions_non_us,Europe,PT,279,2015,2026
+urban_regions_non_us,Europe,SE,278,2014,2026
+urban_regions_non_us,Latin America and the Caribbean,AR,1023,2011,2026
+urban_regions_non_us,Latin America and the Caribbean,BR,1024,2012,2026
+urban_regions_non_us,Latin America and the Caribbean,BZ,166,2015,2026
+urban_regions_non_us,Latin America and the Caribbean,CL,1023,2015,2026
+urban_regions_non_us,Latin America and the Caribbean,CO,1023,2016,2026
+urban_regions_non_us,Latin America and the Caribbean,MX,1024,2015,2026
+urban_regions_non_us,Northern America,CA,5283,2012,2026
+urban_regions_non_us,Oceania,AU,2642,2012,2026
+urban_regions_non_us,Oceania,NZ,2641,2013,2026

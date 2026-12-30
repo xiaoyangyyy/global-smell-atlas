@@ -1,0 +1,139 @@
+[
+  {
+    "query": 1,
+    "rows_returned": 1,
+    "columns": [
+      "all_n",
+      "added_n",
+      "territory_references",
+      "non_us_n",
+      "us_n",
+      "other_us_areas",
+      "unassigned",
+      "area_codes"
+    ]
+  },
+  {
+    "query": 2,
+    "rows_returned": 7,
+    "columns": [
+      "region_zh",
+      "area_codes",
+      "with_records",
+      "un_members",
+      "account_only",
+      "geolocated",
+      "with_100_or_more"
+    ]
+  },
+  {
+    "query": 3,
+    "rows_returned": 12,
+    "columns": [
+      "sample",
+      "comparison_region",
+      "n",
+      "areas",
+      "us"
+    ]
+  },
+  {
+    "query": 4,
+    "rows_returned": 60,
+    "columns": [
+      "country",
+      "country_zh",
+      "n",
+      "primary_musty",
+      "primary_refuse"
+    ]
+  },
+  {
+    "query": 5,
+    "rows_returned": 18,
+    "columns": [
+      "odor_category",
+      "raw_pct",
+      "balanced_pct",
+      "non_us_balanced_pct"
+    ]
+  },
+  {
+    "query": 6,
+    "rows_returned": 9,
+    "columns": [
+      "review_year",
+      "markets",
+      "denominator",
+      "mentions",
+      "pooled_rate",
+      "balanced_rate"
+    ]
+  },
+  {
+    "query": 7,
+    "rows_returned": 12,
+    "columns": [
+      "checkin_month",
+      "contributing_areas",
+      "denominator",
+      "mentions",
+      "pooled_rate"
+    ]
+  },
+  {
+    "query": 8,
+    "rows_returned": 27,
+    "columns": [
+      "source_id",
+      "record_year",
+      "odor_status",
+      "site_visits",
+      "with_hour",
+      "with_numeric_level"
+    ]
+  },
+  {
+    "query": 9,
+    "rows_returned": 141,
+    "columns": [
+      "country",
+      "hour",
+      "n"
+    ]
+  },
+  {
+    "query": 10,
+    "rows_returned": 9,
+    "columns": [
+      "market_id",
+      "review_year",
+      "cells",
+      "reviews",
+      "mentions_per_10000"
+    ]
+  },
+  {
+    "query": 11,
+    "rows_returned": 26,
+    "columns": [
+      "country",
+      "country_zh",
+      "account_period",
+      "date_basis",
+      "evidence_summary_zh",
+      "source_url"
+    ]
+  },
+  {
+    "query": 12,
+    "rows_returned": 4,
+    "columns": [
+      "layer",
+      "n",
+      "area_codes",
+      "first_record_year",
+      "last_record_year"
+    ]
+  }
+]

@@ -1,0 +1,176 @@
+﻿country,country_zh,comparison_region,region_zh,publication_year,eligible_reviews,mentions,mentions_per_10000,positive_cue,negative_cue,small_denominator,sparse_mentions
+ZA,南非,Africa,非洲,2023,27875,417,149.5964,89,107,false,false
+MA,摩洛哥,Africa,非洲,2023,12901,281,217.8126,65,77,false,false
+EG,埃及,Africa,非洲,2023,12009,177,147.3895,18,58,false,false
+TZ,坦桑尼亚联合共和国,Africa,非洲,2023,3203,61,190.4465,7,29,false,false
+KE,肯尼亚,Africa,非洲,2023,1627,20,122.9256,4,4,false,false
+NA,纳米比亚,Africa,非洲,2023,882,3,34.0136,0,1,true,true
+MU,毛里求斯,Africa,非洲,2023,856,19,221.9626,1,6,true,false
+TN,突尼斯,Africa,非洲,2023,803,21,261.5193,5,4,true,false
+SC,塞舌尔,Africa,非洲,2023,745,4,53.6913,1,0,true,true
+ZM,赞比亚,Africa,非洲,2023,315,1,31.746,0,0,true,true
+ZW,津巴布韦,Africa,非洲,2023,302,3,99.3377,1,0,true,true
+UG,乌干达,Africa,非洲,2023,284,1,35.2113,0,0,true,true
+ET,埃塞俄比亚,Africa,非洲,2023,247,4,161.9433,1,1,true,true
+RW,卢旺达,Africa,非洲,2023,234,1,42.735,0,0,true,true
+GH,加纳,Africa,非洲,2023,197,5,253.8071,1,1,true,true
+SZ,斯威士兰,Africa,非洲,2023,181,1,55.2486,0,0,true,true
+MZ,莫桑比克,Africa,非洲,2023,177,5,282.4859,0,3,true,true
+CV,佛得角,Africa,非洲,2023,138,1,72.4638,0,1,true,true
+BW,博茨瓦纳,Africa,非洲,2023,129,1,77.5194,0,0,true,true
+NG,尼日利亚,Africa,非洲,2023,123,5,406.5041,1,1,true,true
+SN,塞内加尔,Africa,非洲,2023,88,1,113.6364,0,0,true,true
+MG,马达加斯加,Africa,非洲,2023,84,1,119.0476,0,0,true,true
+GM,冈比亚,Africa,非洲,2023,54,1,185.1852,0,0,true,true
+DZ,阿尔及利亚,Africa,非洲,2023,42,1,238.0952,0,1,true,true
+MW,马拉维,Africa,非洲,2023,33,0,0.0,0,0,true,true
+BJ,贝宁,Africa,非洲,2023,30,0,0.0,0,0,true,true
+AO,安哥拉,Africa,非洲,2023,14,0,0.0,0,0,true,true
+TG,多哥,Africa,非洲,2023,13,1,769.2308,0,0,true,true
+BI,布隆迪,Africa,非洲,2023,11,0,0.0,0,0,true,true
+CI,科特迪瓦,Africa,非洲,2023,11,0,0.0,0,0,true,true
+DJ,吉布提,Africa,非洲,2023,11,0,0.0,0,0,true,true
+RE,留尼汪,Africa,非洲,2023,11,0,0.0,0,0,true,true
+ST,圣多美和普林西比,Africa,非洲,2023,11,0,0.0,0,0,true,true
+JP,日本,Asia,亚洲,2023,46610,950,203.8189,119,234,false,false
+TH,泰国,Asia,亚洲,2023,39149,1086,277.4017,92,391,false,false
+ID,印度尼西亚,Asia,亚洲,2023,33327,1088,326.462,110,426,false,false
+MY,马来西亚,Asia,亚洲,2023,30285,1200,396.2358,186,505,false,false
+IN,印度,Asia,亚洲,2023,25851,439,169.8193,42,182,false,false
+VN,越南,Asia,亚洲,2023,25324,524,206.9183,83,165,false,false
+TR,土耳其,Asia,亚洲,2023,25284,532,210.4097,63,133,false,false
+AE,阿拉伯联合酋长国,Asia,亚洲,2023,16044,407,253.6774,64,137,false,false
+PH,菲律宾,Asia,亚洲,2023,12788,422,329.9969,86,142,false,false
+LK,斯里兰卡,Asia,亚洲,2023,10201,155,151.9459,32,51,false,false
+SA,沙特阿拉伯,Asia,亚洲,2023,8643,245,283.4664,33,93,false,false
+KR,大韩民国,Asia,亚洲,2023,7611,211,277.2303,30,72,false,false
+CY,塞浦路斯,Asia,亚洲,2023,6671,151,226.3529,17,48,false,false
+SG,新加坡,Asia,亚洲,2023,6264,171,272.9885,25,50,false,false
+TW,台湾,Asia,亚洲,2023,5831,225,385.8686,16,82,false,false
+JO,约旦,Asia,亚洲,2023,5715,94,164.4794,13,28,false,false
+GE,格鲁吉亚,Asia,亚洲,2023,5386,117,217.2299,18,34,false,false
+KH,柬埔寨,Asia,亚洲,2023,4782,97,202.844,15,38,false,false
+IL,以色列,Asia,亚洲,2023,4058,84,206.9985,18,29,false,false
+HK,中国香港特别行政区,Asia,亚洲,2023,3045,81,266.0099,8,30,false,false
+QA,卡塔尔,Asia,亚洲,2023,2450,61,248.9796,8,22,false,false
+OM,阿曼,Asia,亚洲,2023,2388,82,343.3836,11,17,false,false
+LA,老挝人民民主共和国,Asia,亚洲,2023,2066,34,164.5692,3,12,false,false
+CN,中国,Asia,亚洲,2023,1932,49,253.6232,1,15,false,false
+BH,巴林,Asia,亚洲,2023,1651,69,417.9285,15,15,false,false
+NP,尼泊尔,Asia,亚洲,2023,1649,22,133.4142,4,11,false,false
+UZ,乌兹别克斯坦,Asia,亚洲,2023,1348,20,148.368,0,6,false,false
+AM,亚美尼亚,Asia,亚洲,2023,1312,20,152.439,5,4,false,false
+MV,马尔代夫,Asia,亚洲,2023,1276,27,211.5987,3,12,false,false
+PK,巴基斯坦,Asia,亚洲,2023,928,17,183.1897,2,7,true,false
+AZ,阿塞拜疆,Asia,亚洲,2023,905,23,254.1436,4,6,true,false
+KG,吉尔吉斯斯坦,Asia,亚洲,2023,569,11,193.3216,0,2,true,false
+LB,黎巴嫩,Asia,亚洲,2023,513,7,136.4522,3,2,true,true
+KW,科威特,Asia,亚洲,2023,439,4,91.1162,0,3,true,true
+KZ,哈萨克斯坦,Asia,亚洲,2023,411,8,194.6472,0,3,true,true
+MO,中国澳门特别行政区,Asia,亚洲,2023,345,18,521.7391,2,5,true,false
+BD,孟加拉国,Asia,亚洲,2023,139,1,71.9424,0,1,true,true
+MN,蒙古,Asia,亚洲,2023,89,0,0.0,0,0,true,true
+MM,缅甸,Asia,亚洲,2023,77,3,389.6104,1,1,true,true
+PS,巴勒斯坦国,Asia,亚洲,2023,73,0,0.0,0,0,true,true
+IQ,伊拉克,Asia,亚洲,2023,45,1,222.2222,0,0,true,true
+BT,不丹,Asia,亚洲,2023,28,0,0.0,0,0,true,true
+TJ,塔吉克斯坦,Asia,亚洲,2023,28,0,0.0,0,0,true,true
+BN,文莱达鲁萨兰国,Asia,亚洲,2023,18,1,555.5556,0,1,true,true
+GB,大不列颠及北爱尔兰联合王国,Europe,欧洲,2023,353742,5075,143.4661,1001,1356,false,false
+IT,意大利,Europe,欧洲,2023,119945,1613,134.4783,250,452,false,false
+ES,西班牙,Europe,欧洲,2023,83785,1754,209.3453,279,493,false,false
+FR,法国,Europe,欧洲,2023,57691,1007,174.5506,99,303,false,false
+GR,希腊,Europe,欧洲,2023,51658,673,130.2799,85,211,false,false
+DE,德国,Europe,欧洲,2023,41574,723,173.9068,74,208,false,false
+PT,葡萄牙,Europe,欧洲,2023,37750,803,212.7152,116,251,false,false
+IE,爱尔兰,Europe,欧洲,2023,29088,314,107.9483,42,83,false,false
+NL,荷兰王国,Europe,欧洲,2023,17176,324,188.6353,39,103,false,false
+AT,奥地利,Europe,欧洲,2023,16858,269,159.5682,37,81,false,false
+PL,波兰,Europe,欧洲,2023,16650,427,256.4565,77,123,false,false
+HR,克罗地亚,Europe,欧洲,2023,15996,226,141.2853,29,74,false,false
+CH,瑞士,Europe,欧洲,2023,15046,227,150.8707,28,72,false,false
+BE,比利时,Europe,欧洲,2023,11638,264,226.8431,35,71,false,false
+CZ,捷克,Europe,欧洲,2023,11616,221,190.2548,25,63,false,false
+IS,冰岛,Europe,欧洲,2023,10262,219,213.4087,15,65,false,false
+SE,瑞典,Europe,欧洲,2023,9471,189,199.5565,18,71,false,false
+HU,匈牙利,Europe,欧洲,2023,8550,200,233.9181,27,70,false,false
+AL,阿尔巴尼亚,Europe,欧洲,2023,7208,80,110.9878,21,19,false,false
+RO,罗马尼亚,Europe,欧洲,2023,6998,192,274.3641,45,53,false,false
+NO,挪威,Europe,欧洲,2023,6361,76,119.4781,16,29,false,false
+SI,斯洛文尼亚,Europe,欧洲,2023,6336,93,146.7803,9,33,false,false
+BG,保加利亚,Europe,欧洲,2023,6058,195,321.8884,17,58,false,false
+DK,丹麦,Europe,欧洲,2023,5700,113,198.2456,7,39,false,false
+MT,马耳他,Europe,欧洲,2023,4001,78,194.9513,7,26,false,false
+ME,黑山,Europe,欧洲,2023,3813,68,178.3373,9,24,false,false
+FI,芬兰,Europe,欧洲,2023,3669,37,100.8449,5,11,false,false
+EE,爱沙尼亚,Europe,欧洲,2023,3590,80,222.8412,5,25,false,false
+RS,塞尔维亚,Europe,欧洲,2023,3527,110,311.8798,17,32,false,false
+SK,斯洛伐克,Europe,欧洲,2023,2762,53,191.8899,8,12,false,false
+LT,立陶宛,Europe,欧洲,2023,2426,59,243.1987,14,12,false,false
+BA,波斯尼亚和黑塞哥维那,Europe,欧洲,2023,2315,57,246.2203,17,12,false,false
+LV,拉脱维亚,Europe,欧洲,2023,2257,56,248.117,3,17,false,false
+MK,北马其顿,Europe,欧洲,2023,1873,37,197.544,9,8,false,false
+LU,卢森堡,Europe,欧洲,2023,1278,37,289.5149,4,10,false,false
+AD,安道尔,Europe,欧洲,2023,597,14,234.5059,1,4,true,false
+XK,科索沃,Europe,欧洲,2023,394,2,50.7614,0,1,true,true
+UA,乌克兰,Europe,欧洲,2023,365,3,82.1918,0,0,true,true
+MD,摩尔多瓦共和国,Europe,欧洲,2023,171,6,350.8772,0,2,true,true
+LI,列支敦士登,Europe,欧洲,2023,147,0,0.0,0,0,true,true
+GI,直布罗陀,Europe,欧洲,2023,128,1,78.125,0,0,true,true
+MC,摩纳哥,Europe,欧洲,2023,105,1,95.2381,0,0,true,true
+FO,法罗群岛,Europe,欧洲,2023,96,0,0.0,0,0,true,true
+SM,圣马力诺,Europe,欧洲,2023,92,1,108.6957,0,1,true,true
+IM,马恩岛,Europe,欧洲,2023,13,1,769.2308,1,0,true,true
+MX,墨西哥,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,11928,307,257.3776,35,107,false,false
+CR,哥斯达黎加,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,6645,108,162.5282,8,51,false,false
+CO,哥伦比亚,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,4772,58,121.5423,8,21,false,false
+PE,秘鲁,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,2598,29,111.6243,3,11,false,false
+BR,巴西,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,2464,55,223.2143,6,16,false,false
+CL,智利,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,2380,25,105.042,4,7,false,false
+PA,巴拿马,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,2163,45,208.0444,5,12,false,false
+AR,阿根廷,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,2122,36,169.6513,3,6,false,false
+EC,厄瓜多尔,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,1669,27,161.7735,1,13,false,false
+GT,危地马拉,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,1258,27,214.6264,5,6,false,false
+DO,多米尼加,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,1029,31,301.2634,1,13,false,false
+BO,多民族玻利维亚国,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,909,14,154.0154,0,7,true,false
+JM,牙买加,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,737,15,203.5278,1,7,true,false
+NI,尼加拉瓜,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,675,6,88.8889,0,4,true,true
+BZ,伯利兹,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,622,4,64.3087,0,1,true,true
+BB,巴巴多斯,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,589,8,135.8234,3,1,true,true
+UY,乌拉圭,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,427,11,257.6112,0,3,true,false
+AW,阿鲁巴,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,347,11,317.0029,0,3,true,false
+SV,萨尔瓦多,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,323,6,185.7585,2,2,true,true
+LC,圣卢西亚,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,260,0,0.0,0,0,true,true
+TT,特立尼达和多巴哥,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,243,2,82.3045,1,0,true,true
+CW,库拉索,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,197,6,304.5685,1,2,true,true
+GD,格林纳达,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,159,1,62.8931,1,0,true,true
+HN,洪都拉斯,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,132,2,151.5152,0,1,true,true
+TC,特克斯和凯科斯群岛,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,125,2,160.0,0,0,true,true
+BS,巴哈马,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,116,2,172.4138,1,0,true,true
+AG,安提瓜和巴布达,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,94,0,0.0,0,0,true,true
+KY,开曼群岛,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,80,0,0.0,0,0,true,true
+BQ,博纳尔，圣俄斯塔休斯和萨巴,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,62,1,161.2903,0,0,true,true
+DM,多米尼克,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,59,0,0.0,0,0,true,true
+VC,圣文森特和格林纳丁斯,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,52,2,384.6154,0,1,true,true
+PY,巴拉圭,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,43,0,0.0,0,0,true,true
+SR,苏里南,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,30,1,333.3333,0,0,true,true
+MF,圣马丁（法属）,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,23,0,0.0,0,0,true,true
+HT,海地,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,16,0,0.0,0,0,true,true
+VE,委内瑞拉玻利瓦尔共和国,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,13,0,0.0,0,0,true,true
+GP,瓜德罗普,Latin America and the Caribbean,拉丁美洲和加勒比地区,2023,10,0,0.0,0,0,true,true
+CA,加拿大,Northern America,北美地区,2023,34159,722,211.3645,103,209,false,false
+GL,格陵兰,Northern America,北美地区,2023,43,1,232.5581,0,1,true,true
+BM,百慕大,Northern America,北美地区,2023,26,0,0.0,0,0,true,true
+AU,澳大利亚,Oceania,大洋洲,2023,114995,1986,172.7032,268,662,false,false
+NZ,新西兰,Oceania,大洋洲,2023,38259,637,166.4968,81,206,false,false
+FJ,斐济,Oceania,大洋洲,2023,1312,12,91.4634,1,3,false,false
+CK,库克群岛,Oceania,大洋洲,2023,483,2,41.4079,0,1,true,true
+PF,法属波利尼西亚,Oceania,大洋洲,2023,429,4,93.2401,0,3,true,true
+WS,萨摩亚,Oceania,大洋洲,2023,410,7,170.7317,0,5,true,true
+VU,瓦努阿图,Oceania,大洋洲,2023,230,1,43.4783,0,0,true,true
+NC,新喀里多尼亚,Oceania,大洋洲,2023,75,3,400.0,0,2,true,true
+TO,汤加,Oceania,大洋洲,2023,53,0,0.0,0,0,true,true
+PG,巴布亚新几内亚,Oceania,大洋洲,2023,45,1,222.2222,0,1,true,true
+NF,诺福克岛,Oceania,大洋洲,2023,37,0,0.0,0,0,true,true
+SB,所罗门群岛,Oceania,大洋洲,2023,19,0,0.0,0,0,true,true
+PW,帕劳,Oceania,大洋洲,2023,10,1,1000.0,1,0,true,true

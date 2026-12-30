@@ -1,0 +1,2101 @@
+﻿country,country_zh,comparison_region,publication_year,checkin_month,checkin_year,eligible_reviews,mentions,mentions_per_10000,insufficient_100_reviews,sparse_mentions
+AD,安道尔,Europe,2023,1,,54,2,370.3704,True,True
+AD,安道尔,Europe,2023,2,,57,3,526.3158,True,True
+AD,安道尔,Europe,2023,3,,46,1,217.3913,True,True
+AD,安道尔,Europe,2023,4,,47,0,0.0,True,True
+AD,安道尔,Europe,2023,5,,52,0,0.0,True,True
+AD,安道尔,Europe,2023,6,,56,2,357.1429,True,True
+AD,安道尔,Europe,2023,7,,71,0,0.0,True,True
+AD,安道尔,Europe,2023,8,,63,2,317.4603,True,True
+AD,安道尔,Europe,2023,9,,76,1,131.5789,True,True
+AD,安道尔,Europe,2023,10,,39,1,256.4103,True,True
+AD,安道尔,Europe,2023,11,,14,1,714.2857,True,True
+AD,安道尔,Europe,2023,12,,22,1,454.5455,True,True
+AE,阿拉伯联合酋长国,Asia,2023,1,,1423,41,288.1237,False,False
+AE,阿拉伯联合酋长国,Asia,2023,2,,1452,42,289.2562,False,False
+AE,阿拉伯联合酋长国,Asia,2023,3,,1548,30,193.7984,False,False
+AE,阿拉伯联合酋长国,Asia,2023,4,,1415,37,261.4841,False,False
+AE,阿拉伯联合酋长国,Asia,2023,5,,1398,32,228.8984,False,False
+AE,阿拉伯联合酋长国,Asia,2023,6,,1410,28,198.5816,False,False
+AE,阿拉伯联合酋长国,Asia,2023,7,,1299,30,230.9469,False,False
+AE,阿拉伯联合酋长国,Asia,2023,8,,1230,32,260.1626,False,False
+AE,阿拉伯联合酋长国,Asia,2023,9,,1248,24,192.3077,False,False
+AE,阿拉伯联合酋长国,Asia,2023,10,,1326,37,279.0347,False,False
+AE,阿拉伯联合酋长国,Asia,2023,11,,1187,47,395.9562,False,False
+AE,阿拉伯联合酋长国,Asia,2023,12,,1108,27,243.6823,False,False
+AG,安提瓜和巴布达,Latin America and the Caribbean,2023,1,,11,0,0.0,True,True
+AG,安提瓜和巴布达,Latin America and the Caribbean,2023,2,,12,0,0.0,True,True
+AG,安提瓜和巴布达,Latin America and the Caribbean,2023,3,,14,0,0.0,True,True
+AG,安提瓜和巴布达,Latin America and the Caribbean,2023,4,,10,0,0.0,True,True
+AG,安提瓜和巴布达,Latin America and the Caribbean,2023,5,,5,0,0.0,True,True
+AG,安提瓜和巴布达,Latin America and the Caribbean,2023,6,,6,0,0.0,True,True
+AG,安提瓜和巴布达,Latin America and the Caribbean,2023,7,,10,0,0.0,True,True
+AG,安提瓜和巴布达,Latin America and the Caribbean,2023,8,,6,0,0.0,True,True
+AG,安提瓜和巴布达,Latin America and the Caribbean,2023,9,,0,0,,True,True
+AG,安提瓜和巴布达,Latin America and the Caribbean,2023,10,,3,0,0.0,True,True
+AG,安提瓜和巴布达,Latin America and the Caribbean,2023,11,,8,0,0.0,True,True
+AG,安提瓜和巴布达,Latin America and the Caribbean,2023,12,,9,0,0.0,True,True
+AL,阿尔巴尼亚,Europe,2023,1,,85,0,0.0,True,True
+AL,阿尔巴尼亚,Europe,2023,2,,83,0,0.0,True,True
+AL,阿尔巴尼亚,Europe,2023,3,,167,3,179.6407,False,True
+AL,阿尔巴尼亚,Europe,2023,4,,403,3,74.4417,False,True
+AL,阿尔巴尼亚,Europe,2023,5,,640,4,62.5,False,True
+AL,阿尔巴尼亚,Europe,2023,6,,990,14,141.4141,False,False
+AL,阿尔巴尼亚,Europe,2023,7,,1384,11,79.4798,False,False
+AL,阿尔巴尼亚,Europe,2023,8,,1232,17,137.987,False,False
+AL,阿尔巴尼亚,Europe,2023,9,,1272,14,110.0629,False,False
+AL,阿尔巴尼亚,Europe,2023,10,,577,7,121.3172,False,True
+AL,阿尔巴尼亚,Europe,2023,11,,234,3,128.2051,False,True
+AL,阿尔巴尼亚,Europe,2023,12,,141,4,283.6879,False,True
+AM,亚美尼亚,Asia,2023,1,,40,0,0.0,True,True
+AM,亚美尼亚,Asia,2023,2,,56,1,178.5714,True,True
+AM,亚美尼亚,Asia,2023,3,,56,0,0.0,True,True
+AM,亚美尼亚,Asia,2023,4,,109,2,183.4862,False,True
+AM,亚美尼亚,Asia,2023,5,,108,2,185.1852,False,True
+AM,亚美尼亚,Asia,2023,6,,126,3,238.0952,False,True
+AM,亚美尼亚,Asia,2023,7,,153,1,65.3595,False,True
+AM,亚美尼亚,Asia,2023,8,,205,3,146.3415,False,True
+AM,亚美尼亚,Asia,2023,9,,157,2,127.3885,False,True
+AM,亚美尼亚,Asia,2023,10,,118,3,254.2373,False,True
+AM,亚美尼亚,Asia,2023,11,,108,0,0.0,False,True
+AM,亚美尼亚,Asia,2023,12,,76,3,394.7368,True,True
+AO,安哥拉,Africa,2023,1,,0,0,,True,True
+AO,安哥拉,Africa,2023,2,,2,0,0.0,True,True
+AO,安哥拉,Africa,2023,3,,2,0,0.0,True,True
+AO,安哥拉,Africa,2023,4,,1,0,0.0,True,True
+AO,安哥拉,Africa,2023,5,,3,0,0.0,True,True
+AO,安哥拉,Africa,2023,6,,2,0,0.0,True,True
+AO,安哥拉,Africa,2023,7,,1,0,0.0,True,True
+AO,安哥拉,Africa,2023,8,,1,0,0.0,True,True
+AO,安哥拉,Africa,2023,9,,1,0,0.0,True,True
+AO,安哥拉,Africa,2023,10,,0,0,,True,True
+AO,安哥拉,Africa,2023,11,,0,0,,True,True
+AO,安哥拉,Africa,2023,12,,1,0,0.0,True,True
+AR,阿根廷,Latin America and the Caribbean,2023,1,,307,6,195.4397,False,True
+AR,阿根廷,Latin America and the Caribbean,2023,2,,304,2,65.7895,False,True
+AR,阿根廷,Latin America and the Caribbean,2023,3,,296,5,168.9189,False,True
+AR,阿根廷,Latin America and the Caribbean,2023,4,,182,3,164.8352,False,True
+AR,阿根廷,Latin America and the Caribbean,2023,5,,95,3,315.7895,True,True
+AR,阿根廷,Latin America and the Caribbean,2023,6,,51,1,196.0784,True,True
+AR,阿根廷,Latin America and the Caribbean,2023,7,,73,1,136.9863,True,True
+AR,阿根廷,Latin America and the Caribbean,2023,8,,81,1,123.4568,True,True
+AR,阿根廷,Latin America and the Caribbean,2023,9,,103,2,194.1748,False,True
+AR,阿根廷,Latin America and the Caribbean,2023,10,,176,3,170.4545,False,True
+AR,阿根廷,Latin America and the Caribbean,2023,11,,230,5,217.3913,False,True
+AR,阿根廷,Latin America and the Caribbean,2023,12,,224,4,178.5714,False,True
+AT,奥地利,Europe,2023,1,,883,9,101.9253,False,True
+AT,奥地利,Europe,2023,2,,1005,23,228.8557,False,False
+AT,奥地利,Europe,2023,3,,1041,16,153.6984,False,False
+AT,奥地利,Europe,2023,4,,1500,22,146.6667,False,False
+AT,奥地利,Europe,2023,5,,1457,24,164.722,False,False
+AT,奥地利,Europe,2023,6,,1760,21,119.3182,False,False
+AT,奥地利,Europe,2023,7,,2097,39,185.98,False,False
+AT,奥地利,Europe,2023,8,,1927,38,197.1977,False,False
+AT,奥地利,Europe,2023,9,,1656,25,150.9662,False,False
+AT,奥地利,Europe,2023,10,,1208,23,190.3974,False,False
+AT,奥地利,Europe,2023,11,,918,14,152.5054,False,False
+AT,奥地利,Europe,2023,12,,1406,15,106.6856,False,False
+AU,澳大利亚,Oceania,2023,1,,8973,180,200.6018,False,False
+AU,澳大利亚,Oceania,2023,2,,8764,140,159.7444,False,False
+AU,澳大利亚,Oceania,2023,3,,10950,197,179.9087,False,False
+AU,澳大利亚,Oceania,2023,4,,10877,191,175.5999,False,False
+AU,澳大利亚,Oceania,2023,5,,8711,129,148.0886,False,False
+AU,澳大利亚,Oceania,2023,6,,9527,147,154.2983,False,False
+AU,澳大利亚,Oceania,2023,7,,10116,151,149.2685,False,False
+AU,澳大利亚,Oceania,2023,8,,9444,155,164.1254,False,False
+AU,澳大利亚,Oceania,2023,9,,10746,193,179.6017,False,False
+AU,澳大利亚,Oceania,2023,10,,9651,157,162.6774,False,False
+AU,澳大利亚,Oceania,2023,11,,9129,169,185.1243,False,False
+AU,澳大利亚,Oceania,2023,12,,8107,177,218.3298,False,False
+AW,阿鲁巴,Latin America and the Caribbean,2023,1,,37,0,0.0,True,True
+AW,阿鲁巴,Latin America and the Caribbean,2023,2,,51,1,196.0784,True,True
+AW,阿鲁巴,Latin America and the Caribbean,2023,3,,28,2,714.2857,True,True
+AW,阿鲁巴,Latin America and the Caribbean,2023,4,,26,1,384.6154,True,True
+AW,阿鲁巴,Latin America and the Caribbean,2023,5,,24,0,0.0,True,True
+AW,阿鲁巴,Latin America and the Caribbean,2023,6,,32,0,0.0,True,True
+AW,阿鲁巴,Latin America and the Caribbean,2023,7,,14,0,0.0,True,True
+AW,阿鲁巴,Latin America and the Caribbean,2023,8,,23,0,0.0,True,True
+AW,阿鲁巴,Latin America and the Caribbean,2023,9,,31,1,322.5806,True,True
+AW,阿鲁巴,Latin America and the Caribbean,2023,10,,26,2,769.2308,True,True
+AW,阿鲁巴,Latin America and the Caribbean,2023,11,,30,0,0.0,True,True
+AW,阿鲁巴,Latin America and the Caribbean,2023,12,,25,4,1600.0,True,True
+AZ,阿塞拜疆,Asia,2023,1,,44,1,227.2727,True,True
+AZ,阿塞拜疆,Asia,2023,2,,31,2,645.1613,True,True
+AZ,阿塞拜疆,Asia,2023,3,,25,0,0.0,True,True
+AZ,阿塞拜疆,Asia,2023,4,,110,3,272.7273,False,True
+AZ,阿塞拜疆,Asia,2023,5,,73,0,0.0,True,True
+AZ,阿塞拜疆,Asia,2023,6,,75,2,266.6667,True,True
+AZ,阿塞拜疆,Asia,2023,7,,75,1,133.3333,True,True
+AZ,阿塞拜疆,Asia,2023,8,,92,2,217.3913,True,True
+AZ,阿塞拜疆,Asia,2023,9,,100,3,300.0,False,True
+AZ,阿塞拜疆,Asia,2023,10,,105,4,380.9524,False,True
+AZ,阿塞拜疆,Asia,2023,11,,93,1,107.5269,True,True
+AZ,阿塞拜疆,Asia,2023,12,,82,4,487.8049,True,True
+BA,波斯尼亚和黑塞哥维那,Europe,2023,1,,59,1,169.4915,True,True
+BA,波斯尼亚和黑塞哥维那,Europe,2023,2,,63,1,158.7302,True,True
+BA,波斯尼亚和黑塞哥维那,Europe,2023,3,,101,0,0.0,False,True
+BA,波斯尼亚和黑塞哥维那,Europe,2023,4,,195,10,512.8205,False,False
+BA,波斯尼亚和黑塞哥维那,Europe,2023,5,,249,5,200.8032,False,True
+BA,波斯尼亚和黑塞哥维那,Europe,2023,6,,312,8,256.4103,False,True
+BA,波斯尼亚和黑塞哥维那,Europe,2023,7,,398,11,276.3819,False,False
+BA,波斯尼亚和黑塞哥维那,Europe,2023,8,,370,5,135.1351,False,True
+BA,波斯尼亚和黑塞哥维那,Europe,2023,9,,272,8,294.1176,False,True
+BA,波斯尼亚和黑塞哥维那,Europe,2023,10,,157,4,254.7771,False,True
+BA,波斯尼亚和黑塞哥维那,Europe,2023,11,,86,2,232.5581,True,True
+BA,波斯尼亚和黑塞哥维那,Europe,2023,12,,53,2,377.3585,True,True
+BB,巴巴多斯,Latin America and the Caribbean,2023,1,,74,1,135.1351,True,True
+BB,巴巴多斯,Latin America and the Caribbean,2023,2,,82,1,121.9512,True,True
+BB,巴巴多斯,Latin America and the Caribbean,2023,3,,86,0,0.0,True,True
+BB,巴巴多斯,Latin America and the Caribbean,2023,4,,36,1,277.7778,True,True
+BB,巴巴多斯,Latin America and the Caribbean,2023,5,,35,0,0.0,True,True
+BB,巴巴多斯,Latin America and the Caribbean,2023,6,,28,1,357.1429,True,True
+BB,巴巴多斯,Latin America and the Caribbean,2023,7,,30,1,333.3333,True,True
+BB,巴巴多斯,Latin America and the Caribbean,2023,8,,34,1,294.1176,True,True
+BB,巴巴多斯,Latin America and the Caribbean,2023,9,,33,1,303.0303,True,True
+BB,巴巴多斯,Latin America and the Caribbean,2023,10,,29,1,344.8276,True,True
+BB,巴巴多斯,Latin America and the Caribbean,2023,11,,60,0,0.0,True,True
+BB,巴巴多斯,Latin America and the Caribbean,2023,12,,62,0,0.0,True,True
+BD,孟加拉国,Asia,2023,1,,12,0,0.0,True,True
+BD,孟加拉国,Asia,2023,2,,20,0,0.0,True,True
+BD,孟加拉国,Asia,2023,3,,15,0,0.0,True,True
+BD,孟加拉国,Asia,2023,4,,1,0,0.0,True,True
+BD,孟加拉国,Asia,2023,5,,12,0,0.0,True,True
+BD,孟加拉国,Asia,2023,6,,14,0,0.0,True,True
+BD,孟加拉国,Asia,2023,7,,15,0,0.0,True,True
+BD,孟加拉国,Asia,2023,8,,10,1,1000.0,True,True
+BD,孟加拉国,Asia,2023,9,,12,0,0.0,True,True
+BD,孟加拉国,Asia,2023,10,,16,0,0.0,True,True
+BD,孟加拉国,Asia,2023,11,,8,0,0.0,True,True
+BD,孟加拉国,Asia,2023,12,,4,0,0.0,True,True
+BE,比利时,Europe,2023,1,,501,14,279.4411,False,False
+BE,比利时,Europe,2023,2,,637,17,266.876,False,False
+BE,比利时,Europe,2023,3,,801,18,224.7191,False,False
+BE,比利时,Europe,2023,4,,1171,18,153.7148,False,False
+BE,比利时,Europe,2023,5,,1158,27,233.1606,False,False
+BE,比利时,Europe,2023,6,,1224,22,179.7386,False,False
+BE,比利时,Europe,2023,7,,1150,28,243.4783,False,False
+BE,比利时,Europe,2023,8,,1190,19,159.6639,False,False
+BE,比利时,Europe,2023,9,,1172,40,341.2969,False,False
+BE,比利时,Europe,2023,10,,1007,31,307.8451,False,False
+BE,比利时,Europe,2023,11,,728,16,219.7802,False,False
+BE,比利时,Europe,2023,12,,899,14,155.7286,False,False
+BG,保加利亚,Europe,2023,1,,253,10,395.2569,False,False
+BG,保加利亚,Europe,2023,2,,315,8,253.9683,False,True
+BG,保加利亚,Europe,2023,3,,366,10,273.224,False,False
+BG,保加利亚,Europe,2023,4,,413,10,242.1308,False,False
+BG,保加利亚,Europe,2023,5,,480,11,229.1667,False,False
+BG,保加利亚,Europe,2023,6,,768,20,260.4167,False,False
+BG,保加利亚,Europe,2023,7,,883,32,362.4009,False,False
+BG,保加利亚,Europe,2023,8,,935,27,288.7701,False,False
+BG,保加利亚,Europe,2023,9,,707,17,240.4526,False,False
+BG,保加利亚,Europe,2023,10,,386,17,440.4145,False,False
+BG,保加利亚,Europe,2023,11,,300,20,666.6667,False,False
+BG,保加利亚,Europe,2023,12,,252,13,515.873,False,False
+BH,巴林,Asia,2023,1,,124,4,322.5806,False,True
+BH,巴林,Asia,2023,2,,221,9,407.2398,False,True
+BH,巴林,Asia,2023,3,,128,3,234.375,False,True
+BH,巴林,Asia,2023,4,,129,3,232.5581,False,True
+BH,巴林,Asia,2023,5,,118,5,423.7288,False,True
+BH,巴林,Asia,2023,6,,155,7,451.6129,False,True
+BH,巴林,Asia,2023,7,,127,2,157.4803,False,True
+BH,巴林,Asia,2023,8,,134,7,522.3881,False,True
+BH,巴林,Asia,2023,9,,145,9,620.6897,False,True
+BH,巴林,Asia,2023,10,,120,9,750.0,False,True
+BH,巴林,Asia,2023,11,,131,7,534.3511,False,True
+BH,巴林,Asia,2023,12,,119,4,336.1345,False,True
+BI,布隆迪,Africa,2023,1,,0,0,,True,True
+BI,布隆迪,Africa,2023,2,,0,0,,True,True
+BI,布隆迪,Africa,2023,3,,0,0,,True,True
+BI,布隆迪,Africa,2023,4,,1,0,0.0,True,True
+BI,布隆迪,Africa,2023,5,,1,0,0.0,True,True
+BI,布隆迪,Africa,2023,6,,2,0,0.0,True,True
+BI,布隆迪,Africa,2023,7,,4,0,0.0,True,True
+BI,布隆迪,Africa,2023,8,,2,0,0.0,True,True
+BI,布隆迪,Africa,2023,9,,0,0,,True,True
+BI,布隆迪,Africa,2023,10,,1,0,0.0,True,True
+BI,布隆迪,Africa,2023,11,,0,0,,True,True
+BI,布隆迪,Africa,2023,12,,0,0,,True,True
+BJ,贝宁,Africa,2023,1,,1,0,0.0,True,True
+BJ,贝宁,Africa,2023,2,,2,0,0.0,True,True
+BJ,贝宁,Africa,2023,3,,5,0,0.0,True,True
+BJ,贝宁,Africa,2023,4,,1,0,0.0,True,True
+BJ,贝宁,Africa,2023,5,,2,0,0.0,True,True
+BJ,贝宁,Africa,2023,6,,1,0,0.0,True,True
+BJ,贝宁,Africa,2023,7,,3,0,0.0,True,True
+BJ,贝宁,Africa,2023,8,,2,0,0.0,True,True
+BJ,贝宁,Africa,2023,9,,4,0,0.0,True,True
+BJ,贝宁,Africa,2023,10,,3,0,0.0,True,True
+BJ,贝宁,Africa,2023,11,,3,0,0.0,True,True
+BJ,贝宁,Africa,2023,12,,3,0,0.0,True,True
+BM,百慕大,Northern America,2023,1,,0,0,,True,True
+BM,百慕大,Northern America,2023,2,,2,0,0.0,True,True
+BM,百慕大,Northern America,2023,3,,3,0,0.0,True,True
+BM,百慕大,Northern America,2023,4,,3,0,0.0,True,True
+BM,百慕大,Northern America,2023,5,,4,0,0.0,True,True
+BM,百慕大,Northern America,2023,6,,3,0,0.0,True,True
+BM,百慕大,Northern America,2023,7,,2,0,0.0,True,True
+BM,百慕大,Northern America,2023,8,,1,0,0.0,True,True
+BM,百慕大,Northern America,2023,9,,6,0,0.0,True,True
+BM,百慕大,Northern America,2023,10,,1,0,0.0,True,True
+BM,百慕大,Northern America,2023,11,,1,0,0.0,True,True
+BM,百慕大,Northern America,2023,12,,0,0,,True,True
+BN,文莱达鲁萨兰国,Asia,2023,1,,0,0,,True,True
+BN,文莱达鲁萨兰国,Asia,2023,2,,2,0,0.0,True,True
+BN,文莱达鲁萨兰国,Asia,2023,3,,2,1,5000.0,True,True
+BN,文莱达鲁萨兰国,Asia,2023,4,,2,0,0.0,True,True
+BN,文莱达鲁萨兰国,Asia,2023,5,,1,0,0.0,True,True
+BN,文莱达鲁萨兰国,Asia,2023,6,,2,0,0.0,True,True
+BN,文莱达鲁萨兰国,Asia,2023,7,,0,0,,True,True
+BN,文莱达鲁萨兰国,Asia,2023,8,,2,0,0.0,True,True
+BN,文莱达鲁萨兰国,Asia,2023,9,,3,0,0.0,True,True
+BN,文莱达鲁萨兰国,Asia,2023,10,,1,0,0.0,True,True
+BN,文莱达鲁萨兰国,Asia,2023,11,,0,0,,True,True
+BN,文莱达鲁萨兰国,Asia,2023,12,,3,0,0.0,True,True
+BO,多民族玻利维亚国,Latin America and the Caribbean,2023,1,,56,1,178.5714,True,True
+BO,多民族玻利维亚国,Latin America and the Caribbean,2023,2,,77,3,389.6104,True,True
+BO,多民族玻利维亚国,Latin America and the Caribbean,2023,3,,94,5,531.9149,True,True
+BO,多民族玻利维亚国,Latin America and the Caribbean,2023,4,,97,0,0.0,True,True
+BO,多民族玻利维亚国,Latin America and the Caribbean,2023,5,,97,1,103.0928,True,True
+BO,多民族玻利维亚国,Latin America and the Caribbean,2023,6,,48,0,0.0,True,True
+BO,多民族玻利维亚国,Latin America and the Caribbean,2023,7,,57,0,0.0,True,True
+BO,多民族玻利维亚国,Latin America and the Caribbean,2023,8,,70,1,142.8571,True,True
+BO,多民族玻利维亚国,Latin America and the Caribbean,2023,9,,70,0,0.0,True,True
+BO,多民族玻利维亚国,Latin America and the Caribbean,2023,10,,95,3,315.7895,True,True
+BO,多民族玻利维亚国,Latin America and the Caribbean,2023,11,,92,0,0.0,True,True
+BO,多民族玻利维亚国,Latin America and the Caribbean,2023,12,,56,0,0.0,True,True
+BQ,博纳尔，圣俄斯塔休斯和萨巴,Latin America and the Caribbean,2023,1,,11,0,0.0,True,True
+BQ,博纳尔，圣俄斯塔休斯和萨巴,Latin America and the Caribbean,2023,2,,5,1,2000.0,True,True
+BQ,博纳尔，圣俄斯塔休斯和萨巴,Latin America and the Caribbean,2023,3,,10,0,0.0,True,True
+BQ,博纳尔，圣俄斯塔休斯和萨巴,Latin America and the Caribbean,2023,4,,3,0,0.0,True,True
+BQ,博纳尔，圣俄斯塔休斯和萨巴,Latin America and the Caribbean,2023,5,,4,0,0.0,True,True
+BQ,博纳尔，圣俄斯塔休斯和萨巴,Latin America and the Caribbean,2023,6,,2,0,0.0,True,True
+BQ,博纳尔，圣俄斯塔休斯和萨巴,Latin America and the Caribbean,2023,7,,7,0,0.0,True,True
+BQ,博纳尔，圣俄斯塔休斯和萨巴,Latin America and the Caribbean,2023,8,,4,0,0.0,True,True
+BQ,博纳尔，圣俄斯塔休斯和萨巴,Latin America and the Caribbean,2023,9,,3,0,0.0,True,True
+BQ,博纳尔，圣俄斯塔休斯和萨巴,Latin America and the Caribbean,2023,10,,4,0,0.0,True,True
+BQ,博纳尔，圣俄斯塔休斯和萨巴,Latin America and the Caribbean,2023,11,,6,0,0.0,True,True
+BQ,博纳尔，圣俄斯塔休斯和萨巴,Latin America and the Caribbean,2023,12,,3,0,0.0,True,True
+BR,巴西,Latin America and the Caribbean,2023,1,,207,6,289.8551,False,True
+BR,巴西,Latin America and the Caribbean,2023,2,,315,2,63.4921,False,True
+BR,巴西,Latin America and the Caribbean,2023,3,,278,1,35.9712,False,True
+BR,巴西,Latin America and the Caribbean,2023,4,,198,3,151.5152,False,True
+BR,巴西,Latin America and the Caribbean,2023,5,,153,9,588.2353,False,True
+BR,巴西,Latin America and the Caribbean,2023,6,,155,7,451.6129,False,True
+BR,巴西,Latin America and the Caribbean,2023,7,,176,5,284.0909,False,True
+BR,巴西,Latin America and the Caribbean,2023,8,,165,5,303.0303,False,True
+BR,巴西,Latin America and the Caribbean,2023,9,,197,3,152.2843,False,True
+BR,巴西,Latin America and the Caribbean,2023,10,,196,4,204.0816,False,True
+BR,巴西,Latin America and the Caribbean,2023,11,,220,7,318.1818,False,True
+BR,巴西,Latin America and the Caribbean,2023,12,,204,3,147.0588,False,True
+BS,巴哈马,Latin America and the Caribbean,2023,1,,10,1,1000.0,True,True
+BS,巴哈马,Latin America and the Caribbean,2023,2,,12,0,0.0,True,True
+BS,巴哈马,Latin America and the Caribbean,2023,3,,9,0,0.0,True,True
+BS,巴哈马,Latin America and the Caribbean,2023,4,,16,0,0.0,True,True
+BS,巴哈马,Latin America and the Caribbean,2023,5,,13,0,0.0,True,True
+BS,巴哈马,Latin America and the Caribbean,2023,6,,5,0,0.0,True,True
+BS,巴哈马,Latin America and the Caribbean,2023,7,,14,0,0.0,True,True
+BS,巴哈马,Latin America and the Caribbean,2023,8,,9,1,1111.1111,True,True
+BS,巴哈马,Latin America and the Caribbean,2023,9,,5,0,0.0,True,True
+BS,巴哈马,Latin America and the Caribbean,2023,10,,4,0,0.0,True,True
+BS,巴哈马,Latin America and the Caribbean,2023,11,,7,0,0.0,True,True
+BS,巴哈马,Latin America and the Caribbean,2023,12,,12,0,0.0,True,True
+BT,不丹,Asia,2023,1,,2,0,0.0,True,True
+BT,不丹,Asia,2023,2,,0,0,,True,True
+BT,不丹,Asia,2023,3,,7,0,0.0,True,True
+BT,不丹,Asia,2023,4,,2,0,0.0,True,True
+BT,不丹,Asia,2023,5,,6,0,0.0,True,True
+BT,不丹,Asia,2023,6,,1,0,0.0,True,True
+BT,不丹,Asia,2023,7,,3,0,0.0,True,True
+BT,不丹,Asia,2023,8,,1,0,0.0,True,True
+BT,不丹,Asia,2023,9,,2,0,0.0,True,True
+BT,不丹,Asia,2023,10,,1,0,0.0,True,True
+BT,不丹,Asia,2023,11,,2,0,0.0,True,True
+BT,不丹,Asia,2023,12,,1,0,0.0,True,True
+BW,博茨瓦纳,Africa,2023,1,,7,0,0.0,True,True
+BW,博茨瓦纳,Africa,2023,2,,9,1,1111.1111,True,True
+BW,博茨瓦纳,Africa,2023,3,,8,0,0.0,True,True
+BW,博茨瓦纳,Africa,2023,4,,16,0,0.0,True,True
+BW,博茨瓦纳,Africa,2023,5,,13,0,0.0,True,True
+BW,博茨瓦纳,Africa,2023,6,,7,0,0.0,True,True
+BW,博茨瓦纳,Africa,2023,7,,13,0,0.0,True,True
+BW,博茨瓦纳,Africa,2023,8,,13,0,0.0,True,True
+BW,博茨瓦纳,Africa,2023,9,,15,0,0.0,True,True
+BW,博茨瓦纳,Africa,2023,10,,13,0,0.0,True,True
+BW,博茨瓦纳,Africa,2023,11,,8,0,0.0,True,True
+BW,博茨瓦纳,Africa,2023,12,,7,0,0.0,True,True
+BZ,伯利兹,Latin America and the Caribbean,2023,1,,83,1,120.4819,True,True
+BZ,伯利兹,Latin America and the Caribbean,2023,2,,86,0,0.0,True,True
+BZ,伯利兹,Latin America and the Caribbean,2023,3,,72,2,277.7778,True,True
+BZ,伯利兹,Latin America and the Caribbean,2023,4,,69,0,0.0,True,True
+BZ,伯利兹,Latin America and the Caribbean,2023,5,,52,1,192.3077,True,True
+BZ,伯利兹,Latin America and the Caribbean,2023,6,,29,0,0.0,True,True
+BZ,伯利兹,Latin America and the Caribbean,2023,7,,38,0,0.0,True,True
+BZ,伯利兹,Latin America and the Caribbean,2023,8,,43,0,0.0,True,True
+BZ,伯利兹,Latin America and the Caribbean,2023,9,,29,0,0.0,True,True
+BZ,伯利兹,Latin America and the Caribbean,2023,10,,27,0,0.0,True,True
+BZ,伯利兹,Latin America and the Caribbean,2023,11,,43,0,0.0,True,True
+BZ,伯利兹,Latin America and the Caribbean,2023,12,,51,0,0.0,True,True
+CA,加拿大,Northern America,2023,1,,1217,24,197.2062,False,False
+CA,加拿大,Northern America,2023,2,,1751,39,222.7299,False,False
+CA,加拿大,Northern America,2023,3,,1949,33,169.3176,False,False
+CA,加拿大,Northern America,2023,4,,2351,48,204.1684,False,False
+CA,加拿大,Northern America,2023,5,,3094,56,180.9955,False,False
+CA,加拿大,Northern America,2023,6,,3974,75,188.7267,False,False
+CA,加拿大,Northern America,2023,7,,4955,123,248.2341,False,False
+CA,加拿大,Northern America,2023,8,,5065,134,264.5607,False,False
+CA,加拿大,Northern America,2023,9,,4284,84,196.0784,False,False
+CA,加拿大,Northern America,2023,10,,2796,50,178.8269,False,False
+CA,加拿大,Northern America,2023,11,,1440,31,215.2778,False,False
+CA,加拿大,Northern America,2023,12,,1283,25,194.8558,False,False
+CH,瑞士,Europe,2023,1,,592,11,185.8108,False,False
+CH,瑞士,Europe,2023,2,,729,19,260.631,False,False
+CH,瑞士,Europe,2023,3,,842,17,201.9002,False,False
+CH,瑞士,Europe,2023,4,,1165,19,163.0901,False,False
+CH,瑞士,Europe,2023,5,,1634,23,140.7589,False,False
+CH,瑞士,Europe,2023,6,,1909,20,104.7669,False,False
+CH,瑞士,Europe,2023,7,,1960,25,127.551,False,False
+CH,瑞士,Europe,2023,8,,1776,19,106.982,False,False
+CH,瑞士,Europe,2023,9,,1873,28,149.4928,False,False
+CH,瑞士,Europe,2023,10,,1208,24,198.6755,False,False
+CH,瑞士,Europe,2023,11,,580,7,120.6897,False,True
+CH,瑞士,Europe,2023,12,,778,15,192.8021,False,False
+CI,科特迪瓦,Africa,2023,1,,2,0,0.0,True,True
+CI,科特迪瓦,Africa,2023,2,,0,0,,True,True
+CI,科特迪瓦,Africa,2023,3,,2,0,0.0,True,True
+CI,科特迪瓦,Africa,2023,4,,0,0,,True,True
+CI,科特迪瓦,Africa,2023,5,,0,0,,True,True
+CI,科特迪瓦,Africa,2023,6,,0,0,,True,True
+CI,科特迪瓦,Africa,2023,7,,2,0,0.0,True,True
+CI,科特迪瓦,Africa,2023,8,,1,0,0.0,True,True
+CI,科特迪瓦,Africa,2023,9,,1,0,0.0,True,True
+CI,科特迪瓦,Africa,2023,10,,1,0,0.0,True,True
+CI,科特迪瓦,Africa,2023,11,,0,0,,True,True
+CI,科特迪瓦,Africa,2023,12,,2,0,0.0,True,True
+CK,库克群岛,Oceania,2023,1,,35,0,0.0,True,True
+CK,库克群岛,Oceania,2023,2,,34,1,294.1176,True,True
+CK,库克群岛,Oceania,2023,3,,38,0,0.0,True,True
+CK,库克群岛,Oceania,2023,4,,29,0,0.0,True,True
+CK,库克群岛,Oceania,2023,5,,33,0,0.0,True,True
+CK,库克群岛,Oceania,2023,6,,44,0,0.0,True,True
+CK,库克群岛,Oceania,2023,7,,54,0,0.0,True,True
+CK,库克群岛,Oceania,2023,8,,43,0,0.0,True,True
+CK,库克群岛,Oceania,2023,9,,55,1,181.8182,True,True
+CK,库克群岛,Oceania,2023,10,,59,0,0.0,True,True
+CK,库克群岛,Oceania,2023,11,,39,0,0.0,True,True
+CK,库克群岛,Oceania,2023,12,,20,0,0.0,True,True
+CL,智利,Latin America and the Caribbean,2023,1,,347,7,201.7291,False,True
+CL,智利,Latin America and the Caribbean,2023,2,,289,1,34.6021,False,True
+CL,智利,Latin America and the Caribbean,2023,3,,281,3,106.7616,False,True
+CL,智利,Latin America and the Caribbean,2023,4,,219,1,45.6621,False,True
+CL,智利,Latin America and the Caribbean,2023,5,,96,1,104.1667,True,True
+CL,智利,Latin America and the Caribbean,2023,6,,76,1,131.5789,True,True
+CL,智利,Latin America and the Caribbean,2023,7,,90,1,111.1111,True,True
+CL,智利,Latin America and the Caribbean,2023,8,,76,1,131.5789,True,True
+CL,智利,Latin America and the Caribbean,2023,9,,121,1,82.6446,False,True
+CL,智利,Latin America and the Caribbean,2023,10,,209,2,95.6938,False,True
+CL,智利,Latin America and the Caribbean,2023,11,,293,3,102.3891,False,True
+CL,智利,Latin America and the Caribbean,2023,12,,283,3,106.0071,False,True
+CN,中国,Asia,2023,1,,21,0,0.0,True,True
+CN,中国,Asia,2023,2,,25,0,0.0,True,True
+CN,中国,Asia,2023,3,,56,4,714.2857,True,True
+CN,中国,Asia,2023,4,,116,1,86.2069,False,True
+CN,中国,Asia,2023,5,,152,0,0.0,False,True
+CN,中国,Asia,2023,6,,162,4,246.9136,False,True
+CN,中国,Asia,2023,7,,194,3,154.6392,False,True
+CN,中国,Asia,2023,8,,158,10,632.9114,False,False
+CN,中国,Asia,2023,9,,207,4,193.2367,False,True
+CN,中国,Asia,2023,10,,326,13,398.773,False,False
+CN,中国,Asia,2023,11,,266,2,75.188,False,True
+CN,中国,Asia,2023,12,,249,8,321.2851,False,True
+CO,哥伦比亚,Latin America and the Caribbean,2023,1,,495,4,80.8081,False,True
+CO,哥伦比亚,Latin America and the Caribbean,2023,2,,492,8,162.6016,False,True
+CO,哥伦比亚,Latin America and the Caribbean,2023,3,,494,4,80.9717,False,True
+CO,哥伦比亚,Latin America and the Caribbean,2023,4,,406,6,147.7833,False,True
+CO,哥伦比亚,Latin America and the Caribbean,2023,5,,398,3,75.3769,False,True
+CO,哥伦比亚,Latin America and the Caribbean,2023,6,,326,2,61.3497,False,True
+CO,哥伦比亚,Latin America and the Caribbean,2023,7,,420,6,142.8571,False,True
+CO,哥伦比亚,Latin America and the Caribbean,2023,8,,442,7,158.371,False,True
+CO,哥伦比亚,Latin America and the Caribbean,2023,9,,361,5,138.5042,False,True
+CO,哥伦比亚,Latin America and the Caribbean,2023,10,,260,1,38.4615,False,True
+CO,哥伦比亚,Latin America and the Caribbean,2023,11,,324,5,154.321,False,True
+CO,哥伦比亚,Latin America and the Caribbean,2023,12,,354,7,197.7401,False,True
+CR,哥斯达黎加,Latin America and the Caribbean,2023,1,,858,12,139.8601,False,False
+CR,哥斯达黎加,Latin America and the Caribbean,2023,2,,982,17,173.1161,False,False
+CR,哥斯达黎加,Latin America and the Caribbean,2023,3,,873,15,171.8213,False,False
+CR,哥斯达黎加,Latin America and the Caribbean,2023,4,,629,9,143.0843,False,True
+CR,哥斯达黎加,Latin America and the Caribbean,2023,5,,423,8,189.1253,False,True
+CR,哥斯达黎加,Latin America and the Caribbean,2023,6,,370,11,297.2973,False,False
+CR,哥斯达黎加,Latin America and the Caribbean,2023,7,,475,4,84.2105,False,True
+CR,哥斯达黎加,Latin America and the Caribbean,2023,8,,431,6,139.2111,False,True
+CR,哥斯达黎加,Latin America and the Caribbean,2023,9,,246,5,203.252,False,True
+CR,哥斯达黎加,Latin America and the Caribbean,2023,10,,241,3,124.4813,False,True
+CR,哥斯达黎加,Latin America and the Caribbean,2023,11,,548,11,200.7299,False,False
+CR,哥斯达黎加,Latin America and the Caribbean,2023,12,,569,7,123.0228,False,True
+CV,佛得角,Africa,2023,1,,16,0,0.0,True,True
+CV,佛得角,Africa,2023,2,,14,0,0.0,True,True
+CV,佛得角,Africa,2023,3,,16,0,0.0,True,True
+CV,佛得角,Africa,2023,4,,10,1,1000.0,True,True
+CV,佛得角,Africa,2023,5,,11,0,0.0,True,True
+CV,佛得角,Africa,2023,6,,5,0,0.0,True,True
+CV,佛得角,Africa,2023,7,,6,0,0.0,True,True
+CV,佛得角,Africa,2023,8,,7,0,0.0,True,True
+CV,佛得角,Africa,2023,9,,6,0,0.0,True,True
+CV,佛得角,Africa,2023,10,,10,0,0.0,True,True
+CV,佛得角,Africa,2023,11,,24,0,0.0,True,True
+CV,佛得角,Africa,2023,12,,13,0,0.0,True,True
+CW,库拉索,Latin America and the Caribbean,2023,1,,11,2,1818.1818,True,True
+CW,库拉索,Latin America and the Caribbean,2023,2,,12,0,0.0,True,True
+CW,库拉索,Latin America and the Caribbean,2023,3,,17,0,0.0,True,True
+CW,库拉索,Latin America and the Caribbean,2023,4,,20,1,500.0,True,True
+CW,库拉索,Latin America and the Caribbean,2023,5,,19,0,0.0,True,True
+CW,库拉索,Latin America and the Caribbean,2023,6,,14,0,0.0,True,True
+CW,库拉索,Latin America and the Caribbean,2023,7,,19,1,526.3158,True,True
+CW,库拉索,Latin America and the Caribbean,2023,8,,23,1,434.7826,True,True
+CW,库拉索,Latin America and the Caribbean,2023,9,,16,1,625.0,True,True
+CW,库拉索,Latin America and the Caribbean,2023,10,,14,0,0.0,True,True
+CW,库拉索,Latin America and the Caribbean,2023,11,,13,0,0.0,True,True
+CW,库拉索,Latin America and the Caribbean,2023,12,,19,0,0.0,True,True
+CY,塞浦路斯,Asia,2023,1,,230,5,217.3913,False,True
+CY,塞浦路斯,Asia,2023,2,,304,4,131.5789,False,True
+CY,塞浦路斯,Asia,2023,3,,433,11,254.0416,False,False
+CY,塞浦路斯,Asia,2023,4,,588,9,153.0612,False,True
+CY,塞浦路斯,Asia,2023,5,,653,12,183.7672,False,False
+CY,塞浦路斯,Asia,2023,6,,734,21,286.1035,False,False
+CY,塞浦路斯,Asia,2023,7,,778,16,205.6555,False,False
+CY,塞浦路斯,Asia,2023,8,,789,25,316.8568,False,False
+CY,塞浦路斯,Asia,2023,9,,807,24,297.3978,False,False
+CY,塞浦路斯,Asia,2023,10,,763,12,157.2739,False,False
+CY,塞浦路斯,Asia,2023,11,,357,9,252.1008,False,True
+CY,塞浦路斯,Asia,2023,12,,235,3,127.6596,False,True
+CZ,捷克,Europe,2023,1,,536,12,223.8806,False,False
+CZ,捷克,Europe,2023,2,,696,18,258.6207,False,False
+CZ,捷克,Europe,2023,3,,782,12,153.4527,False,False
+CZ,捷克,Europe,2023,4,,1001,17,169.8302,False,False
+CZ,捷克,Europe,2023,5,,1054,18,170.778,False,False
+CZ,捷克,Europe,2023,6,,1256,20,159.2357,False,False
+CZ,捷克,Europe,2023,7,,1244,22,176.8489,False,False
+CZ,捷克,Europe,2023,8,,1255,29,231.0757,False,False
+CZ,捷克,Europe,2023,9,,1037,33,318.2257,False,False
+CZ,捷克,Europe,2023,10,,1041,18,172.9107,False,False
+CZ,捷克,Europe,2023,11,,791,11,139.0645,False,False
+CZ,捷克,Europe,2023,12,,923,11,119.1766,False,False
+DE,德国,Europe,2023,1,,1795,35,194.9861,False,False
+DE,德国,Europe,2023,2,,2251,47,208.7961,False,False
+DE,德国,Europe,2023,3,,2538,46,181.2451,False,False
+DE,德国,Europe,2023,4,,3402,64,188.1246,False,False
+DE,德国,Europe,2023,5,,3872,68,175.6198,False,False
+DE,德国,Europe,2023,6,,4426,64,144.6001,False,False
+DE,德国,Europe,2023,7,,5035,78,154.9156,False,False
+DE,德国,Europe,2023,8,,4812,100,207.8138,False,False
+DE,德国,Europe,2023,9,,4154,50,120.3659,False,False
+DE,德国,Europe,2023,10,,3333,56,168.0168,False,False
+DE,德国,Europe,2023,11,,2574,53,205.9052,False,False
+DE,德国,Europe,2023,12,,3382,62,183.3235,False,False
+DJ,吉布提,Africa,2023,1,,1,0,0.0,True,True
+DJ,吉布提,Africa,2023,2,,0,0,,True,True
+DJ,吉布提,Africa,2023,3,,2,0,0.0,True,True
+DJ,吉布提,Africa,2023,4,,0,0,,True,True
+DJ,吉布提,Africa,2023,5,,0,0,,True,True
+DJ,吉布提,Africa,2023,6,,0,0,,True,True
+DJ,吉布提,Africa,2023,7,,2,0,0.0,True,True
+DJ,吉布提,Africa,2023,8,,1,0,0.0,True,True
+DJ,吉布提,Africa,2023,9,,2,0,0.0,True,True
+DJ,吉布提,Africa,2023,10,,1,0,0.0,True,True
+DJ,吉布提,Africa,2023,11,,1,0,0.0,True,True
+DJ,吉布提,Africa,2023,12,,1,0,0.0,True,True
+DK,丹麦,Europe,2023,1,,183,5,273.224,False,True
+DK,丹麦,Europe,2023,2,,269,6,223.0483,False,True
+DK,丹麦,Europe,2023,3,,350,12,342.8571,False,False
+DK,丹麦,Europe,2023,4,,550,12,218.1818,False,False
+DK,丹麦,Europe,2023,5,,538,4,74.3494,False,True
+DK,丹麦,Europe,2023,6,,673,8,118.8707,False,True
+DK,丹麦,Europe,2023,7,,759,16,210.8037,False,False
+DK,丹麦,Europe,2023,8,,732,17,232.2404,False,False
+DK,丹麦,Europe,2023,9,,534,13,243.4457,False,False
+DK,丹麦,Europe,2023,10,,439,9,205.0114,False,True
+DK,丹麦,Europe,2023,11,,354,4,112.9944,False,True
+DK,丹麦,Europe,2023,12,,319,7,219.4357,False,True
+DM,多米尼克,Latin America and the Caribbean,2023,1,,6,0,0.0,True,True
+DM,多米尼克,Latin America and the Caribbean,2023,2,,6,0,0.0,True,True
+DM,多米尼克,Latin America and the Caribbean,2023,3,,4,0,0.0,True,True
+DM,多米尼克,Latin America and the Caribbean,2023,4,,5,0,0.0,True,True
+DM,多米尼克,Latin America and the Caribbean,2023,5,,5,0,0.0,True,True
+DM,多米尼克,Latin America and the Caribbean,2023,6,,2,0,0.0,True,True
+DM,多米尼克,Latin America and the Caribbean,2023,7,,4,0,0.0,True,True
+DM,多米尼克,Latin America and the Caribbean,2023,8,,6,0,0.0,True,True
+DM,多米尼克,Latin America and the Caribbean,2023,9,,1,0,0.0,True,True
+DM,多米尼克,Latin America and the Caribbean,2023,10,,3,0,0.0,True,True
+DM,多米尼克,Latin America and the Caribbean,2023,11,,11,0,0.0,True,True
+DM,多米尼克,Latin America and the Caribbean,2023,12,,6,0,0.0,True,True
+DO,多米尼加,Latin America and the Caribbean,2023,1,,92,6,652.1739,True,True
+DO,多米尼加,Latin America and the Caribbean,2023,2,,98,0,0.0,True,True
+DO,多米尼加,Latin America and the Caribbean,2023,3,,91,1,109.8901,True,True
+DO,多米尼加,Latin America and the Caribbean,2023,4,,94,5,531.9149,True,True
+DO,多米尼加,Latin America and the Caribbean,2023,5,,110,5,454.5455,False,True
+DO,多米尼加,Latin America and the Caribbean,2023,6,,83,2,240.9639,True,True
+DO,多米尼加,Latin America and the Caribbean,2023,7,,87,3,344.8276,True,True
+DO,多米尼加,Latin America and the Caribbean,2023,8,,66,2,303.0303,True,True
+DO,多米尼加,Latin America and the Caribbean,2023,9,,66,2,303.0303,True,True
+DO,多米尼加,Latin America and the Caribbean,2023,10,,65,3,461.5385,True,True
+DO,多米尼加,Latin America and the Caribbean,2023,11,,94,2,212.766,True,True
+DO,多米尼加,Latin America and the Caribbean,2023,12,,83,0,0.0,True,True
+DZ,阿尔及利亚,Africa,2023,1,,1,0,0.0,True,True
+DZ,阿尔及利亚,Africa,2023,2,,6,0,0.0,True,True
+DZ,阿尔及利亚,Africa,2023,3,,3,0,0.0,True,True
+DZ,阿尔及利亚,Africa,2023,4,,1,0,0.0,True,True
+DZ,阿尔及利亚,Africa,2023,5,,10,0,0.0,True,True
+DZ,阿尔及利亚,Africa,2023,6,,4,0,0.0,True,True
+DZ,阿尔及利亚,Africa,2023,7,,3,0,0.0,True,True
+DZ,阿尔及利亚,Africa,2023,8,,3,0,0.0,True,True
+DZ,阿尔及利亚,Africa,2023,9,,3,0,0.0,True,True
+DZ,阿尔及利亚,Africa,2023,10,,2,0,0.0,True,True
+DZ,阿尔及利亚,Africa,2023,11,,3,1,3333.3333,True,True
+DZ,阿尔及利亚,Africa,2023,12,,3,0,0.0,True,True
+EC,厄瓜多尔,Latin America and the Caribbean,2023,1,,161,2,124.2236,False,True
+EC,厄瓜多尔,Latin America and the Caribbean,2023,2,,173,3,173.4104,False,True
+EC,厄瓜多尔,Latin America and the Caribbean,2023,3,,136,2,147.0588,False,True
+EC,厄瓜多尔,Latin America and the Caribbean,2023,4,,153,5,326.7974,False,True
+EC,厄瓜多尔,Latin America and the Caribbean,2023,5,,118,3,254.2373,False,True
+EC,厄瓜多尔,Latin America and the Caribbean,2023,6,,138,3,217.3913,False,True
+EC,厄瓜多尔,Latin America and the Caribbean,2023,7,,155,2,129.0323,False,True
+EC,厄瓜多尔,Latin America and the Caribbean,2023,8,,165,0,0.0,False,True
+EC,厄瓜多尔,Latin America and the Caribbean,2023,9,,126,1,79.3651,False,True
+EC,厄瓜多尔,Latin America and the Caribbean,2023,10,,98,2,204.0816,True,True
+EC,厄瓜多尔,Latin America and the Caribbean,2023,11,,131,1,76.3359,False,True
+EC,厄瓜多尔,Latin America and the Caribbean,2023,12,,115,3,260.8696,False,True
+EE,爱沙尼亚,Europe,2023,1,,153,3,196.0784,False,True
+EE,爱沙尼亚,Europe,2023,2,,188,4,212.766,False,True
+EE,爱沙尼亚,Europe,2023,3,,205,4,195.122,False,True
+EE,爱沙尼亚,Europe,2023,4,,298,8,268.4564,False,True
+EE,爱沙尼亚,Europe,2023,5,,293,5,170.6485,False,True
+EE,爱沙尼亚,Europe,2023,6,,359,8,222.8412,False,True
+EE,爱沙尼亚,Europe,2023,7,,478,9,188.2845,False,True
+EE,爱沙尼亚,Europe,2023,8,,489,13,265.8487,False,False
+EE,爱沙尼亚,Europe,2023,9,,337,12,356.0831,False,False
+EE,爱沙尼亚,Europe,2023,10,,266,1,37.594,False,True
+EE,爱沙尼亚,Europe,2023,11,,244,4,163.9344,False,True
+EE,爱沙尼亚,Europe,2023,12,,280,9,321.4286,False,True
+EG,埃及,Africa,2023,1,,820,10,121.9512,False,False
+EG,埃及,Africa,2023,2,,898,14,155.902,False,False
+EG,埃及,Africa,2023,3,,931,17,182.5994,False,False
+EG,埃及,Africa,2023,4,,1157,14,121.0026,False,False
+EG,埃及,Africa,2023,5,,1026,13,126.7057,False,False
+EG,埃及,Africa,2023,6,,1071,7,65.3595,False,True
+EG,埃及,Africa,2023,7,,1024,13,126.9531,False,False
+EG,埃及,Africa,2023,8,,1072,16,149.2537,False,False
+EG,埃及,Africa,2023,9,,1048,17,162.2137,False,False
+EG,埃及,Africa,2023,10,,1177,17,144.435,False,False
+EG,埃及,Africa,2023,11,,932,21,225.3219,False,False
+EG,埃及,Africa,2023,12,,853,18,211.0199,False,False
+ES,西班牙,Europe,2023,1,,3667,76,207.2539,False,False
+ES,西班牙,Europe,2023,2,,4635,112,241.6397,False,False
+ES,西班牙,Europe,2023,3,,6348,140,220.5419,False,False
+ES,西班牙,Europe,2023,4,,8152,145,177.8705,False,False
+ES,西班牙,Europe,2023,5,,9408,170,180.6973,False,False
+ES,西班牙,Europe,2023,6,,9037,158,174.8368,False,False
+ES,西班牙,Europe,2023,7,,8032,171,212.8984,False,False
+ES,西班牙,Europe,2023,8,,7279,149,204.6984,False,False
+ES,西班牙,Europe,2023,9,,10031,219,218.3232,False,False
+ES,西班牙,Europe,2023,10,,8666,202,233.0949,False,False
+ES,西班牙,Europe,2023,11,,5007,118,235.6701,False,False
+ES,西班牙,Europe,2023,12,,3523,94,266.8181,False,False
+ET,埃塞俄比亚,Africa,2023,1,,28,0,0.0,True,True
+ET,埃塞俄比亚,Africa,2023,2,,24,1,416.6667,True,True
+ET,埃塞俄比亚,Africa,2023,3,,13,1,769.2308,True,True
+ET,埃塞俄比亚,Africa,2023,4,,22,0,0.0,True,True
+ET,埃塞俄比亚,Africa,2023,5,,21,1,476.1905,True,True
+ET,埃塞俄比亚,Africa,2023,6,,23,0,0.0,True,True
+ET,埃塞俄比亚,Africa,2023,7,,24,0,0.0,True,True
+ET,埃塞俄比亚,Africa,2023,8,,27,1,370.3704,True,True
+ET,埃塞俄比亚,Africa,2023,9,,19,0,0.0,True,True
+ET,埃塞俄比亚,Africa,2023,10,,21,0,0.0,True,True
+ET,埃塞俄比亚,Africa,2023,11,,14,0,0.0,True,True
+ET,埃塞俄比亚,Africa,2023,12,,11,0,0.0,True,True
+FI,芬兰,Europe,2023,1,,277,5,180.5054,False,True
+FI,芬兰,Europe,2023,2,,263,2,76.0456,False,True
+FI,芬兰,Europe,2023,3,,249,4,160.6426,False,True
+FI,芬兰,Europe,2023,4,,251,3,119.5219,False,True
+FI,芬兰,Europe,2023,5,,315,1,31.746,False,True
+FI,芬兰,Europe,2023,6,,362,6,165.7459,False,True
+FI,芬兰,Europe,2023,7,,425,4,94.1176,False,True
+FI,芬兰,Europe,2023,8,,416,4,96.1538,False,True
+FI,芬兰,Europe,2023,9,,283,4,141.3428,False,True
+FI,芬兰,Europe,2023,10,,215,0,0.0,False,True
+FI,芬兰,Europe,2023,11,,257,3,116.7315,False,True
+FI,芬兰,Europe,2023,12,,356,1,28.0899,False,True
+FJ,斐济,Oceania,2023,1,,92,1,108.6957,True,True
+FJ,斐济,Oceania,2023,2,,68,0,0.0,True,True
+FJ,斐济,Oceania,2023,3,,83,1,120.4819,True,True
+FJ,斐济,Oceania,2023,4,,118,1,84.7458,False,True
+FJ,斐济,Oceania,2023,5,,129,2,155.0388,False,True
+FJ,斐济,Oceania,2023,6,,141,0,0.0,False,True
+FJ,斐济,Oceania,2023,7,,132,1,75.7576,False,True
+FJ,斐济,Oceania,2023,8,,128,1,78.125,False,True
+FJ,斐济,Oceania,2023,9,,128,1,78.125,False,True
+FJ,斐济,Oceania,2023,10,,115,1,86.9565,False,True
+FJ,斐济,Oceania,2023,11,,97,1,103.0928,True,True
+FJ,斐济,Oceania,2023,12,,81,2,246.9136,True,True
+FO,法罗群岛,Europe,2023,1,,0,0,,True,True
+FO,法罗群岛,Europe,2023,2,,3,0,0.0,True,True
+FO,法罗群岛,Europe,2023,3,,0,0,,True,True
+FO,法罗群岛,Europe,2023,4,,9,0,0.0,True,True
+FO,法罗群岛,Europe,2023,5,,12,0,0.0,True,True
+FO,法罗群岛,Europe,2023,6,,7,0,0.0,True,True
+FO,法罗群岛,Europe,2023,7,,16,0,0.0,True,True
+FO,法罗群岛,Europe,2023,8,,27,0,0.0,True,True
+FO,法罗群岛,Europe,2023,9,,9,0,0.0,True,True
+FO,法罗群岛,Europe,2023,10,,6,0,0.0,True,True
+FO,法罗群岛,Europe,2023,11,,2,0,0.0,True,True
+FO,法罗群岛,Europe,2023,12,,5,0,0.0,True,True
+FR,法国,Europe,2023,1,,2129,42,197.2757,False,False
+FR,法国,Europe,2023,2,,2732,62,226.94,False,False
+FR,法国,Europe,2023,3,,3488,54,154.8165,False,False
+FR,法国,Europe,2023,4,,4824,101,209.3698,False,False
+FR,法国,Europe,2023,5,,5830,85,145.7976,False,False
+FR,法国,Europe,2023,6,,6669,90,134.9528,False,False
+FR,法国,Europe,2023,7,,7534,122,161.9326,False,False
+FR,法国,Europe,2023,8,,7240,144,198.895,False,False
+FR,法国,Europe,2023,9,,7396,126,170.3624,False,False
+FR,法国,Europe,2023,10,,4783,84,175.622,False,False
+FR,法国,Europe,2023,11,,2494,46,184.4427,False,False
+FR,法国,Europe,2023,12,,2572,51,198.2893,False,False
+GB,大不列颠及北爱尔兰联合王国,Europe,2023,1,,14159,203,143.3717,False,False
+GB,大不列颠及北爱尔兰联合王国,Europe,2023,2,,23347,354,151.6255,False,False
+GB,大不列颠及北爱尔兰联合王国,Europe,2023,3,,25615,347,135.4675,False,False
+GB,大不列颠及北爱尔兰联合王国,Europe,2023,4,,32486,442,136.0586,False,False
+GB,大不列颠及北爱尔兰联合王国,Europe,2023,5,,34656,419,120.9026,False,False
+GB,大不列颠及北爱尔兰联合王国,Europe,2023,6,,37183,446,119.9473,False,False
+GB,大不列颠及北爱尔兰联合王国,Europe,2023,7,,38976,558,143.165,False,False
+GB,大不列颠及北爱尔兰联合王国,Europe,2023,8,,40830,695,170.218,False,False
+GB,大不列颠及北爱尔兰联合王国,Europe,2023,9,,35605,537,150.8215,False,False
+GB,大不列颠及北爱尔兰联合王国,Europe,2023,10,,29071,430,147.9137,False,False
+GB,大不列颠及北爱尔兰联合王国,Europe,2023,11,,22947,337,146.8602,False,False
+GB,大不列颠及北爱尔兰联合王国,Europe,2023,12,,18867,307,162.718,False,False
+GD,格林纳达,Latin America and the Caribbean,2023,1,,13,0,0.0,True,True
+GD,格林纳达,Latin America and the Caribbean,2023,2,,14,0,0.0,True,True
+GD,格林纳达,Latin America and the Caribbean,2023,3,,8,0,0.0,True,True
+GD,格林纳达,Latin America and the Caribbean,2023,4,,12,0,0.0,True,True
+GD,格林纳达,Latin America and the Caribbean,2023,5,,13,0,0.0,True,True
+GD,格林纳达,Latin America and the Caribbean,2023,6,,14,0,0.0,True,True
+GD,格林纳达,Latin America and the Caribbean,2023,7,,9,0,0.0,True,True
+GD,格林纳达,Latin America and the Caribbean,2023,8,,18,0,0.0,True,True
+GD,格林纳达,Latin America and the Caribbean,2023,9,,11,0,0.0,True,True
+GD,格林纳达,Latin America and the Caribbean,2023,10,,9,0,0.0,True,True
+GD,格林纳达,Latin America and the Caribbean,2023,11,,24,1,416.6667,True,True
+GD,格林纳达,Latin America and the Caribbean,2023,12,,14,0,0.0,True,True
+GE,格鲁吉亚,Asia,2023,1,,254,6,236.2205,False,True
+GE,格鲁吉亚,Asia,2023,2,,291,11,378.0069,False,False
+GE,格鲁吉亚,Asia,2023,3,,345,12,347.8261,False,False
+GE,格鲁吉亚,Asia,2023,4,,491,10,203.666,False,False
+GE,格鲁吉亚,Asia,2023,5,,435,9,206.8966,False,True
+GE,格鲁吉亚,Asia,2023,6,,590,9,152.5424,False,True
+GE,格鲁吉亚,Asia,2023,7,,635,13,204.7244,False,False
+GE,格鲁吉亚,Asia,2023,8,,689,7,101.5965,False,True
+GE,格鲁吉亚,Asia,2023,9,,585,12,205.1282,False,False
+GE,格鲁吉亚,Asia,2023,10,,455,11,241.7582,False,False
+GE,格鲁吉亚,Asia,2023,11,,322,9,279.5031,False,True
+GE,格鲁吉亚,Asia,2023,12,,294,8,272.1088,False,True
+GH,加纳,Africa,2023,1,,19,1,526.3158,True,True
+GH,加纳,Africa,2023,2,,15,0,0.0,True,True
+GH,加纳,Africa,2023,3,,19,1,526.3158,True,True
+GH,加纳,Africa,2023,4,,21,1,476.1905,True,True
+GH,加纳,Africa,2023,5,,15,0,0.0,True,True
+GH,加纳,Africa,2023,6,,18,0,0.0,True,True
+GH,加纳,Africa,2023,7,,15,1,666.6667,True,True
+GH,加纳,Africa,2023,8,,17,0,0.0,True,True
+GH,加纳,Africa,2023,9,,13,1,769.2308,True,True
+GH,加纳,Africa,2023,10,,20,0,0.0,True,True
+GH,加纳,Africa,2023,11,,10,0,0.0,True,True
+GH,加纳,Africa,2023,12,,15,0,0.0,True,True
+GI,直布罗陀,Europe,2023,1,,4,0,0.0,True,True
+GI,直布罗陀,Europe,2023,2,,3,0,0.0,True,True
+GI,直布罗陀,Europe,2023,3,,11,0,0.0,True,True
+GI,直布罗陀,Europe,2023,4,,9,0,0.0,True,True
+GI,直布罗陀,Europe,2023,5,,18,1,555.5556,True,True
+GI,直布罗陀,Europe,2023,6,,12,0,0.0,True,True
+GI,直布罗陀,Europe,2023,7,,18,0,0.0,True,True
+GI,直布罗陀,Europe,2023,8,,17,0,0.0,True,True
+GI,直布罗陀,Europe,2023,9,,14,0,0.0,True,True
+GI,直布罗陀,Europe,2023,10,,7,0,0.0,True,True
+GI,直布罗陀,Europe,2023,11,,6,0,0.0,True,True
+GI,直布罗陀,Europe,2023,12,,9,0,0.0,True,True
+GL,格陵兰,Northern America,2023,1,,0,0,,True,True
+GL,格陵兰,Northern America,2023,2,,2,0,0.0,True,True
+GL,格陵兰,Northern America,2023,3,,1,0,0.0,True,True
+GL,格陵兰,Northern America,2023,4,,3,0,0.0,True,True
+GL,格陵兰,Northern America,2023,5,,4,0,0.0,True,True
+GL,格陵兰,Northern America,2023,6,,4,0,0.0,True,True
+GL,格陵兰,Northern America,2023,7,,11,0,0.0,True,True
+GL,格陵兰,Northern America,2023,8,,10,0,0.0,True,True
+GL,格陵兰,Northern America,2023,9,,6,0,0.0,True,True
+GL,格陵兰,Northern America,2023,10,,2,1,5000.0,True,True
+GL,格陵兰,Northern America,2023,11,,0,0,,True,True
+GL,格陵兰,Northern America,2023,12,,0,0,,True,True
+GM,冈比亚,Africa,2023,1,,3,0,0.0,True,True
+GM,冈比亚,Africa,2023,2,,9,1,1111.1111,True,True
+GM,冈比亚,Africa,2023,3,,7,0,0.0,True,True
+GM,冈比亚,Africa,2023,4,,5,0,0.0,True,True
+GM,冈比亚,Africa,2023,5,,3,0,0.0,True,True
+GM,冈比亚,Africa,2023,6,,5,0,0.0,True,True
+GM,冈比亚,Africa,2023,7,,3,0,0.0,True,True
+GM,冈比亚,Africa,2023,8,,3,0,0.0,True,True
+GM,冈比亚,Africa,2023,9,,2,0,0.0,True,True
+GM,冈比亚,Africa,2023,10,,3,0,0.0,True,True
+GM,冈比亚,Africa,2023,11,,6,0,0.0,True,True
+GM,冈比亚,Africa,2023,12,,5,0,0.0,True,True
+GP,瓜德罗普,Latin America and the Caribbean,2023,1,,2,0,0.0,True,True
+GP,瓜德罗普,Latin America and the Caribbean,2023,2,,3,0,0.0,True,True
+GP,瓜德罗普,Latin America and the Caribbean,2023,3,,2,0,0.0,True,True
+GP,瓜德罗普,Latin America and the Caribbean,2023,4,,1,0,0.0,True,True
+GP,瓜德罗普,Latin America and the Caribbean,2023,5,,2,0,0.0,True,True
+GP,瓜德罗普,Latin America and the Caribbean,2023,6,,0,0,,True,True
+GP,瓜德罗普,Latin America and the Caribbean,2023,7,,0,0,,True,True
+GP,瓜德罗普,Latin America and the Caribbean,2023,8,,0,0,,True,True
+GP,瓜德罗普,Latin America and the Caribbean,2023,9,,0,0,,True,True
+GP,瓜德罗普,Latin America and the Caribbean,2023,10,,0,0,,True,True
+GP,瓜德罗普,Latin America and the Caribbean,2023,11,,0,0,,True,True
+GP,瓜德罗普,Latin America and the Caribbean,2023,12,,0,0,,True,True
+GR,希腊,Europe,2023,1,,715,11,153.8462,False,False
+GR,希腊,Europe,2023,2,,794,14,176.3224,False,False
+GR,希腊,Europe,2023,3,,1430,22,153.8462,False,False
+GR,希腊,Europe,2023,4,,3062,45,146.9628,False,False
+GR,希腊,Europe,2023,5,,5401,60,111.0905,False,False
+GR,希腊,Europe,2023,6,,8446,101,119.5832,False,False
+GR,希腊,Europe,2023,7,,8780,118,134.3964,False,False
+GR,希腊,Europe,2023,8,,7891,91,115.3213,False,False
+GR,希腊,Europe,2023,9,,8798,119,135.258,False,False
+GR,希腊,Europe,2023,10,,4374,57,130.3155,False,False
+GR,希腊,Europe,2023,11,,1245,23,184.739,False,False
+GR,希腊,Europe,2023,12,,722,12,166.205,False,False
+GT,危地马拉,Latin America and the Caribbean,2023,1,,169,9,532.5444,False,True
+GT,危地马拉,Latin America and the Caribbean,2023,2,,167,2,119.7605,False,True
+GT,危地马拉,Latin America and the Caribbean,2023,3,,183,3,163.9344,False,True
+GT,危地马拉,Latin America and the Caribbean,2023,4,,148,2,135.1351,False,True
+GT,危地马拉,Latin America and the Caribbean,2023,5,,99,0,0.0,True,True
+GT,危地马拉,Latin America and the Caribbean,2023,6,,78,1,128.2051,True,True
+GT,危地马拉,Latin America and the Caribbean,2023,7,,89,1,112.3596,True,True
+GT,危地马拉,Latin America and the Caribbean,2023,8,,71,1,140.8451,True,True
+GT,危地马拉,Latin America and the Caribbean,2023,9,,48,4,833.3333,True,True
+GT,危地马拉,Latin America and the Caribbean,2023,10,,42,1,238.0952,True,True
+GT,危地马拉,Latin America and the Caribbean,2023,11,,83,1,120.4819,True,True
+GT,危地马拉,Latin America and the Caribbean,2023,12,,81,2,246.9136,True,True
+HK,中国香港特别行政区,Asia,2023,1,,129,1,77.5194,False,True
+HK,中国香港特别行政区,Asia,2023,2,,190,6,315.7895,False,True
+HK,中国香港特别行政区,Asia,2023,3,,263,5,190.1141,False,True
+HK,中国香港特别行政区,Asia,2023,4,,249,8,321.2851,False,True
+HK,中国香港特别行政区,Asia,2023,5,,270,11,407.4074,False,False
+HK,中国香港特别行政区,Asia,2023,6,,275,7,254.5455,False,True
+HK,中国香港特别行政区,Asia,2023,7,,191,2,104.712,False,True
+HK,中国香港特别行政区,Asia,2023,8,,213,8,375.5869,False,True
+HK,中国香港特别行政区,Asia,2023,9,,282,11,390.0709,False,False
+HK,中国香港特别行政区,Asia,2023,10,,325,9,276.9231,False,True
+HK,中国香港特别行政区,Asia,2023,11,,349,6,171.9198,False,True
+HK,中国香港特别行政区,Asia,2023,12,,309,7,226.5372,False,True
+HN,洪都拉斯,Latin America and the Caribbean,2023,1,,16,0,0.0,True,True
+HN,洪都拉斯,Latin America and the Caribbean,2023,2,,19,0,0.0,True,True
+HN,洪都拉斯,Latin America and the Caribbean,2023,3,,21,0,0.0,True,True
+HN,洪都拉斯,Latin America and the Caribbean,2023,4,,10,0,0.0,True,True
+HN,洪都拉斯,Latin America and the Caribbean,2023,5,,20,0,0.0,True,True
+HN,洪都拉斯,Latin America and the Caribbean,2023,6,,7,0,0.0,True,True
+HN,洪都拉斯,Latin America and the Caribbean,2023,7,,11,0,0.0,True,True
+HN,洪都拉斯,Latin America and the Caribbean,2023,8,,12,1,833.3333,True,True
+HN,洪都拉斯,Latin America and the Caribbean,2023,9,,4,1,2500.0,True,True
+HN,洪都拉斯,Latin America and the Caribbean,2023,10,,1,0,0.0,True,True
+HN,洪都拉斯,Latin America and the Caribbean,2023,11,,5,0,0.0,True,True
+HN,洪都拉斯,Latin America and the Caribbean,2023,12,,6,0,0.0,True,True
+HR,克罗地亚,Europe,2023,1,,205,2,97.561,False,True
+HR,克罗地亚,Europe,2023,2,,248,2,80.6452,False,True
+HR,克罗地亚,Europe,2023,3,,390,6,153.8462,False,True
+HR,克罗地亚,Europe,2023,4,,1068,25,234.0824,False,False
+HR,克罗地亚,Europe,2023,5,,1877,24,127.8636,False,False
+HR,克罗地亚,Europe,2023,6,,2567,30,116.8679,False,False
+HR,克罗地亚,Europe,2023,7,,2822,48,170.0921,False,False
+HR,克罗地亚,Europe,2023,8,,2607,40,153.4331,False,False
+HR,克罗地亚,Europe,2023,9,,2557,29,113.4142,False,False
+HR,克罗地亚,Europe,2023,10,,1156,13,112.4567,False,False
+HR,克罗地亚,Europe,2023,11,,262,3,114.5038,False,True
+HR,克罗地亚,Europe,2023,12,,237,4,168.7764,False,True
+HT,海地,Latin America and the Caribbean,2023,1,,1,0,0.0,True,True
+HT,海地,Latin America and the Caribbean,2023,2,,2,0,0.0,True,True
+HT,海地,Latin America and the Caribbean,2023,3,,1,0,0.0,True,True
+HT,海地,Latin America and the Caribbean,2023,4,,1,0,0.0,True,True
+HT,海地,Latin America and the Caribbean,2023,5,,4,0,0.0,True,True
+HT,海地,Latin America and the Caribbean,2023,6,,1,0,0.0,True,True
+HT,海地,Latin America and the Caribbean,2023,7,,1,0,0.0,True,True
+HT,海地,Latin America and the Caribbean,2023,8,,1,0,0.0,True,True
+HT,海地,Latin America and the Caribbean,2023,9,,1,0,0.0,True,True
+HT,海地,Latin America and the Caribbean,2023,10,,1,0,0.0,True,True
+HT,海地,Latin America and the Caribbean,2023,11,,1,0,0.0,True,True
+HT,海地,Latin America and the Caribbean,2023,12,,1,0,0.0,True,True
+HU,匈牙利,Europe,2023,1,,456,9,197.3684,False,True
+HU,匈牙利,Europe,2023,2,,595,17,285.7143,False,False
+HU,匈牙利,Europe,2023,3,,660,14,212.1212,False,False
+HU,匈牙利,Europe,2023,4,,860,22,255.814,False,False
+HU,匈牙利,Europe,2023,5,,764,13,170.1571,False,False
+HU,匈牙利,Europe,2023,6,,712,13,182.5843,False,False
+HU,匈牙利,Europe,2023,7,,1011,18,178.0415,False,False
+HU,匈牙利,Europe,2023,8,,920,25,271.7391,False,False
+HU,匈牙利,Europe,2023,9,,793,15,189.1551,False,False
+HU,匈牙利,Europe,2023,10,,683,20,292.8258,False,False
+HU,匈牙利,Europe,2023,11,,547,11,201.0969,False,False
+HU,匈牙利,Europe,2023,12,,549,23,418.9435,False,False
+ID,印度尼西亚,Asia,2023,1,,2008,67,333.6653,False,False
+ID,印度尼西亚,Asia,2023,2,,1967,49,249.1103,False,False
+ID,印度尼西亚,Asia,2023,3,,2491,76,305.0984,False,False
+ID,印度尼西亚,Asia,2023,4,,2710,83,306.2731,False,False
+ID,印度尼西亚,Asia,2023,5,,3214,103,320.4729,False,False
+ID,印度尼西亚,Asia,2023,6,,3362,106,315.2885,False,False
+ID,印度尼西亚,Asia,2023,7,,3411,142,416.3002,False,False
+ID,印度尼西亚,Asia,2023,8,,3646,133,364.7833,False,False
+ID,印度尼西亚,Asia,2023,9,,3353,104,310.17,False,False
+ID,印度尼西亚,Asia,2023,10,,3048,95,311.6798,False,False
+ID,印度尼西亚,Asia,2023,11,,2200,65,295.4545,False,False
+ID,印度尼西亚,Asia,2023,12,,1917,65,339.0715,False,False
+IE,爱尔兰,Europe,2023,1,,1117,15,134.2883,False,False
+IE,爱尔兰,Europe,2023,2,,1723,18,104.4689,False,False
+IE,爱尔兰,Europe,2023,3,,2046,16,78.2014,False,False
+IE,爱尔兰,Europe,2023,4,,2620,29,110.687,False,False
+IE,爱尔兰,Europe,2023,5,,3029,33,108.9468,False,False
+IE,爱尔兰,Europe,2023,6,,3377,43,127.332,False,False
+IE,爱尔兰,Europe,2023,7,,3379,33,97.662,False,False
+IE,爱尔兰,Europe,2023,8,,3494,38,108.7579,False,False
+IE,爱尔兰,Europe,2023,9,,2973,41,137.9078,False,False
+IE,爱尔兰,Europe,2023,10,,2444,25,102.2913,False,False
+IE,爱尔兰,Europe,2023,11,,1685,15,89.0208,False,False
+IE,爱尔兰,Europe,2023,12,,1201,8,66.6112,False,True
+IL,以色列,Asia,2023,1,,342,5,146.1988,False,True
+IL,以色列,Asia,2023,2,,444,6,135.1351,False,True
+IL,以色列,Asia,2023,3,,430,11,255.814,False,False
+IL,以色列,Asia,2023,4,,442,12,271.4932,False,False
+IL,以色列,Asia,2023,5,,527,9,170.778,False,True
+IL,以色列,Asia,2023,6,,531,16,301.3183,False,False
+IL,以色列,Asia,2023,7,,435,7,160.9195,False,True
+IL,以色列,Asia,2023,8,,345,4,115.942,False,True
+IL,以色列,Asia,2023,9,,336,8,238.0952,False,True
+IL,以色列,Asia,2023,10,,124,2,161.2903,False,True
+IL,以色列,Asia,2023,11,,34,1,294.1176,True,True
+IL,以色列,Asia,2023,12,,68,3,441.1765,True,True
+IM,马恩岛,Europe,2023,1,,0,0,,True,True
+IM,马恩岛,Europe,2023,2,,0,0,,True,True
+IM,马恩岛,Europe,2023,3,,0,0,,True,True
+IM,马恩岛,Europe,2023,4,,0,0,,True,True
+IM,马恩岛,Europe,2023,5,,0,0,,True,True
+IM,马恩岛,Europe,2023,6,,2,0,0.0,True,True
+IM,马恩岛,Europe,2023,7,,1,0,0.0,True,True
+IM,马恩岛,Europe,2023,8,,4,0,0.0,True,True
+IM,马恩岛,Europe,2023,9,,6,1,1666.6667,True,True
+IM,马恩岛,Europe,2023,10,,0,0,,True,True
+IM,马恩岛,Europe,2023,11,,0,0,,True,True
+IM,马恩岛,Europe,2023,12,,0,0,,True,True
+IN,印度,Asia,2023,1,,2226,43,193.1716,False,False
+IN,印度,Asia,2023,2,,2299,41,178.3384,False,False
+IN,印度,Asia,2023,3,,2386,42,176.0268,False,False
+IN,印度,Asia,2023,4,,2088,39,186.7816,False,False
+IN,印度,Asia,2023,5,,1806,23,127.3533,False,False
+IN,印度,Asia,2023,6,,1601,25,156.1524,False,False
+IN,印度,Asia,2023,7,,1699,31,182.4603,False,False
+IN,印度,Asia,2023,8,,1918,26,135.5579,False,False
+IN,印度,Asia,2023,9,,1949,38,194.9718,False,False
+IN,印度,Asia,2023,10,,2529,37,146.3029,False,False
+IN,印度,Asia,2023,11,,2788,52,186.5136,False,False
+IN,印度,Asia,2023,12,,2562,42,163.9344,False,False
+IQ,伊拉克,Asia,2023,1,,2,0,0.0,True,True
+IQ,伊拉克,Asia,2023,2,,3,0,0.0,True,True
+IQ,伊拉克,Asia,2023,3,,4,0,0.0,True,True
+IQ,伊拉克,Asia,2023,4,,2,0,0.0,True,True
+IQ,伊拉克,Asia,2023,5,,2,0,0.0,True,True
+IQ,伊拉克,Asia,2023,6,,2,0,0.0,True,True
+IQ,伊拉克,Asia,2023,7,,8,0,0.0,True,True
+IQ,伊拉克,Asia,2023,8,,4,0,0.0,True,True
+IQ,伊拉克,Asia,2023,9,,6,0,0.0,True,True
+IQ,伊拉克,Asia,2023,10,,8,1,1250.0,True,True
+IQ,伊拉克,Asia,2023,11,,3,0,0.0,True,True
+IQ,伊拉克,Asia,2023,12,,1,0,0.0,True,True
+IS,冰岛,Europe,2023,1,,349,10,286.533,False,False
+IS,冰岛,Europe,2023,2,,589,18,305.6027,False,False
+IS,冰岛,Europe,2023,3,,723,15,207.4689,False,False
+IS,冰岛,Europe,2023,4,,660,8,121.2121,False,True
+IS,冰岛,Europe,2023,5,,1048,24,229.0076,False,False
+IS,冰岛,Europe,2023,6,,1269,24,189.1253,False,False
+IS,冰岛,Europe,2023,7,,1211,20,165.1528,False,False
+IS,冰岛,Europe,2023,8,,1193,16,134.1157,False,False
+IS,冰岛,Europe,2023,9,,1414,25,176.8034,False,False
+IS,冰岛,Europe,2023,10,,926,25,269.9784,False,False
+IS,冰岛,Europe,2023,11,,543,19,349.9079,False,False
+IS,冰岛,Europe,2023,12,,337,15,445.1039,False,False
+IT,意大利,Europe,2023,1,,3323,44,132.4105,False,False
+IT,意大利,Europe,2023,2,,4440,75,168.9189,False,False
+IT,意大利,Europe,2023,3,,6996,104,148.6564,False,False
+IT,意大利,Europe,2023,4,,10801,154,142.5794,False,False
+IT,意大利,Europe,2023,5,,14278,189,132.3715,False,False
+IT,意大利,Europe,2023,6,,15458,181,117.0915,False,False
+IT,意大利,Europe,2023,7,,15423,196,127.0829,False,False
+IT,意大利,Europe,2023,8,,12647,166,131.2564,False,False
+IT,意大利,Europe,2023,9,,16464,199,120.8698,False,False
+IT,意大利,Europe,2023,10,,12075,169,139.9586,False,False
+IT,意大利,Europe,2023,11,,4909,92,187.4109,False,False
+IT,意大利,Europe,2023,12,,3131,44,140.5302,False,False
+JM,牙买加,Latin America and the Caribbean,2023,1,,72,0,0.0,True,True
+JM,牙买加,Latin America and the Caribbean,2023,2,,59,0,0.0,True,True
+JM,牙买加,Latin America and the Caribbean,2023,3,,62,1,161.2903,True,True
+JM,牙买加,Latin America and the Caribbean,2023,4,,76,2,263.1579,True,True
+JM,牙买加,Latin America and the Caribbean,2023,5,,70,2,285.7143,True,True
+JM,牙买加,Latin America and the Caribbean,2023,6,,50,2,400.0,True,True
+JM,牙买加,Latin America and the Caribbean,2023,7,,73,2,273.9726,True,True
+JM,牙买加,Latin America and the Caribbean,2023,8,,81,3,370.3704,True,True
+JM,牙买加,Latin America and the Caribbean,2023,9,,52,1,192.3077,True,True
+JM,牙买加,Latin America and the Caribbean,2023,10,,52,1,192.3077,True,True
+JM,牙买加,Latin America and the Caribbean,2023,11,,40,0,0.0,True,True
+JM,牙买加,Latin America and the Caribbean,2023,12,,50,1,200.0,True,True
+JO,约旦,Asia,2023,1,,505,7,138.6139,False,True
+JO,约旦,Asia,2023,2,,567,5,88.1834,False,True
+JO,约旦,Asia,2023,3,,670,11,164.1791,False,False
+JO,约旦,Asia,2023,4,,654,10,152.9052,False,False
+JO,约旦,Asia,2023,5,,688,15,218.0233,False,False
+JO,约旦,Asia,2023,6,,444,6,135.1351,False,True
+JO,约旦,Asia,2023,7,,338,8,236.6864,False,True
+JO,约旦,Asia,2023,8,,308,6,194.8052,False,True
+JO,约旦,Asia,2023,9,,523,10,191.2046,False,False
+JO,约旦,Asia,2023,10,,548,9,164.2336,False,True
+JO,约旦,Asia,2023,11,,323,4,123.839,False,True
+JO,约旦,Asia,2023,12,,147,3,204.0816,False,True
+JP,日本,Asia,2023,1,,1975,33,167.0886,False,False
+JP,日本,Asia,2023,2,,2427,46,189.5344,False,False
+JP,日本,Asia,2023,3,,4277,64,149.6376,False,False
+JP,日本,Asia,2023,4,,5386,94,174.5266,False,False
+JP,日本,Asia,2023,5,,4700,76,161.7021,False,False
+JP,日本,Asia,2023,6,,3518,83,235.9295,False,False
+JP,日本,Asia,2023,7,,3503,75,214.1022,False,False
+JP,日本,Asia,2023,8,,3156,78,247.1483,False,False
+JP,日本,Asia,2023,9,,4024,92,228.6282,False,False
+JP,日本,Asia,2023,10,,5694,115,201.967,False,False
+JP,日本,Asia,2023,11,,4762,122,256.1949,False,False
+JP,日本,Asia,2023,12,,3188,72,225.8469,False,False
+KE,肯尼亚,Africa,2023,1,,143,2,139.8601,False,True
+KE,肯尼亚,Africa,2023,2,,128,0,0.0,False,True
+KE,肯尼亚,Africa,2023,3,,126,2,158.7302,False,True
+KE,肯尼亚,Africa,2023,4,,87,1,114.9425,True,True
+KE,肯尼亚,Africa,2023,5,,98,0,0.0,True,True
+KE,肯尼亚,Africa,2023,6,,139,2,143.8849,False,True
+KE,肯尼亚,Africa,2023,7,,125,1,80.0,False,True
+KE,肯尼亚,Africa,2023,8,,178,2,112.3596,False,True
+KE,肯尼亚,Africa,2023,9,,163,3,184.0491,False,True
+KE,肯尼亚,Africa,2023,10,,171,0,0.0,False,True
+KE,肯尼亚,Africa,2023,11,,129,3,232.5581,False,True
+KE,肯尼亚,Africa,2023,12,,140,4,285.7143,False,True
+KG,吉尔吉斯斯坦,Asia,2023,1,,7,0,0.0,True,True
+KG,吉尔吉斯斯坦,Asia,2023,2,,14,0,0.0,True,True
+KG,吉尔吉斯斯坦,Asia,2023,3,,16,1,625.0,True,True
+KG,吉尔吉斯斯坦,Asia,2023,4,,24,0,0.0,True,True
+KG,吉尔吉斯斯坦,Asia,2023,5,,29,0,0.0,True,True
+KG,吉尔吉斯斯坦,Asia,2023,6,,88,4,454.5455,True,True
+KG,吉尔吉斯斯坦,Asia,2023,7,,101,2,198.0198,False,True
+KG,吉尔吉斯斯坦,Asia,2023,8,,118,1,84.7458,False,True
+KG,吉尔吉斯斯坦,Asia,2023,9,,80,0,0.0,True,True
+KG,吉尔吉斯斯坦,Asia,2023,10,,45,3,666.6667,True,True
+KG,吉尔吉斯斯坦,Asia,2023,11,,27,0,0.0,True,True
+KG,吉尔吉斯斯坦,Asia,2023,12,,20,0,0.0,True,True
+KH,柬埔寨,Asia,2023,1,,477,6,125.7862,False,True
+KH,柬埔寨,Asia,2023,2,,531,12,225.9887,False,False
+KH,柬埔寨,Asia,2023,3,,478,9,188.2845,False,True
+KH,柬埔寨,Asia,2023,4,,476,5,105.042,False,True
+KH,柬埔寨,Asia,2023,5,,343,7,204.0816,False,True
+KH,柬埔寨,Asia,2023,6,,282,9,319.1489,False,True
+KH,柬埔寨,Asia,2023,7,,311,6,192.926,False,True
+KH,柬埔寨,Asia,2023,8,,332,8,240.9639,False,True
+KH,柬埔寨,Asia,2023,9,,271,5,184.5018,False,True
+KH,柬埔寨,Asia,2023,10,,364,11,302.1978,False,False
+KH,柬埔寨,Asia,2023,11,,491,14,285.1324,False,False
+KH,柬埔寨,Asia,2023,12,,426,5,117.3709,False,True
+KR,大韩民国,Asia,2023,1,,286,7,244.7552,False,True
+KR,大韩民国,Asia,2023,2,,276,8,289.8551,False,True
+KR,大韩民国,Asia,2023,3,,635,25,393.7008,False,False
+KR,大韩民国,Asia,2023,4,,950,25,263.1579,False,False
+KR,大韩民国,Asia,2023,5,,897,32,356.7447,False,False
+KR,大韩民国,Asia,2023,6,,737,14,189.9593,False,False
+KR,大韩民国,Asia,2023,7,,542,10,184.5018,False,False
+KR,大韩民国,Asia,2023,8,,602,14,232.5581,False,False
+KR,大韩民国,Asia,2023,9,,721,21,291.2621,False,False
+KR,大韩民国,Asia,2023,10,,984,30,304.878,False,False
+KR,大韩民国,Asia,2023,11,,598,16,267.5585,False,False
+KR,大韩民国,Asia,2023,12,,383,9,234.9869,False,True
+KW,科威特,Asia,2023,1,,25,0,0.0,True,True
+KW,科威特,Asia,2023,2,,40,0,0.0,True,True
+KW,科威特,Asia,2023,3,,42,0,0.0,True,True
+KW,科威特,Asia,2023,4,,32,0,0.0,True,True
+KW,科威特,Asia,2023,5,,49,0,0.0,True,True
+KW,科威特,Asia,2023,6,,33,0,0.0,True,True
+KW,科威特,Asia,2023,7,,29,1,344.8276,True,True
+KW,科威特,Asia,2023,8,,30,0,0.0,True,True
+KW,科威特,Asia,2023,9,,29,0,0.0,True,True
+KW,科威特,Asia,2023,10,,53,1,188.6792,True,True
+KW,科威特,Asia,2023,11,,49,1,204.0816,True,True
+KW,科威特,Asia,2023,12,,28,1,357.1429,True,True
+KY,开曼群岛,Latin America and the Caribbean,2023,1,,7,0,0.0,True,True
+KY,开曼群岛,Latin America and the Caribbean,2023,2,,13,0,0.0,True,True
+KY,开曼群岛,Latin America and the Caribbean,2023,3,,7,0,0.0,True,True
+KY,开曼群岛,Latin America and the Caribbean,2023,4,,8,0,0.0,True,True
+KY,开曼群岛,Latin America and the Caribbean,2023,5,,10,0,0.0,True,True
+KY,开曼群岛,Latin America and the Caribbean,2023,6,,9,0,0.0,True,True
+KY,开曼群岛,Latin America and the Caribbean,2023,7,,7,0,0.0,True,True
+KY,开曼群岛,Latin America and the Caribbean,2023,8,,4,0,0.0,True,True
+KY,开曼群岛,Latin America and the Caribbean,2023,9,,4,0,0.0,True,True
+KY,开曼群岛,Latin America and the Caribbean,2023,10,,5,0,0.0,True,True
+KY,开曼群岛,Latin America and the Caribbean,2023,11,,4,0,0.0,True,True
+KY,开曼群岛,Latin America and the Caribbean,2023,12,,2,0,0.0,True,True
+KZ,哈萨克斯坦,Asia,2023,1,,5,0,0.0,True,True
+KZ,哈萨克斯坦,Asia,2023,2,,18,1,555.5556,True,True
+KZ,哈萨克斯坦,Asia,2023,3,,17,1,588.2353,True,True
+KZ,哈萨克斯坦,Asia,2023,4,,35,1,285.7143,True,True
+KZ,哈萨克斯坦,Asia,2023,5,,32,1,312.5,True,True
+KZ,哈萨克斯坦,Asia,2023,6,,51,1,196.0784,True,True
+KZ,哈萨克斯坦,Asia,2023,7,,64,0,0.0,True,True
+KZ,哈萨克斯坦,Asia,2023,8,,60,2,333.3333,True,True
+KZ,哈萨克斯坦,Asia,2023,9,,39,0,0.0,True,True
+KZ,哈萨克斯坦,Asia,2023,10,,44,1,227.2727,True,True
+KZ,哈萨克斯坦,Asia,2023,11,,24,0,0.0,True,True
+KZ,哈萨克斯坦,Asia,2023,12,,22,0,0.0,True,True
+LA,老挝人民民主共和国,Asia,2023,1,,213,3,140.8451,False,True
+LA,老挝人民民主共和国,Asia,2023,2,,239,6,251.046,False,True
+LA,老挝人民民主共和国,Asia,2023,3,,206,1,48.5437,False,True
+LA,老挝人民民主共和国,Asia,2023,4,,129,5,387.5969,False,True
+LA,老挝人民民主共和国,Asia,2023,5,,125,2,160.0,False,True
+LA,老挝人民民主共和国,Asia,2023,6,,118,2,169.4915,False,True
+LA,老挝人民民主共和国,Asia,2023,7,,122,1,81.9672,False,True
+LA,老挝人民民主共和国,Asia,2023,8,,95,1,105.2632,True,True
+LA,老挝人民民主共和国,Asia,2023,9,,108,2,185.1852,False,True
+LA,老挝人民民主共和国,Asia,2023,10,,217,1,46.0829,False,True
+LA,老挝人民民主共和国,Asia,2023,11,,255,6,235.2941,False,True
+LA,老挝人民民主共和国,Asia,2023,12,,239,4,167.364,False,True
+LB,黎巴嫩,Asia,2023,1,,21,0,0.0,True,True
+LB,黎巴嫩,Asia,2023,2,,37,0,0.0,True,True
+LB,黎巴嫩,Asia,2023,3,,52,1,192.3077,True,True
+LB,黎巴嫩,Asia,2023,4,,48,1,208.3333,True,True
+LB,黎巴嫩,Asia,2023,5,,57,1,175.4386,True,True
+LB,黎巴嫩,Asia,2023,6,,72,1,138.8889,True,True
+LB,黎巴嫩,Asia,2023,7,,66,1,151.5152,True,True
+LB,黎巴嫩,Asia,2023,8,,54,1,185.1852,True,True
+LB,黎巴嫩,Asia,2023,9,,63,1,158.7302,True,True
+LB,黎巴嫩,Asia,2023,10,,26,0,0.0,True,True
+LB,黎巴嫩,Asia,2023,11,,3,0,0.0,True,True
+LB,黎巴嫩,Asia,2023,12,,14,0,0.0,True,True
+LC,圣卢西亚,Latin America and the Caribbean,2023,1,,27,0,0.0,True,True
+LC,圣卢西亚,Latin America and the Caribbean,2023,2,,29,0,0.0,True,True
+LC,圣卢西亚,Latin America and the Caribbean,2023,3,,29,0,0.0,True,True
+LC,圣卢西亚,Latin America and the Caribbean,2023,4,,20,0,0.0,True,True
+LC,圣卢西亚,Latin America and the Caribbean,2023,5,,23,0,0.0,True,True
+LC,圣卢西亚,Latin America and the Caribbean,2023,6,,17,0,0.0,True,True
+LC,圣卢西亚,Latin America and the Caribbean,2023,7,,13,0,0.0,True,True
+LC,圣卢西亚,Latin America and the Caribbean,2023,8,,13,0,0.0,True,True
+LC,圣卢西亚,Latin America and the Caribbean,2023,9,,19,0,0.0,True,True
+LC,圣卢西亚,Latin America and the Caribbean,2023,10,,17,0,0.0,True,True
+LC,圣卢西亚,Latin America and the Caribbean,2023,11,,23,0,0.0,True,True
+LC,圣卢西亚,Latin America and the Caribbean,2023,12,,30,0,0.0,True,True
+LI,列支敦士登,Europe,2023,1,,1,0,0.0,True,True
+LI,列支敦士登,Europe,2023,2,,3,0,0.0,True,True
+LI,列支敦士登,Europe,2023,3,,7,0,0.0,True,True
+LI,列支敦士登,Europe,2023,4,,10,0,0.0,True,True
+LI,列支敦士登,Europe,2023,5,,19,0,0.0,True,True
+LI,列支敦士登,Europe,2023,6,,21,0,0.0,True,True
+LI,列支敦士登,Europe,2023,7,,17,0,0.0,True,True
+LI,列支敦士登,Europe,2023,8,,18,0,0.0,True,True
+LI,列支敦士登,Europe,2023,9,,16,0,0.0,True,True
+LI,列支敦士登,Europe,2023,10,,20,0,0.0,True,True
+LI,列支敦士登,Europe,2023,11,,8,0,0.0,True,True
+LI,列支敦士登,Europe,2023,12,,7,0,0.0,True,True
+LK,斯里兰卡,Asia,2023,1,,686,13,189.5044,False,False
+LK,斯里兰卡,Asia,2023,2,,822,11,133.82,False,False
+LK,斯里兰卡,Asia,2023,3,,942,15,159.2357,False,False
+LK,斯里兰卡,Asia,2023,4,,865,13,150.289,False,False
+LK,斯里兰卡,Asia,2023,5,,608,5,82.2368,False,True
+LK,斯里兰卡,Asia,2023,6,,630,9,142.8571,False,True
+LK,斯里兰卡,Asia,2023,7,,875,17,194.2857,False,False
+LK,斯里兰卡,Asia,2023,8,,1075,19,176.7442,False,False
+LK,斯里兰卡,Asia,2023,9,,871,10,114.8106,False,False
+LK,斯里兰卡,Asia,2023,10,,632,12,189.8734,False,False
+LK,斯里兰卡,Asia,2023,11,,965,12,124.3523,False,False
+LK,斯里兰卡,Asia,2023,12,,1230,19,154.4715,False,False
+LT,立陶宛,Europe,2023,1,,129,6,465.1163,False,True
+LT,立陶宛,Europe,2023,2,,127,2,157.4803,False,True
+LT,立陶宛,Europe,2023,3,,150,4,266.6667,False,True
+LT,立陶宛,Europe,2023,4,,202,4,198.0198,False,True
+LT,立陶宛,Europe,2023,5,,244,4,163.9344,False,True
+LT,立陶宛,Europe,2023,6,,251,6,239.0438,False,True
+LT,立陶宛,Europe,2023,7,,312,11,352.5641,False,False
+LT,立陶宛,Europe,2023,8,,324,7,216.0494,False,True
+LT,立陶宛,Europe,2023,9,,238,5,210.084,False,True
+LT,立陶宛,Europe,2023,10,,181,1,55.2486,False,True
+LT,立陶宛,Europe,2023,11,,120,5,416.6667,False,True
+LT,立陶宛,Europe,2023,12,,148,4,270.2703,False,True
+LU,卢森堡,Europe,2023,1,,44,3,681.8182,True,True
+LU,卢森堡,Europe,2023,2,,62,2,322.5806,True,True
+LU,卢森堡,Europe,2023,3,,62,4,645.1613,True,True
+LU,卢森堡,Europe,2023,4,,116,4,344.8276,False,True
+LU,卢森堡,Europe,2023,5,,125,4,320.0,False,True
+LU,卢森堡,Europe,2023,6,,149,2,134.2282,False,True
+LU,卢森堡,Europe,2023,7,,156,3,192.3077,False,True
+LU,卢森堡,Europe,2023,8,,159,3,188.6792,False,True
+LU,卢森堡,Europe,2023,9,,159,0,0.0,False,True
+LU,卢森堡,Europe,2023,10,,109,6,550.4587,False,True
+LU,卢森堡,Europe,2023,11,,62,2,322.5806,True,True
+LU,卢森堡,Europe,2023,12,,75,4,533.3333,True,True
+LV,拉脱维亚,Europe,2023,1,,118,4,338.9831,False,True
+LV,拉脱维亚,Europe,2023,2,,140,8,571.4286,False,True
+LV,拉脱维亚,Europe,2023,3,,149,4,268.4564,False,True
+LV,拉脱维亚,Europe,2023,4,,175,3,171.4286,False,True
+LV,拉脱维亚,Europe,2023,5,,176,5,284.0909,False,True
+LV,拉脱维亚,Europe,2023,6,,226,1,44.2478,False,True
+LV,拉脱维亚,Europe,2023,7,,371,9,242.5876,False,True
+LV,拉脱维亚,Europe,2023,8,,302,10,331.1258,False,False
+LV,拉脱维亚,Europe,2023,9,,176,3,170.4545,False,True
+LV,拉脱维亚,Europe,2023,10,,163,3,184.0491,False,True
+LV,拉脱维亚,Europe,2023,11,,121,3,247.9339,False,True
+LV,拉脱维亚,Europe,2023,12,,140,3,214.2857,False,True
+MA,摩洛哥,Africa,2023,1,,1137,25,219.8769,False,False
+MA,摩洛哥,Africa,2023,2,,1085,25,230.4147,False,False
+MA,摩洛哥,Africa,2023,3,,1388,33,237.7522,False,False
+MA,摩洛哥,Africa,2023,4,,1381,24,173.7871,False,False
+MA,摩洛哥,Africa,2023,5,,1309,35,267.3797,False,False
+MA,摩洛哥,Africa,2023,6,,895,17,189.9441,False,False
+MA,摩洛哥,Africa,2023,7,,760,12,157.8947,False,False
+MA,摩洛哥,Africa,2023,8,,791,19,240.2023,False,False
+MA,摩洛哥,Africa,2023,9,,973,26,267.2148,False,False
+MA,摩洛哥,Africa,2023,10,,1193,27,226.3202,False,False
+MA,摩洛哥,Africa,2023,11,,1063,21,197.5541,False,False
+MA,摩洛哥,Africa,2023,12,,926,17,183.5853,False,False
+MC,摩纳哥,Europe,2023,1,,2,0,0.0,True,True
+MC,摩纳哥,Europe,2023,2,,4,0,0.0,True,True
+MC,摩纳哥,Europe,2023,3,,1,0,0.0,True,True
+MC,摩纳哥,Europe,2023,4,,10,0,0.0,True,True
+MC,摩纳哥,Europe,2023,5,,15,0,0.0,True,True
+MC,摩纳哥,Europe,2023,6,,19,0,0.0,True,True
+MC,摩纳哥,Europe,2023,7,,17,0,0.0,True,True
+MC,摩纳哥,Europe,2023,8,,7,0,0.0,True,True
+MC,摩纳哥,Europe,2023,9,,17,1,588.2353,True,True
+MC,摩纳哥,Europe,2023,10,,7,0,0.0,True,True
+MC,摩纳哥,Europe,2023,11,,3,0,0.0,True,True
+MC,摩纳哥,Europe,2023,12,,3,0,0.0,True,True
+MD,摩尔多瓦共和国,Europe,2023,1,,8,0,0.0,True,True
+MD,摩尔多瓦共和国,Europe,2023,2,,9,1,1111.1111,True,True
+MD,摩尔多瓦共和国,Europe,2023,3,,11,0,0.0,True,True
+MD,摩尔多瓦共和国,Europe,2023,4,,14,2,1428.5714,True,True
+MD,摩尔多瓦共和国,Europe,2023,5,,10,0,0.0,True,True
+MD,摩尔多瓦共和国,Europe,2023,6,,13,0,0.0,True,True
+MD,摩尔多瓦共和国,Europe,2023,7,,24,0,0.0,True,True
+MD,摩尔多瓦共和国,Europe,2023,8,,27,1,370.3704,True,True
+MD,摩尔多瓦共和国,Europe,2023,9,,22,1,454.5455,True,True
+MD,摩尔多瓦共和国,Europe,2023,10,,19,0,0.0,True,True
+MD,摩尔多瓦共和国,Europe,2023,11,,7,0,0.0,True,True
+MD,摩尔多瓦共和国,Europe,2023,12,,7,1,1428.5714,True,True
+ME,黑山,Europe,2023,1,,60,0,0.0,True,True
+ME,黑山,Europe,2023,2,,60,3,500.0,True,True
+ME,黑山,Europe,2023,3,,103,4,388.3495,False,True
+ME,黑山,Europe,2023,4,,278,7,251.7986,False,True
+ME,黑山,Europe,2023,5,,389,7,179.9486,False,True
+ME,黑山,Europe,2023,6,,549,4,72.8597,False,True
+ME,黑山,Europe,2023,7,,715,12,167.8322,False,False
+ME,黑山,Europe,2023,8,,662,13,196.3746,False,False
+ME,黑山,Europe,2023,9,,577,8,138.6482,False,True
+ME,黑山,Europe,2023,10,,280,7,250.0,False,True
+ME,黑山,Europe,2023,11,,88,1,113.6364,True,True
+ME,黑山,Europe,2023,12,,52,2,384.6154,True,True
+MF,圣马丁（法属）,Latin America and the Caribbean,2023,1,,5,0,0.0,True,True
+MF,圣马丁（法属）,Latin America and the Caribbean,2023,2,,3,0,0.0,True,True
+MF,圣马丁（法属）,Latin America and the Caribbean,2023,3,,3,0,0.0,True,True
+MF,圣马丁（法属）,Latin America and the Caribbean,2023,4,,5,0,0.0,True,True
+MF,圣马丁（法属）,Latin America and the Caribbean,2023,5,,4,0,0.0,True,True
+MF,圣马丁（法属）,Latin America and the Caribbean,2023,6,,1,0,0.0,True,True
+MF,圣马丁（法属）,Latin America and the Caribbean,2023,7,,1,0,0.0,True,True
+MF,圣马丁（法属）,Latin America and the Caribbean,2023,8,,1,0,0.0,True,True
+MF,圣马丁（法属）,Latin America and the Caribbean,2023,9,,0,0,,True,True
+MF,圣马丁（法属）,Latin America and the Caribbean,2023,10,,0,0,,True,True
+MF,圣马丁（法属）,Latin America and the Caribbean,2023,11,,0,0,,True,True
+MF,圣马丁（法属）,Latin America and the Caribbean,2023,12,,0,0,,True,True
+MG,马达加斯加,Africa,2023,1,,5,0,0.0,True,True
+MG,马达加斯加,Africa,2023,2,,3,0,0.0,True,True
+MG,马达加斯加,Africa,2023,3,,3,0,0.0,True,True
+MG,马达加斯加,Africa,2023,4,,8,0,0.0,True,True
+MG,马达加斯加,Africa,2023,5,,5,0,0.0,True,True
+MG,马达加斯加,Africa,2023,6,,3,0,0.0,True,True
+MG,马达加斯加,Africa,2023,7,,6,1,1666.6667,True,True
+MG,马达加斯加,Africa,2023,8,,10,0,0.0,True,True
+MG,马达加斯加,Africa,2023,9,,17,0,0.0,True,True
+MG,马达加斯加,Africa,2023,10,,7,0,0.0,True,True
+MG,马达加斯加,Africa,2023,11,,12,0,0.0,True,True
+MG,马达加斯加,Africa,2023,12,,5,0,0.0,True,True
+MK,北马其顿,Europe,2023,1,,72,2,277.7778,True,True
+MK,北马其顿,Europe,2023,2,,62,0,0.0,True,True
+MK,北马其顿,Europe,2023,3,,74,2,270.2703,True,True
+MK,北马其顿,Europe,2023,4,,145,5,344.8276,False,True
+MK,北马其顿,Europe,2023,5,,156,3,192.3077,False,True
+MK,北马其顿,Europe,2023,6,,235,4,170.2128,False,True
+MK,北马其顿,Europe,2023,7,,314,3,95.5414,False,True
+MK,北马其顿,Europe,2023,8,,299,6,200.6689,False,True
+MK,北马其顿,Europe,2023,9,,252,4,158.7302,False,True
+MK,北马其顿,Europe,2023,10,,127,4,314.9606,False,True
+MK,北马其顿,Europe,2023,11,,77,3,389.6104,True,True
+MK,北马其顿,Europe,2023,12,,60,1,166.6667,True,True
+MM,缅甸,Asia,2023,1,,7,0,0.0,True,True
+MM,缅甸,Asia,2023,2,,4,0,0.0,True,True
+MM,缅甸,Asia,2023,3,,6,1,1666.6667,True,True
+MM,缅甸,Asia,2023,4,,8,0,0.0,True,True
+MM,缅甸,Asia,2023,5,,7,0,0.0,True,True
+MM,缅甸,Asia,2023,6,,4,1,2500.0,True,True
+MM,缅甸,Asia,2023,7,,4,0,0.0,True,True
+MM,缅甸,Asia,2023,8,,8,0,0.0,True,True
+MM,缅甸,Asia,2023,9,,5,0,0.0,True,True
+MM,缅甸,Asia,2023,10,,10,1,1000.0,True,True
+MM,缅甸,Asia,2023,11,,10,0,0.0,True,True
+MM,缅甸,Asia,2023,12,,4,0,0.0,True,True
+MN,蒙古,Asia,2023,1,,1,0,0.0,True,True
+MN,蒙古,Asia,2023,2,,2,0,0.0,True,True
+MN,蒙古,Asia,2023,3,,1,0,0.0,True,True
+MN,蒙古,Asia,2023,4,,2,0,0.0,True,True
+MN,蒙古,Asia,2023,5,,3,0,0.0,True,True
+MN,蒙古,Asia,2023,6,,5,0,0.0,True,True
+MN,蒙古,Asia,2023,7,,24,0,0.0,True,True
+MN,蒙古,Asia,2023,8,,27,0,0.0,True,True
+MN,蒙古,Asia,2023,9,,9,0,0.0,True,True
+MN,蒙古,Asia,2023,10,,11,0,0.0,True,True
+MN,蒙古,Asia,2023,11,,3,0,0.0,True,True
+MN,蒙古,Asia,2023,12,,1,0,0.0,True,True
+MO,中国澳门特别行政区,Asia,2023,1,,4,0,0.0,True,True
+MO,中国澳门特别行政区,Asia,2023,2,,13,1,769.2308,True,True
+MO,中国澳门特别行政区,Asia,2023,3,,14,0,0.0,True,True
+MO,中国澳门特别行政区,Asia,2023,4,,39,1,256.4103,True,True
+MO,中国澳门特别行政区,Asia,2023,5,,25,0,0.0,True,True
+MO,中国澳门特别行政区,Asia,2023,6,,15,2,1333.3333,True,True
+MO,中国澳门特别行政区,Asia,2023,7,,19,0,0.0,True,True
+MO,中国澳门特别行政区,Asia,2023,8,,31,3,967.7419,True,True
+MO,中国澳门特别行政区,Asia,2023,9,,40,2,500.0,True,True
+MO,中国澳门特别行政区,Asia,2023,10,,29,1,344.8276,True,True
+MO,中国澳门特别行政区,Asia,2023,11,,59,5,847.4576,True,True
+MO,中国澳门特别行政区,Asia,2023,12,,57,3,526.3158,True,True
+MT,马耳他,Europe,2023,1,,160,2,125.0,False,True
+MT,马耳他,Europe,2023,2,,241,5,207.4689,False,True
+MT,马耳他,Europe,2023,3,,327,6,183.4862,False,True
+MT,马耳他,Europe,2023,4,,395,11,278.481,False,False
+MT,马耳他,Europe,2023,5,,424,11,259.434,False,False
+MT,马耳他,Europe,2023,6,,392,4,102.0408,False,True
+MT,马耳他,Europe,2023,7,,357,4,112.0448,False,True
+MT,马耳他,Europe,2023,8,,389,5,128.5347,False,True
+MT,马耳他,Europe,2023,9,,425,11,258.8235,False,False
+MT,马耳他,Europe,2023,10,,434,9,207.3733,False,True
+MT,马耳他,Europe,2023,11,,274,4,145.9854,False,True
+MT,马耳他,Europe,2023,12,,183,6,327.8689,False,True
+MU,毛里求斯,Africa,2023,1,,84,3,357.1429,True,True
+MU,毛里求斯,Africa,2023,2,,55,0,0.0,True,True
+MU,毛里求斯,Africa,2023,3,,87,0,0.0,True,True
+MU,毛里求斯,Africa,2023,4,,97,3,309.2784,True,True
+MU,毛里求斯,Africa,2023,5,,59,2,338.9831,True,True
+MU,毛里求斯,Africa,2023,6,,64,2,312.5,True,True
+MU,毛里求斯,Africa,2023,7,,59,2,338.9831,True,True
+MU,毛里求斯,Africa,2023,8,,63,3,476.1905,True,True
+MU,毛里求斯,Africa,2023,9,,81,3,370.3704,True,True
+MU,毛里求斯,Africa,2023,10,,63,0,0.0,True,True
+MU,毛里求斯,Africa,2023,11,,85,0,0.0,True,True
+MU,毛里求斯,Africa,2023,12,,59,1,169.4915,True,True
+MV,马尔代夫,Asia,2023,1,,127,5,393.7008,False,True
+MV,马尔代夫,Asia,2023,2,,123,3,243.9024,False,True
+MV,马尔代夫,Asia,2023,3,,120,4,333.3333,False,True
+MV,马尔代夫,Asia,2023,4,,112,0,0.0,False,True
+MV,马尔代夫,Asia,2023,5,,68,1,147.0588,True,True
+MV,马尔代夫,Asia,2023,6,,90,0,0.0,True,True
+MV,马尔代夫,Asia,2023,7,,105,4,380.9524,False,True
+MV,马尔代夫,Asia,2023,8,,85,2,235.2941,True,True
+MV,马尔代夫,Asia,2023,9,,105,2,190.4762,False,True
+MV,马尔代夫,Asia,2023,10,,85,1,117.6471,True,True
+MV,马尔代夫,Asia,2023,11,,127,3,236.2205,False,True
+MV,马尔代夫,Asia,2023,12,,129,2,155.0388,False,True
+MW,马拉维,Africa,2023,1,,2,0,0.0,True,True
+MW,马拉维,Africa,2023,2,,0,0,,True,True
+MW,马拉维,Africa,2023,3,,2,0,0.0,True,True
+MW,马拉维,Africa,2023,4,,0,0,,True,True
+MW,马拉维,Africa,2023,5,,2,0,0.0,True,True
+MW,马拉维,Africa,2023,6,,3,0,0.0,True,True
+MW,马拉维,Africa,2023,7,,8,0,0.0,True,True
+MW,马拉维,Africa,2023,8,,5,0,0.0,True,True
+MW,马拉维,Africa,2023,9,,1,0,0.0,True,True
+MW,马拉维,Africa,2023,10,,6,0,0.0,True,True
+MW,马拉维,Africa,2023,11,,3,0,0.0,True,True
+MW,马拉维,Africa,2023,12,,1,0,0.0,True,True
+MX,墨西哥,Latin America and the Caribbean,2023,1,,1463,45,307.5871,False,False
+MX,墨西哥,Latin America and the Caribbean,2023,2,,1547,34,219.7802,False,False
+MX,墨西哥,Latin America and the Caribbean,2023,3,,1461,32,219.0281,False,False
+MX,墨西哥,Latin America and the Caribbean,2023,4,,1082,29,268.0222,False,False
+MX,墨西哥,Latin America and the Caribbean,2023,5,,846,19,224.5863,False,False
+MX,墨西哥,Latin America and the Caribbean,2023,6,,698,19,272.2063,False,False
+MX,墨西哥,Latin America and the Caribbean,2023,7,,804,21,261.194,False,False
+MX,墨西哥,Latin America and the Caribbean,2023,8,,672,18,267.8571,False,False
+MX,墨西哥,Latin America and the Caribbean,2023,9,,553,12,216.9982,False,False
+MX,墨西哥,Latin America and the Caribbean,2023,10,,787,17,216.0102,False,False
+MX,墨西哥,Latin America and the Caribbean,2023,11,,1074,37,344.5065,False,False
+MX,墨西哥,Latin America and the Caribbean,2023,12,,941,24,255.0478,False,False
+MY,马来西亚,Asia,2023,1,,2217,115,518.719,False,False
+MY,马来西亚,Asia,2023,2,,2358,80,339.2706,False,False
+MY,马来西亚,Asia,2023,3,,2751,124,450.7452,False,False
+MY,马来西亚,Asia,2023,4,,2493,94,377.0558,False,False
+MY,马来西亚,Asia,2023,5,,2431,103,423.694,False,False
+MY,马来西亚,Asia,2023,6,,2940,117,397.9592,False,False
+MY,马来西亚,Asia,2023,7,,2716,103,379.2342,False,False
+MY,马来西亚,Asia,2023,8,,2869,108,376.4378,False,False
+MY,马来西亚,Asia,2023,9,,2435,92,377.8234,False,False
+MY,马来西亚,Asia,2023,10,,2146,71,330.8481,False,False
+MY,马来西亚,Asia,2023,11,,2258,86,380.868,False,False
+MY,马来西亚,Asia,2023,12,,2671,107,400.599,False,False
+MZ,莫桑比克,Africa,2023,1,,15,0,0.0,True,True
+MZ,莫桑比克,Africa,2023,2,,13,1,769.2308,True,True
+MZ,莫桑比克,Africa,2023,3,,11,0,0.0,True,True
+MZ,莫桑比克,Africa,2023,4,,18,1,555.5556,True,True
+MZ,莫桑比克,Africa,2023,5,,5,0,0.0,True,True
+MZ,莫桑比克,Africa,2023,6,,11,0,0.0,True,True
+MZ,莫桑比克,Africa,2023,7,,16,1,625.0,True,True
+MZ,莫桑比克,Africa,2023,8,,9,0,0.0,True,True
+MZ,莫桑比克,Africa,2023,9,,17,0,0.0,True,True
+MZ,莫桑比克,Africa,2023,10,,15,0,0.0,True,True
+MZ,莫桑比克,Africa,2023,11,,25,1,400.0,True,True
+MZ,莫桑比克,Africa,2023,12,,22,1,454.5455,True,True
+NA,纳米比亚,Africa,2023,1,,58,0,0.0,True,True
+NA,纳米比亚,Africa,2023,2,,48,0,0.0,True,True
+NA,纳米比亚,Africa,2023,3,,48,0,0.0,True,True
+NA,纳米比亚,Africa,2023,4,,58,0,0.0,True,True
+NA,纳米比亚,Africa,2023,5,,67,0,0.0,True,True
+NA,纳米比亚,Africa,2023,6,,62,0,0.0,True,True
+NA,纳米比亚,Africa,2023,7,,110,0,0.0,False,True
+NA,纳米比亚,Africa,2023,8,,88,2,227.2727,True,True
+NA,纳米比亚,Africa,2023,9,,114,0,0.0,False,True
+NA,纳米比亚,Africa,2023,10,,82,1,121.9512,True,True
+NA,纳米比亚,Africa,2023,11,,63,0,0.0,True,True
+NA,纳米比亚,Africa,2023,12,,84,0,0.0,True,True
+NC,新喀里多尼亚,Oceania,2023,1,,3,0,0.0,True,True
+NC,新喀里多尼亚,Oceania,2023,2,,3,0,0.0,True,True
+NC,新喀里多尼亚,Oceania,2023,3,,6,1,1666.6667,True,True
+NC,新喀里多尼亚,Oceania,2023,4,,4,0,0.0,True,True
+NC,新喀里多尼亚,Oceania,2023,5,,0,0,,True,True
+NC,新喀里多尼亚,Oceania,2023,6,,7,0,0.0,True,True
+NC,新喀里多尼亚,Oceania,2023,7,,4,0,0.0,True,True
+NC,新喀里多尼亚,Oceania,2023,8,,9,0,0.0,True,True
+NC,新喀里多尼亚,Oceania,2023,9,,11,0,0.0,True,True
+NC,新喀里多尼亚,Oceania,2023,10,,15,2,1333.3333,True,True
+NC,新喀里多尼亚,Oceania,2023,11,,5,0,0.0,True,True
+NC,新喀里多尼亚,Oceania,2023,12,,8,0,0.0,True,True
+NF,诺福克岛,Oceania,2023,1,,0,0,,True,True
+NF,诺福克岛,Oceania,2023,2,,1,0,0.0,True,True
+NF,诺福克岛,Oceania,2023,3,,3,0,0.0,True,True
+NF,诺福克岛,Oceania,2023,4,,1,0,0.0,True,True
+NF,诺福克岛,Oceania,2023,5,,7,0,0.0,True,True
+NF,诺福克岛,Oceania,2023,6,,3,0,0.0,True,True
+NF,诺福克岛,Oceania,2023,7,,3,0,0.0,True,True
+NF,诺福克岛,Oceania,2023,8,,3,0,0.0,True,True
+NF,诺福克岛,Oceania,2023,9,,5,0,0.0,True,True
+NF,诺福克岛,Oceania,2023,10,,1,0,0.0,True,True
+NF,诺福克岛,Oceania,2023,11,,8,0,0.0,True,True
+NF,诺福克岛,Oceania,2023,12,,2,0,0.0,True,True
+NG,尼日利亚,Africa,2023,1,,7,1,1428.5714,True,True
+NG,尼日利亚,Africa,2023,2,,8,0,0.0,True,True
+NG,尼日利亚,Africa,2023,3,,7,0,0.0,True,True
+NG,尼日利亚,Africa,2023,4,,9,0,0.0,True,True
+NG,尼日利亚,Africa,2023,5,,10,0,0.0,True,True
+NG,尼日利亚,Africa,2023,6,,13,0,0.0,True,True
+NG,尼日利亚,Africa,2023,7,,12,0,0.0,True,True
+NG,尼日利亚,Africa,2023,8,,11,0,0.0,True,True
+NG,尼日利亚,Africa,2023,9,,10,1,1000.0,True,True
+NG,尼日利亚,Africa,2023,10,,14,1,714.2857,True,True
+NG,尼日利亚,Africa,2023,11,,18,2,1111.1111,True,True
+NG,尼日利亚,Africa,2023,12,,4,0,0.0,True,True
+NI,尼加拉瓜,Latin America and the Caribbean,2023,1,,89,1,112.3596,True,True
+NI,尼加拉瓜,Latin America and the Caribbean,2023,2,,86,0,0.0,True,True
+NI,尼加拉瓜,Latin America and the Caribbean,2023,3,,91,1,109.8901,True,True
+NI,尼加拉瓜,Latin America and the Caribbean,2023,4,,70,0,0.0,True,True
+NI,尼加拉瓜,Latin America and the Caribbean,2023,5,,55,0,0.0,True,True
+NI,尼加拉瓜,Latin America and the Caribbean,2023,6,,33,1,303.0303,True,True
+NI,尼加拉瓜,Latin America and the Caribbean,2023,7,,39,0,0.0,True,True
+NI,尼加拉瓜,Latin America and the Caribbean,2023,8,,38,0,0.0,True,True
+NI,尼加拉瓜,Latin America and the Caribbean,2023,9,,24,0,0.0,True,True
+NI,尼加拉瓜,Latin America and the Caribbean,2023,10,,29,0,0.0,True,True
+NI,尼加拉瓜,Latin America and the Caribbean,2023,11,,71,1,140.8451,True,True
+NI,尼加拉瓜,Latin America and the Caribbean,2023,12,,50,2,400.0,True,True
+NL,荷兰王国,Europe,2023,1,,865,22,254.3353,False,False
+NL,荷兰王国,Europe,2023,2,,1079,24,222.4282,False,False
+NL,荷兰王国,Europe,2023,3,,1370,35,255.4745,False,False
+NL,荷兰王国,Europe,2023,4,,1874,31,165.4216,False,False
+NL,荷兰王国,Europe,2023,5,,1761,23,130.6076,False,False
+NL,荷兰王国,Europe,2023,6,,1773,30,169.2047,False,False
+NL,荷兰王国,Europe,2023,7,,1756,35,199.3166,False,False
+NL,荷兰王国,Europe,2023,8,,1663,36,216.4762,False,False
+NL,荷兰王国,Europe,2023,9,,1568,28,178.5714,False,False
+NL,荷兰王国,Europe,2023,10,,1437,20,139.1788,False,False
+NL,荷兰王国,Europe,2023,11,,1121,26,231.9358,False,False
+NL,荷兰王国,Europe,2023,12,,909,14,154.0154,False,False
+NO,挪威,Europe,2023,1,,196,2,102.0408,False,True
+NO,挪威,Europe,2023,2,,311,6,192.926,False,True
+NO,挪威,Europe,2023,3,,348,4,114.9425,False,True
+NO,挪威,Europe,2023,4,,405,5,123.4568,False,True
+NO,挪威,Europe,2023,5,,555,8,144.1441,False,True
+NO,挪威,Europe,2023,6,,869,9,103.5673,False,True
+NO,挪威,Europe,2023,7,,1021,8,78.3546,False,True
+NO,挪威,Europe,2023,8,,1044,15,143.6782,False,False
+NO,挪威,Europe,2023,9,,669,9,134.5291,False,True
+NO,挪威,Europe,2023,10,,442,7,158.371,False,True
+NO,挪威,Europe,2023,11,,278,3,107.9137,False,True
+NO,挪威,Europe,2023,12,,223,0,0.0,False,True
+NP,尼泊尔,Asia,2023,1,,125,1,80.0,False,True
+NP,尼泊尔,Asia,2023,2,,137,1,72.9927,False,True
+NP,尼泊尔,Asia,2023,3,,201,3,149.2537,False,True
+NP,尼泊尔,Asia,2023,4,,221,4,180.9955,False,True
+NP,尼泊尔,Asia,2023,5,,135,3,222.2222,False,True
+NP,尼泊尔,Asia,2023,6,,67,3,447.7612,True,True
+NP,尼泊尔,Asia,2023,7,,81,1,123.4568,True,True
+NP,尼泊尔,Asia,2023,8,,69,0,0.0,True,True
+NP,尼泊尔,Asia,2023,9,,114,2,175.4386,False,True
+NP,尼泊尔,Asia,2023,10,,189,3,158.7302,False,True
+NP,尼泊尔,Asia,2023,11,,191,1,52.356,False,True
+NP,尼泊尔,Asia,2023,12,,119,0,0.0,False,True
+NZ,新西兰,Oceania,2023,1,,3776,67,177.4364,False,False
+NZ,新西兰,Oceania,2023,2,,4031,51,126.5195,False,False
+NZ,新西兰,Oceania,2023,3,,4333,69,159.243,False,False
+NZ,新西兰,Oceania,2023,4,,3710,55,148.248,False,False
+NZ,新西兰,Oceania,2023,5,,2488,36,144.6945,False,False
+NZ,新西兰,Oceania,2023,6,,2521,33,130.9004,False,False
+NZ,新西兰,Oceania,2023,7,,2820,51,180.8511,False,False
+NZ,新西兰,Oceania,2023,8,,2568,39,151.8692,False,False
+NZ,新西兰,Oceania,2023,9,,2902,52,179.1868,False,False
+NZ,新西兰,Oceania,2023,10,,3039,54,177.69,False,False
+NZ,新西兰,Oceania,2023,11,,3241,74,228.3246,False,False
+NZ,新西兰,Oceania,2023,12,,2830,56,197.8799,False,False
+OM,阿曼,Asia,2023,1,,204,6,294.1176,False,True
+OM,阿曼,Asia,2023,2,,233,9,386.2661,False,True
+OM,阿曼,Asia,2023,3,,238,9,378.1513,False,True
+OM,阿曼,Asia,2023,4,,213,5,234.7418,False,True
+OM,阿曼,Asia,2023,5,,146,4,273.9726,False,True
+OM,阿曼,Asia,2023,6,,166,6,361.4458,False,True
+OM,阿曼,Asia,2023,7,,119,6,504.2017,False,True
+OM,阿曼,Asia,2023,8,,111,2,180.1802,False,True
+OM,阿曼,Asia,2023,9,,139,6,431.6547,False,True
+OM,阿曼,Asia,2023,10,,232,9,387.931,False,True
+OM,阿曼,Asia,2023,11,,294,11,374.1497,False,False
+OM,阿曼,Asia,2023,12,,293,9,307.1672,False,True
+PA,巴拿马,Latin America and the Caribbean,2023,1,,278,3,107.9137,False,True
+PA,巴拿马,Latin America and the Caribbean,2023,2,,333,6,180.1802,False,True
+PA,巴拿马,Latin America and the Caribbean,2023,3,,308,8,259.7403,False,True
+PA,巴拿马,Latin America and the Caribbean,2023,4,,220,5,227.2727,False,True
+PA,巴拿马,Latin America and the Caribbean,2023,5,,148,1,67.5676,False,True
+PA,巴拿马,Latin America and the Caribbean,2023,6,,96,6,625.0,True,True
+PA,巴拿马,Latin America and the Caribbean,2023,7,,144,4,277.7778,False,True
+PA,巴拿马,Latin America and the Caribbean,2023,8,,150,5,333.3333,False,True
+PA,巴拿马,Latin America and the Caribbean,2023,9,,116,1,86.2069,False,True
+PA,巴拿马,Latin America and the Caribbean,2023,10,,125,1,80.0,False,True
+PA,巴拿马,Latin America and the Caribbean,2023,11,,95,2,210.5263,True,True
+PA,巴拿马,Latin America and the Caribbean,2023,12,,150,3,200.0,False,True
+PE,秘鲁,Latin America and the Caribbean,2023,1,,67,0,0.0,True,True
+PE,秘鲁,Latin America and the Caribbean,2023,2,,55,1,181.8182,True,True
+PE,秘鲁,Latin America and the Caribbean,2023,3,,140,1,71.4286,False,True
+PE,秘鲁,Latin America and the Caribbean,2023,4,,223,2,89.6861,False,True
+PE,秘鲁,Latin America and the Caribbean,2023,5,,253,3,118.5771,False,True
+PE,秘鲁,Latin America and the Caribbean,2023,6,,249,1,40.1606,False,True
+PE,秘鲁,Latin America and the Caribbean,2023,7,,249,3,120.4819,False,True
+PE,秘鲁,Latin America and the Caribbean,2023,8,,278,7,251.7986,False,True
+PE,秘鲁,Latin America and the Caribbean,2023,9,,313,6,191.6933,False,True
+PE,秘鲁,Latin America and the Caribbean,2023,10,,367,1,27.248,False,True
+PE,秘鲁,Latin America and the Caribbean,2023,11,,251,1,39.8406,False,True
+PE,秘鲁,Latin America and the Caribbean,2023,12,,153,3,196.0784,False,True
+PF,法属波利尼西亚,Oceania,2023,1,,22,0,0.0,True,True
+PF,法属波利尼西亚,Oceania,2023,2,,34,1,294.1176,True,True
+PF,法属波利尼西亚,Oceania,2023,3,,56,0,0.0,True,True
+PF,法属波利尼西亚,Oceania,2023,4,,51,1,196.0784,True,True
+PF,法属波利尼西亚,Oceania,2023,5,,35,0,0.0,True,True
+PF,法属波利尼西亚,Oceania,2023,6,,40,0,0.0,True,True
+PF,法属波利尼西亚,Oceania,2023,7,,17,0,0.0,True,True
+PF,法属波利尼西亚,Oceania,2023,8,,28,0,0.0,True,True
+PF,法属波利尼西亚,Oceania,2023,9,,48,1,208.3333,True,True
+PF,法属波利尼西亚,Oceania,2023,10,,41,1,243.9024,True,True
+PF,法属波利尼西亚,Oceania,2023,11,,34,0,0.0,True,True
+PF,法属波利尼西亚,Oceania,2023,12,,23,0,0.0,True,True
+PG,巴布亚新几内亚,Oceania,2023,1,,2,0,0.0,True,True
+PG,巴布亚新几内亚,Oceania,2023,2,,3,0,0.0,True,True
+PG,巴布亚新几内亚,Oceania,2023,3,,3,0,0.0,True,True
+PG,巴布亚新几内亚,Oceania,2023,4,,4,0,0.0,True,True
+PG,巴布亚新几内亚,Oceania,2023,5,,2,0,0.0,True,True
+PG,巴布亚新几内亚,Oceania,2023,6,,7,0,0.0,True,True
+PG,巴布亚新几内亚,Oceania,2023,7,,3,0,0.0,True,True
+PG,巴布亚新几内亚,Oceania,2023,8,,6,1,1666.6667,True,True
+PG,巴布亚新几内亚,Oceania,2023,9,,7,0,0.0,True,True
+PG,巴布亚新几内亚,Oceania,2023,10,,3,0,0.0,True,True
+PG,巴布亚新几内亚,Oceania,2023,11,,3,0,0.0,True,True
+PG,巴布亚新几内亚,Oceania,2023,12,,2,0,0.0,True,True
+PH,菲律宾,Asia,2023,1,,1315,50,380.2281,False,False
+PH,菲律宾,Asia,2023,2,,1371,42,306.3457,False,False
+PH,菲律宾,Asia,2023,3,,1338,49,366.2182,False,False
+PH,菲律宾,Asia,2023,4,,1316,38,288.7538,False,False
+PH,菲律宾,Asia,2023,5,,1153,36,312.229,False,False
+PH,菲律宾,Asia,2023,6,,905,30,331.4917,False,False
+PH,菲律宾,Asia,2023,7,,918,28,305.0109,False,False
+PH,菲律宾,Asia,2023,8,,801,26,324.5943,False,False
+PH,菲律宾,Asia,2023,9,,684,22,321.6374,False,False
+PH,菲律宾,Asia,2023,10,,872,32,366.9725,False,False
+PH,菲律宾,Asia,2023,11,,1122,34,303.0303,False,False
+PH,菲律宾,Asia,2023,12,,993,35,352.4673,False,False
+PK,巴基斯坦,Asia,2023,1,,103,2,194.1748,False,True
+PK,巴基斯坦,Asia,2023,2,,72,0,0.0,True,True
+PK,巴基斯坦,Asia,2023,3,,75,1,133.3333,True,True
+PK,巴基斯坦,Asia,2023,4,,64,0,0.0,True,True
+PK,巴基斯坦,Asia,2023,5,,79,3,379.7468,True,True
+PK,巴基斯坦,Asia,2023,6,,69,0,0.0,True,True
+PK,巴基斯坦,Asia,2023,7,,86,2,232.5581,True,True
+PK,巴基斯坦,Asia,2023,8,,112,2,178.5714,False,True
+PK,巴基斯坦,Asia,2023,9,,65,2,307.6923,True,True
+PK,巴基斯坦,Asia,2023,10,,90,3,333.3333,True,True
+PK,巴基斯坦,Asia,2023,11,,52,1,192.3077,True,True
+PK,巴基斯坦,Asia,2023,12,,61,1,163.9344,True,True
+PL,波兰,Europe,2023,1,,958,30,313.1524,False,False
+PL,波兰,Europe,2023,2,,1090,31,284.4037,False,False
+PL,波兰,Europe,2023,3,,1219,31,254.3068,False,False
+PL,波兰,Europe,2023,4,,1416,45,317.7966,False,False
+PL,波兰,Europe,2023,5,,1336,28,209.5808,False,False
+PL,波兰,Europe,2023,6,,1622,36,221.9482,False,False
+PL,波兰,Europe,2023,7,,2027,53,261.4702,False,False
+PL,波兰,Europe,2023,8,,1834,38,207.1974,False,False
+PL,波兰,Europe,2023,9,,1536,38,247.3958,False,False
+PL,波兰,Europe,2023,10,,1382,34,246.0203,False,False
+PL,波兰,Europe,2023,11,,1092,31,283.8828,False,False
+PL,波兰,Europe,2023,12,,1138,32,281.1951,False,False
+PS,巴勒斯坦国,Asia,2023,1,,15,0,0.0,True,True
+PS,巴勒斯坦国,Asia,2023,2,,10,0,0.0,True,True
+PS,巴勒斯坦国,Asia,2023,3,,3,0,0.0,True,True
+PS,巴勒斯坦国,Asia,2023,4,,9,0,0.0,True,True
+PS,巴勒斯坦国,Asia,2023,5,,6,0,0.0,True,True
+PS,巴勒斯坦国,Asia,2023,6,,7,0,0.0,True,True
+PS,巴勒斯坦国,Asia,2023,7,,4,0,0.0,True,True
+PS,巴勒斯坦国,Asia,2023,8,,11,0,0.0,True,True
+PS,巴勒斯坦国,Asia,2023,9,,6,0,0.0,True,True
+PS,巴勒斯坦国,Asia,2023,10,,2,0,0.0,True,True
+PS,巴勒斯坦国,Asia,2023,11,,0,0,,True,True
+PS,巴勒斯坦国,Asia,2023,12,,0,0,,True,True
+PT,葡萄牙,Europe,2023,1,,1333,22,165.0413,False,False
+PT,葡萄牙,Europe,2023,2,,1896,50,263.7131,False,False
+PT,葡萄牙,Europe,2023,3,,2701,59,218.4376,False,False
+PT,葡萄牙,Europe,2023,4,,3537,75,212.0441,False,False
+PT,葡萄牙,Europe,2023,5,,4390,86,195.8998,False,False
+PT,葡萄牙,Europe,2023,6,,4130,76,184.0194,False,False
+PT,葡萄牙,Europe,2023,7,,3835,78,203.3898,False,False
+PT,葡萄牙,Europe,2023,8,,3568,77,215.8072,False,False
+PT,葡萄牙,Europe,2023,9,,4737,109,230.1034,False,False
+PT,葡萄牙,Europe,2023,10,,4113,76,184.78,False,False
+PT,葡萄牙,Europe,2023,11,,2186,65,297.3468,False,False
+PT,葡萄牙,Europe,2023,12,,1324,30,226.5861,False,False
+PW,帕劳,Oceania,2023,1,,1,1,10000.0,True,True
+PW,帕劳,Oceania,2023,2,,0,0,,True,True
+PW,帕劳,Oceania,2023,3,,3,0,0.0,True,True
+PW,帕劳,Oceania,2023,4,,1,0,0.0,True,True
+PW,帕劳,Oceania,2023,5,,0,0,,True,True
+PW,帕劳,Oceania,2023,6,,2,0,0.0,True,True
+PW,帕劳,Oceania,2023,7,,0,0,,True,True
+PW,帕劳,Oceania,2023,8,,1,0,0.0,True,True
+PW,帕劳,Oceania,2023,9,,0,0,,True,True
+PW,帕劳,Oceania,2023,10,,1,0,0.0,True,True
+PW,帕劳,Oceania,2023,11,,1,0,0.0,True,True
+PW,帕劳,Oceania,2023,12,,0,0,,True,True
+PY,巴拉圭,Latin America and the Caribbean,2023,1,,1,0,0.0,True,True
+PY,巴拉圭,Latin America and the Caribbean,2023,2,,7,0,0.0,True,True
+PY,巴拉圭,Latin America and the Caribbean,2023,3,,3,0,0.0,True,True
+PY,巴拉圭,Latin America and the Caribbean,2023,4,,4,0,0.0,True,True
+PY,巴拉圭,Latin America and the Caribbean,2023,5,,4,0,0.0,True,True
+PY,巴拉圭,Latin America and the Caribbean,2023,6,,0,0,,True,True
+PY,巴拉圭,Latin America and the Caribbean,2023,7,,6,0,0.0,True,True
+PY,巴拉圭,Latin America and the Caribbean,2023,8,,3,0,0.0,True,True
+PY,巴拉圭,Latin America and the Caribbean,2023,9,,3,0,0.0,True,True
+PY,巴拉圭,Latin America and the Caribbean,2023,10,,1,0,0.0,True,True
+PY,巴拉圭,Latin America and the Caribbean,2023,11,,1,0,0.0,True,True
+PY,巴拉圭,Latin America and the Caribbean,2023,12,,10,0,0.0,True,True
+QA,卡塔尔,Asia,2023,1,,178,3,168.5393,False,True
+QA,卡塔尔,Asia,2023,2,,198,3,151.5152,False,True
+QA,卡塔尔,Asia,2023,3,,224,5,223.2143,False,True
+QA,卡塔尔,Asia,2023,4,,251,10,398.4064,False,False
+QA,卡塔尔,Asia,2023,5,,211,5,236.9668,False,True
+QA,卡塔尔,Asia,2023,6,,203,4,197.0443,False,True
+QA,卡塔尔,Asia,2023,7,,197,7,355.3299,False,True
+QA,卡塔尔,Asia,2023,8,,187,4,213.9037,False,True
+QA,卡塔尔,Asia,2023,9,,166,3,180.7229,False,True
+QA,卡塔尔,Asia,2023,10,,222,7,315.3153,False,True
+QA,卡塔尔,Asia,2023,11,,213,5,234.7418,False,True
+QA,卡塔尔,Asia,2023,12,,200,5,250.0,False,True
+RE,留尼汪,Africa,2023,1,,0,0,,True,True
+RE,留尼汪,Africa,2023,2,,1,0,0.0,True,True
+RE,留尼汪,Africa,2023,3,,0,0,,True,True
+RE,留尼汪,Africa,2023,4,,4,0,0.0,True,True
+RE,留尼汪,Africa,2023,5,,1,0,0.0,True,True
+RE,留尼汪,Africa,2023,6,,0,0,,True,True
+RE,留尼汪,Africa,2023,7,,2,0,0.0,True,True
+RE,留尼汪,Africa,2023,8,,1,0,0.0,True,True
+RE,留尼汪,Africa,2023,9,,2,0,0.0,True,True
+RE,留尼汪,Africa,2023,10,,0,0,,True,True
+RE,留尼汪,Africa,2023,11,,0,0,,True,True
+RE,留尼汪,Africa,2023,12,,0,0,,True,True
+RO,罗马尼亚,Europe,2023,1,,302,11,364.2384,False,False
+RO,罗马尼亚,Europe,2023,2,,391,10,255.7545,False,False
+RO,罗马尼亚,Europe,2023,3,,410,13,317.0732,False,False
+RO,罗马尼亚,Europe,2023,4,,590,11,186.4407,False,False
+RO,罗马尼亚,Europe,2023,5,,614,13,211.7264,False,False
+RO,罗马尼亚,Europe,2023,6,,714,21,294.1176,False,False
+RO,罗马尼亚,Europe,2023,7,,913,23,251.9168,False,False
+RO,罗马尼亚,Europe,2023,8,,963,29,301.1423,False,False
+RO,罗马尼亚,Europe,2023,9,,747,16,214.1901,False,False
+RO,罗马尼亚,Europe,2023,10,,594,17,286.1953,False,False
+RO,罗马尼亚,Europe,2023,11,,394,13,329.9492,False,False
+RO,罗马尼亚,Europe,2023,12,,366,15,409.8361,False,False
+RS,塞尔维亚,Europe,2023,1,,155,3,193.5484,False,True
+RS,塞尔维亚,Europe,2023,2,,156,1,64.1026,False,True
+RS,塞尔维亚,Europe,2023,3,,226,8,353.9823,False,True
+RS,塞尔维亚,Europe,2023,4,,327,12,366.9725,False,False
+RS,塞尔维亚,Europe,2023,5,,305,12,393.4426,False,False
+RS,塞尔维亚,Europe,2023,6,,352,14,397.7273,False,False
+RS,塞尔维亚,Europe,2023,7,,445,12,269.6629,False,False
+RS,塞尔维亚,Europe,2023,8,,504,15,297.619,False,False
+RS,塞尔维亚,Europe,2023,9,,343,12,349.8542,False,False
+RS,塞尔维亚,Europe,2023,10,,289,9,311.4187,False,True
+RS,塞尔维亚,Europe,2023,11,,236,7,296.6102,False,True
+RS,塞尔维亚,Europe,2023,12,,189,5,264.5503,False,True
+RW,卢旺达,Africa,2023,1,,20,0,0.0,True,True
+RW,卢旺达,Africa,2023,2,,22,0,0.0,True,True
+RW,卢旺达,Africa,2023,3,,17,0,0.0,True,True
+RW,卢旺达,Africa,2023,4,,15,1,666.6667,True,True
+RW,卢旺达,Africa,2023,5,,25,0,0.0,True,True
+RW,卢旺达,Africa,2023,6,,14,0,0.0,True,True
+RW,卢旺达,Africa,2023,7,,37,0,0.0,True,True
+RW,卢旺达,Africa,2023,8,,29,0,0.0,True,True
+RW,卢旺达,Africa,2023,9,,15,0,0.0,True,True
+RW,卢旺达,Africa,2023,10,,12,0,0.0,True,True
+RW,卢旺达,Africa,2023,11,,17,0,0.0,True,True
+RW,卢旺达,Africa,2023,12,,11,0,0.0,True,True
+SA,沙特阿拉伯,Asia,2023,1,,755,23,304.6358,False,False
+SA,沙特阿拉伯,Asia,2023,2,,925,29,313.5135,False,False
+SA,沙特阿拉伯,Asia,2023,3,,789,25,316.8568,False,False
+SA,沙特阿拉伯,Asia,2023,4,,823,20,243.0134,False,False
+SA,沙特阿拉伯,Asia,2023,5,,558,11,197.1326,False,False
+SA,沙特阿拉伯,Asia,2023,6,,278,8,287.7698,False,True
+SA,沙特阿拉伯,Asia,2023,7,,423,15,354.6099,False,False
+SA,沙特阿拉伯,Asia,2023,8,,664,19,286.1446,False,False
+SA,沙特阿拉伯,Asia,2023,9,,691,14,202.6049,False,False
+SA,沙特阿拉伯,Asia,2023,10,,854,27,316.1593,False,False
+SA,沙特阿拉伯,Asia,2023,11,,858,28,326.3403,False,False
+SA,沙特阿拉伯,Asia,2023,12,,1025,26,253.6585,False,False
+SB,所罗门群岛,Oceania,2023,1,,0,0,,True,True
+SB,所罗门群岛,Oceania,2023,2,,0,0,,True,True
+SB,所罗门群岛,Oceania,2023,3,,1,0,0.0,True,True
+SB,所罗门群岛,Oceania,2023,4,,2,0,0.0,True,True
+SB,所罗门群岛,Oceania,2023,5,,4,0,0.0,True,True
+SB,所罗门群岛,Oceania,2023,6,,4,0,0.0,True,True
+SB,所罗门群岛,Oceania,2023,7,,2,0,0.0,True,True
+SB,所罗门群岛,Oceania,2023,8,,1,0,0.0,True,True
+SB,所罗门群岛,Oceania,2023,9,,2,0,0.0,True,True
+SB,所罗门群岛,Oceania,2023,10,,1,0,0.0,True,True
+SB,所罗门群岛,Oceania,2023,11,,2,0,0.0,True,True
+SB,所罗门群岛,Oceania,2023,12,,0,0,,True,True
+SC,塞舌尔,Africa,2023,1,,60,0,0.0,True,True
+SC,塞舌尔,Africa,2023,2,,68,0,0.0,True,True
+SC,塞舌尔,Africa,2023,3,,80,0,0.0,True,True
+SC,塞舌尔,Africa,2023,4,,73,0,0.0,True,True
+SC,塞舌尔,Africa,2023,5,,55,0,0.0,True,True
+SC,塞舌尔,Africa,2023,6,,45,0,0.0,True,True
+SC,塞舌尔,Africa,2023,7,,54,0,0.0,True,True
+SC,塞舌尔,Africa,2023,8,,48,1,208.3333,True,True
+SC,塞舌尔,Africa,2023,9,,55,2,363.6364,True,True
+SC,塞舌尔,Africa,2023,10,,91,1,109.8901,True,True
+SC,塞舌尔,Africa,2023,11,,77,0,0.0,True,True
+SC,塞舌尔,Africa,2023,12,,39,0,0.0,True,True
+SE,瑞典,Europe,2023,1,,366,10,273.224,False,False
+SE,瑞典,Europe,2023,2,,511,8,156.5558,False,True
+SE,瑞典,Europe,2023,3,,618,13,210.356,False,False
+SE,瑞典,Europe,2023,4,,748,15,200.5348,False,False
+SE,瑞典,Europe,2023,5,,957,9,94.0439,False,True
+SE,瑞典,Europe,2023,6,,1172,18,153.5836,False,False
+SE,瑞典,Europe,2023,7,,1238,25,201.9386,False,False
+SE,瑞典,Europe,2023,8,,1243,29,233.3065,False,False
+SE,瑞典,Europe,2023,9,,944,28,296.6102,False,False
+SE,瑞典,Europe,2023,10,,719,19,264.2559,False,False
+SE,瑞典,Europe,2023,11,,460,4,86.9565,False,True
+SE,瑞典,Europe,2023,12,,495,11,222.2222,False,False
+SG,新加坡,Asia,2023,1,,488,14,286.8852,False,False
+SG,新加坡,Asia,2023,2,,488,15,307.377,False,False
+SG,新加坡,Asia,2023,3,,605,17,280.9917,False,False
+SG,新加坡,Asia,2023,4,,541,17,314.2329,False,False
+SG,新加坡,Asia,2023,5,,540,10,185.1852,False,False
+SG,新加坡,Asia,2023,6,,542,11,202.952,False,False
+SG,新加坡,Asia,2023,7,,553,8,144.6655,False,True
+SG,新加坡,Asia,2023,8,,513,18,350.8772,False,False
+SG,新加坡,Asia,2023,9,,483,12,248.4472,False,False
+SG,新加坡,Asia,2023,10,,668,21,314.3713,False,False
+SG,新加坡,Asia,2023,11,,445,15,337.0787,False,False
+SG,新加坡,Asia,2023,12,,398,13,326.6332,False,False
+SI,斯洛文尼亚,Europe,2023,1,,222,3,135.1351,False,True
+SI,斯洛文尼亚,Europe,2023,2,,250,0,0.0,False,True
+SI,斯洛文尼亚,Europe,2023,3,,267,6,224.7191,False,True
+SI,斯洛文尼亚,Europe,2023,4,,592,7,118.2432,False,True
+SI,斯洛文尼亚,Europe,2023,5,,670,6,89.5522,False,True
+SI,斯洛文尼亚,Europe,2023,6,,830,16,192.7711,False,False
+SI,斯洛文尼亚,Europe,2023,7,,996,18,180.7229,False,False
+SI,斯洛文尼亚,Europe,2023,8,,842,18,213.7767,False,False
+SI,斯洛文尼亚,Europe,2023,9,,795,8,100.6289,False,True
+SI,斯洛文尼亚,Europe,2023,10,,455,3,65.9341,False,True
+SI,斯洛文尼亚,Europe,2023,11,,205,2,97.561,False,True
+SI,斯洛文尼亚,Europe,2023,12,,212,6,283.0189,False,True
+SK,斯洛伐克,Europe,2023,1,,148,2,135.1351,False,True
+SK,斯洛伐克,Europe,2023,2,,180,3,166.6667,False,True
+SK,斯洛伐克,Europe,2023,3,,168,4,238.0952,False,True
+SK,斯洛伐克,Europe,2023,4,,278,2,71.9424,False,True
+SK,斯洛伐克,Europe,2023,5,,246,3,121.9512,False,True
+SK,斯洛伐克,Europe,2023,6,,247,3,121.4575,False,True
+SK,斯洛伐克,Europe,2023,7,,304,7,230.2632,False,True
+SK,斯洛伐克,Europe,2023,8,,382,6,157.0681,False,True
+SK,斯洛伐克,Europe,2023,9,,272,5,183.8235,False,True
+SK,斯洛伐克,Europe,2023,10,,223,7,313.9013,False,True
+SK,斯洛伐克,Europe,2023,11,,142,8,563.3803,False,True
+SK,斯洛伐克,Europe,2023,12,,172,3,174.4186,False,True
+SM,圣马力诺,Europe,2023,1,,1,0,0.0,True,True
+SM,圣马力诺,Europe,2023,2,,1,0,0.0,True,True
+SM,圣马力诺,Europe,2023,3,,3,0,0.0,True,True
+SM,圣马力诺,Europe,2023,4,,8,0,0.0,True,True
+SM,圣马力诺,Europe,2023,5,,7,0,0.0,True,True
+SM,圣马力诺,Europe,2023,6,,14,0,0.0,True,True
+SM,圣马力诺,Europe,2023,7,,11,0,0.0,True,True
+SM,圣马力诺,Europe,2023,8,,22,0,0.0,True,True
+SM,圣马力诺,Europe,2023,9,,12,1,833.3333,True,True
+SM,圣马力诺,Europe,2023,10,,3,0,0.0,True,True
+SM,圣马力诺,Europe,2023,11,,7,0,0.0,True,True
+SM,圣马力诺,Europe,2023,12,,3,0,0.0,True,True
+SN,塞内加尔,Africa,2023,1,,9,0,0.0,True,True
+SN,塞内加尔,Africa,2023,2,,8,0,0.0,True,True
+SN,塞内加尔,Africa,2023,3,,5,0,0.0,True,True
+SN,塞内加尔,Africa,2023,4,,14,0,0.0,True,True
+SN,塞内加尔,Africa,2023,5,,8,0,0.0,True,True
+SN,塞内加尔,Africa,2023,6,,4,0,0.0,True,True
+SN,塞内加尔,Africa,2023,7,,3,0,0.0,True,True
+SN,塞内加尔,Africa,2023,8,,6,1,1666.6667,True,True
+SN,塞内加尔,Africa,2023,9,,3,0,0.0,True,True
+SN,塞内加尔,Africa,2023,10,,13,0,0.0,True,True
+SN,塞内加尔,Africa,2023,11,,11,0,0.0,True,True
+SN,塞内加尔,Africa,2023,12,,4,0,0.0,True,True
+SR,苏里南,Latin America and the Caribbean,2023,1,,4,1,2500.0,True,True
+SR,苏里南,Latin America and the Caribbean,2023,2,,6,0,0.0,True,True
+SR,苏里南,Latin America and the Caribbean,2023,3,,3,0,0.0,True,True
+SR,苏里南,Latin America and the Caribbean,2023,4,,2,0,0.0,True,True
+SR,苏里南,Latin America and the Caribbean,2023,5,,2,0,0.0,True,True
+SR,苏里南,Latin America and the Caribbean,2023,6,,2,0,0.0,True,True
+SR,苏里南,Latin America and the Caribbean,2023,7,,1,0,0.0,True,True
+SR,苏里南,Latin America and the Caribbean,2023,8,,4,0,0.0,True,True
+SR,苏里南,Latin America and the Caribbean,2023,9,,0,0,,True,True
+SR,苏里南,Latin America and the Caribbean,2023,10,,1,0,0.0,True,True
+SR,苏里南,Latin America and the Caribbean,2023,11,,4,0,0.0,True,True
+SR,苏里南,Latin America and the Caribbean,2023,12,,1,0,0.0,True,True
+ST,圣多美和普林西比,Africa,2023,1,,1,0,0.0,True,True
+ST,圣多美和普林西比,Africa,2023,2,,0,0,,True,True
+ST,圣多美和普林西比,Africa,2023,3,,1,0,0.0,True,True
+ST,圣多美和普林西比,Africa,2023,4,,3,0,0.0,True,True
+ST,圣多美和普林西比,Africa,2023,5,,0,0,,True,True
+ST,圣多美和普林西比,Africa,2023,6,,2,0,0.0,True,True
+ST,圣多美和普林西比,Africa,2023,7,,1,0,0.0,True,True
+ST,圣多美和普林西比,Africa,2023,8,,0,0,,True,True
+ST,圣多美和普林西比,Africa,2023,9,,0,0,,True,True
+ST,圣多美和普林西比,Africa,2023,10,,2,0,0.0,True,True
+ST,圣多美和普林西比,Africa,2023,11,,0,0,,True,True
+ST,圣多美和普林西比,Africa,2023,12,,1,0,0.0,True,True
+SV,萨尔瓦多,Latin America and the Caribbean,2023,1,,31,0,0.0,True,True
+SV,萨尔瓦多,Latin America and the Caribbean,2023,2,,26,1,384.6154,True,True
+SV,萨尔瓦多,Latin America and the Caribbean,2023,3,,44,1,227.2727,True,True
+SV,萨尔瓦多,Latin America and the Caribbean,2023,4,,23,0,0.0,True,True
+SV,萨尔瓦多,Latin America and the Caribbean,2023,5,,26,0,0.0,True,True
+SV,萨尔瓦多,Latin America and the Caribbean,2023,6,,23,0,0.0,True,True
+SV,萨尔瓦多,Latin America and the Caribbean,2023,7,,34,1,294.1176,True,True
+SV,萨尔瓦多,Latin America and the Caribbean,2023,8,,35,1,285.7143,True,True
+SV,萨尔瓦多,Latin America and the Caribbean,2023,9,,14,0,0.0,True,True
+SV,萨尔瓦多,Latin America and the Caribbean,2023,10,,19,1,526.3158,True,True
+SV,萨尔瓦多,Latin America and the Caribbean,2023,11,,28,1,357.1429,True,True
+SV,萨尔瓦多,Latin America and the Caribbean,2023,12,,20,0,0.0,True,True
+SZ,斯威士兰,Africa,2023,1,,13,0,0.0,True,True
+SZ,斯威士兰,Africa,2023,2,,8,0,0.0,True,True
+SZ,斯威士兰,Africa,2023,3,,12,1,833.3333,True,True
+SZ,斯威士兰,Africa,2023,4,,13,0,0.0,True,True
+SZ,斯威士兰,Africa,2023,5,,10,0,0.0,True,True
+SZ,斯威士兰,Africa,2023,6,,12,0,0.0,True,True
+SZ,斯威士兰,Africa,2023,7,,15,0,0.0,True,True
+SZ,斯威士兰,Africa,2023,8,,24,0,0.0,True,True
+SZ,斯威士兰,Africa,2023,9,,21,0,0.0,True,True
+SZ,斯威士兰,Africa,2023,10,,13,0,0.0,True,True
+SZ,斯威士兰,Africa,2023,11,,24,0,0.0,True,True
+SZ,斯威士兰,Africa,2023,12,,16,0,0.0,True,True
+TC,特克斯和凯科斯群岛,Latin America and the Caribbean,2023,1,,12,0,0.0,True,True
+TC,特克斯和凯科斯群岛,Latin America and the Caribbean,2023,2,,21,0,0.0,True,True
+TC,特克斯和凯科斯群岛,Latin America and the Caribbean,2023,3,,12,0,0.0,True,True
+TC,特克斯和凯科斯群岛,Latin America and the Caribbean,2023,4,,12,1,833.3333,True,True
+TC,特克斯和凯科斯群岛,Latin America and the Caribbean,2023,5,,8,0,0.0,True,True
+TC,特克斯和凯科斯群岛,Latin America and the Caribbean,2023,6,,5,0,0.0,True,True
+TC,特克斯和凯科斯群岛,Latin America and the Caribbean,2023,7,,14,0,0.0,True,True
+TC,特克斯和凯科斯群岛,Latin America and the Caribbean,2023,8,,12,0,0.0,True,True
+TC,特克斯和凯科斯群岛,Latin America and the Caribbean,2023,9,,1,0,0.0,True,True
+TC,特克斯和凯科斯群岛,Latin America and the Caribbean,2023,10,,8,1,1250.0,True,True
+TC,特克斯和凯科斯群岛,Latin America and the Caribbean,2023,11,,9,0,0.0,True,True
+TC,特克斯和凯科斯群岛,Latin America and the Caribbean,2023,12,,11,0,0.0,True,True
+TG,多哥,Africa,2023,1,,1,0,0.0,True,True
+TG,多哥,Africa,2023,2,,1,0,0.0,True,True
+TG,多哥,Africa,2023,3,,3,0,0.0,True,True
+TG,多哥,Africa,2023,4,,2,1,5000.0,True,True
+TG,多哥,Africa,2023,5,,0,0,,True,True
+TG,多哥,Africa,2023,6,,1,0,0.0,True,True
+TG,多哥,Africa,2023,7,,2,0,0.0,True,True
+TG,多哥,Africa,2023,8,,1,0,0.0,True,True
+TG,多哥,Africa,2023,9,,1,0,0.0,True,True
+TG,多哥,Africa,2023,10,,1,0,0.0,True,True
+TG,多哥,Africa,2023,11,,0,0,,True,True
+TG,多哥,Africa,2023,12,,0,0,,True,True
+TH,泰国,Asia,2023,1,,4416,157,355.5254,False,False
+TH,泰国,Asia,2023,2,,4261,110,258.1554,False,False
+TH,泰国,Asia,2023,3,,3965,107,269.8613,False,False
+TH,泰国,Asia,2023,4,,3166,91,287.4289,False,False
+TH,泰国,Asia,2023,5,,2659,57,214.3663,False,False
+TH,泰国,Asia,2023,6,,2564,60,234.0094,False,False
+TH,泰国,Asia,2023,7,,3008,80,265.9574,False,False
+TH,泰国,Asia,2023,8,,2724,92,337.7386,False,False
+TH,泰国,Asia,2023,9,,2248,67,298.0427,False,False
+TH,泰国,Asia,2023,10,,2612,68,260.3369,False,False
+TH,泰国,Asia,2023,11,,3804,97,254.9947,False,False
+TH,泰国,Asia,2023,12,,3722,100,268.6728,False,False
+TJ,塔吉克斯坦,Asia,2023,1,,0,0,,True,True
+TJ,塔吉克斯坦,Asia,2023,2,,0,0,,True,True
+TJ,塔吉克斯坦,Asia,2023,3,,0,0,,True,True
+TJ,塔吉克斯坦,Asia,2023,4,,0,0,,True,True
+TJ,塔吉克斯坦,Asia,2023,5,,4,0,0.0,True,True
+TJ,塔吉克斯坦,Asia,2023,6,,4,0,0.0,True,True
+TJ,塔吉克斯坦,Asia,2023,7,,9,0,0.0,True,True
+TJ,塔吉克斯坦,Asia,2023,8,,7,0,0.0,True,True
+TJ,塔吉克斯坦,Asia,2023,9,,4,0,0.0,True,True
+TJ,塔吉克斯坦,Asia,2023,10,,0,0,,True,True
+TJ,塔吉克斯坦,Asia,2023,11,,0,0,,True,True
+TJ,塔吉克斯坦,Asia,2023,12,,0,0,,True,True
+TN,突尼斯,Africa,2023,1,,38,0,0.0,True,True
+TN,突尼斯,Africa,2023,2,,51,2,392.1569,True,True
+TN,突尼斯,Africa,2023,3,,54,3,555.5556,True,True
+TN,突尼斯,Africa,2023,4,,63,1,158.7302,True,True
+TN,突尼斯,Africa,2023,5,,68,1,147.0588,True,True
+TN,突尼斯,Africa,2023,6,,74,0,0.0,True,True
+TN,突尼斯,Africa,2023,7,,82,2,243.9024,True,True
+TN,突尼斯,Africa,2023,8,,79,3,379.7468,True,True
+TN,突尼斯,Africa,2023,9,,84,3,357.1429,True,True
+TN,突尼斯,Africa,2023,10,,84,1,119.0476,True,True
+TN,突尼斯,Africa,2023,11,,76,4,526.3158,True,True
+TN,突尼斯,Africa,2023,12,,50,1,200.0,True,True
+TO,汤加,Oceania,2023,1,,3,0,0.0,True,True
+TO,汤加,Oceania,2023,2,,2,0,0.0,True,True
+TO,汤加,Oceania,2023,3,,5,0,0.0,True,True
+TO,汤加,Oceania,2023,4,,5,0,0.0,True,True
+TO,汤加,Oceania,2023,5,,1,0,0.0,True,True
+TO,汤加,Oceania,2023,6,,4,0,0.0,True,True
+TO,汤加,Oceania,2023,7,,2,0,0.0,True,True
+TO,汤加,Oceania,2023,8,,5,0,0.0,True,True
+TO,汤加,Oceania,2023,9,,8,0,0.0,True,True
+TO,汤加,Oceania,2023,10,,6,0,0.0,True,True
+TO,汤加,Oceania,2023,11,,8,0,0.0,True,True
+TO,汤加,Oceania,2023,12,,4,0,0.0,True,True
+TR,土耳其,Asia,2023,1,,1095,32,292.2374,False,False
+TR,土耳其,Asia,2023,2,,1062,19,178.9077,False,False
+TR,土耳其,Asia,2023,3,,1496,42,280.7487,False,False
+TR,土耳其,Asia,2023,4,,2140,42,196.2617,False,False
+TR,土耳其,Asia,2023,5,,2552,60,235.1097,False,False
+TR,土耳其,Asia,2023,6,,2956,52,175.9134,False,False
+TR,土耳其,Asia,2023,7,,2752,43,156.25,False,False
+TR,土耳其,Asia,2023,8,,2804,51,181.883,False,False
+TR,土耳其,Asia,2023,9,,3178,80,251.7306,False,False
+TR,土耳其,Asia,2023,10,,2581,51,197.5978,False,False
+TR,土耳其,Asia,2023,11,,1537,32,208.1978,False,False
+TR,土耳其,Asia,2023,12,,1131,28,247.5685,False,False
+TT,特立尼达和多巴哥,Latin America and the Caribbean,2023,1,,13,0,0.0,True,True
+TT,特立尼达和多巴哥,Latin America and the Caribbean,2023,2,,30,0,0.0,True,True
+TT,特立尼达和多巴哥,Latin America and the Caribbean,2023,3,,29,0,0.0,True,True
+TT,特立尼达和多巴哥,Latin America and the Caribbean,2023,4,,18,0,0.0,True,True
+TT,特立尼达和多巴哥,Latin America and the Caribbean,2023,5,,15,0,0.0,True,True
+TT,特立尼达和多巴哥,Latin America and the Caribbean,2023,6,,22,0,0.0,True,True
+TT,特立尼达和多巴哥,Latin America and the Caribbean,2023,7,,23,0,0.0,True,True
+TT,特立尼达和多巴哥,Latin America and the Caribbean,2023,8,,29,0,0.0,True,True
+TT,特立尼达和多巴哥,Latin America and the Caribbean,2023,9,,17,1,588.2353,True,True
+TT,特立尼达和多巴哥,Latin America and the Caribbean,2023,10,,19,0,0.0,True,True
+TT,特立尼达和多巴哥,Latin America and the Caribbean,2023,11,,11,0,0.0,True,True
+TT,特立尼达和多巴哥,Latin America and the Caribbean,2023,12,,17,1,588.2353,True,True
+TW,台湾,Asia,2023,1,,256,13,507.8125,False,False
+TW,台湾,Asia,2023,2,,337,22,652.819,False,False
+TW,台湾,Asia,2023,3,,568,23,404.9296,False,False
+TW,台湾,Asia,2023,4,,633,23,363.3491,False,False
+TW,台湾,Asia,2023,5,,514,29,564.2023,False,False
+TW,台湾,Asia,2023,6,,475,19,400.0,False,False
+TW,台湾,Asia,2023,7,,410,9,219.5122,False,True
+TW,台湾,Asia,2023,8,,374,10,267.3797,False,False
+TW,台湾,Asia,2023,9,,427,21,491.8033,False,False
+TW,台湾,Asia,2023,10,,606,19,313.5314,False,False
+TW,台湾,Asia,2023,11,,610,19,311.4754,False,False
+TW,台湾,Asia,2023,12,,621,18,289.8551,False,False
+TZ,坦桑尼亚联合共和国,Africa,2023,1,,315,5,158.7302,False,True
+TZ,坦桑尼亚联合共和国,Africa,2023,2,,301,6,199.3355,False,True
+TZ,坦桑尼亚联合共和国,Africa,2023,3,,239,5,209.205,False,True
+TZ,坦桑尼亚联合共和国,Africa,2023,4,,135,2,148.1481,False,True
+TZ,坦桑尼亚联合共和国,Africa,2023,5,,136,3,220.5882,False,True
+TZ,坦桑尼亚联合共和国,Africa,2023,6,,258,6,232.5581,False,True
+TZ,坦桑尼亚联合共和国,Africa,2023,7,,347,5,144.0922,False,True
+TZ,坦桑尼亚联合共和国,Africa,2023,8,,313,8,255.5911,False,True
+TZ,坦桑尼亚联合共和国,Africa,2023,9,,345,6,173.913,False,True
+TZ,坦桑尼亚联合共和国,Africa,2023,10,,317,4,126.183,False,True
+TZ,坦桑尼亚联合共和国,Africa,2023,11,,239,3,125.523,False,True
+TZ,坦桑尼亚联合共和国,Africa,2023,12,,258,8,310.0775,False,True
+UA,乌克兰,Europe,2023,1,,14,0,0.0,True,True
+UA,乌克兰,Europe,2023,2,,21,0,0.0,True,True
+UA,乌克兰,Europe,2023,3,,25,0,0.0,True,True
+UA,乌克兰,Europe,2023,4,,29,0,0.0,True,True
+UA,乌克兰,Europe,2023,5,,28,0,0.0,True,True
+UA,乌克兰,Europe,2023,6,,30,0,0.0,True,True
+UA,乌克兰,Europe,2023,7,,43,2,465.1163,True,True
+UA,乌克兰,Europe,2023,8,,57,0,0.0,True,True
+UA,乌克兰,Europe,2023,9,,42,0,0.0,True,True
+UA,乌克兰,Europe,2023,10,,30,0,0.0,True,True
+UA,乌克兰,Europe,2023,11,,27,0,0.0,True,True
+UA,乌克兰,Europe,2023,12,,19,1,526.3158,True,True
+UG,乌干达,Africa,2023,1,,21,0,0.0,True,True
+UG,乌干达,Africa,2023,2,,18,0,0.0,True,True
+UG,乌干达,Africa,2023,3,,24,0,0.0,True,True
+UG,乌干达,Africa,2023,4,,22,0,0.0,True,True
+UG,乌干达,Africa,2023,5,,26,0,0.0,True,True
+UG,乌干达,Africa,2023,6,,29,0,0.0,True,True
+UG,乌干达,Africa,2023,7,,26,1,384.6154,True,True
+UG,乌干达,Africa,2023,8,,31,0,0.0,True,True
+UG,乌干达,Africa,2023,9,,26,0,0.0,True,True
+UG,乌干达,Africa,2023,10,,22,0,0.0,True,True
+UG,乌干达,Africa,2023,11,,21,0,0.0,True,True
+UG,乌干达,Africa,2023,12,,18,0,0.0,True,True
+UY,乌拉圭,Latin America and the Caribbean,2023,1,,59,1,169.4915,True,True
+UY,乌拉圭,Latin America and the Caribbean,2023,2,,57,1,175.4386,True,True
+UY,乌拉圭,Latin America and the Caribbean,2023,3,,54,2,370.3704,True,True
+UY,乌拉圭,Latin America and the Caribbean,2023,4,,32,0,0.0,True,True
+UY,乌拉圭,Latin America and the Caribbean,2023,5,,18,0,0.0,True,True
+UY,乌拉圭,Latin America and the Caribbean,2023,6,,20,0,0.0,True,True
+UY,乌拉圭,Latin America and the Caribbean,2023,7,,25,1,400.0,True,True
+UY,乌拉圭,Latin America and the Caribbean,2023,8,,19,0,0.0,True,True
+UY,乌拉圭,Latin America and the Caribbean,2023,9,,22,1,454.5455,True,True
+UY,乌拉圭,Latin America and the Caribbean,2023,10,,31,1,322.5806,True,True
+UY,乌拉圭,Latin America and the Caribbean,2023,11,,58,1,172.4138,True,True
+UY,乌拉圭,Latin America and the Caribbean,2023,12,,32,3,937.5,True,True
+UZ,乌兹别克斯坦,Asia,2023,1,,30,1,333.3333,True,True
+UZ,乌兹别克斯坦,Asia,2023,2,,35,1,285.7143,True,True
+UZ,乌兹别克斯坦,Asia,2023,3,,92,3,326.087,True,True
+UZ,乌兹别克斯坦,Asia,2023,4,,148,2,135.1351,False,True
+UZ,乌兹别克斯坦,Asia,2023,5,,153,4,261.4379,False,True
+UZ,乌兹别克斯坦,Asia,2023,6,,144,1,69.4444,False,True
+UZ,乌兹别克斯坦,Asia,2023,7,,130,1,76.9231,False,True
+UZ,乌兹别克斯坦,Asia,2023,8,,139,1,71.9424,False,True
+UZ,乌兹别克斯坦,Asia,2023,9,,166,1,60.241,False,True
+UZ,乌兹别克斯坦,Asia,2023,10,,166,1,60.241,False,True
+UZ,乌兹别克斯坦,Asia,2023,11,,86,3,348.8372,True,True
+UZ,乌兹别克斯坦,Asia,2023,12,,59,1,169.4915,True,True
+VC,圣文森特和格林纳丁斯,Latin America and the Caribbean,2023,1,,6,1,1666.6667,True,True
+VC,圣文森特和格林纳丁斯,Latin America and the Caribbean,2023,2,,10,1,1000.0,True,True
+VC,圣文森特和格林纳丁斯,Latin America and the Caribbean,2023,3,,2,0,0.0,True,True
+VC,圣文森特和格林纳丁斯,Latin America and the Caribbean,2023,4,,3,0,0.0,True,True
+VC,圣文森特和格林纳丁斯,Latin America and the Caribbean,2023,5,,2,0,0.0,True,True
+VC,圣文森特和格林纳丁斯,Latin America and the Caribbean,2023,6,,5,0,0.0,True,True
+VC,圣文森特和格林纳丁斯,Latin America and the Caribbean,2023,7,,6,0,0.0,True,True
+VC,圣文森特和格林纳丁斯,Latin America and the Caribbean,2023,8,,2,0,0.0,True,True
+VC,圣文森特和格林纳丁斯,Latin America and the Caribbean,2023,9,,6,0,0.0,True,True
+VC,圣文森特和格林纳丁斯,Latin America and the Caribbean,2023,10,,2,0,0.0,True,True
+VC,圣文森特和格林纳丁斯,Latin America and the Caribbean,2023,11,,6,0,0.0,True,True
+VC,圣文森特和格林纳丁斯,Latin America and the Caribbean,2023,12,,2,0,0.0,True,True
+VE,委内瑞拉玻利瓦尔共和国,Latin America and the Caribbean,2023,1,,0,0,,True,True
+VE,委内瑞拉玻利瓦尔共和国,Latin America and the Caribbean,2023,2,,0,0,,True,True
+VE,委内瑞拉玻利瓦尔共和国,Latin America and the Caribbean,2023,3,,1,0,0.0,True,True
+VE,委内瑞拉玻利瓦尔共和国,Latin America and the Caribbean,2023,4,,1,0,0.0,True,True
+VE,委内瑞拉玻利瓦尔共和国,Latin America and the Caribbean,2023,5,,1,0,0.0,True,True
+VE,委内瑞拉玻利瓦尔共和国,Latin America and the Caribbean,2023,6,,1,0,0.0,True,True
+VE,委内瑞拉玻利瓦尔共和国,Latin America and the Caribbean,2023,7,,1,0,0.0,True,True
+VE,委内瑞拉玻利瓦尔共和国,Latin America and the Caribbean,2023,8,,3,0,0.0,True,True
+VE,委内瑞拉玻利瓦尔共和国,Latin America and the Caribbean,2023,9,,4,0,0.0,True,True
+VE,委内瑞拉玻利瓦尔共和国,Latin America and the Caribbean,2023,10,,0,0,,True,True
+VE,委内瑞拉玻利瓦尔共和国,Latin America and the Caribbean,2023,11,,1,0,0.0,True,True
+VE,委内瑞拉玻利瓦尔共和国,Latin America and the Caribbean,2023,12,,0,0,,True,True
+VN,越南,Asia,2023,1,,1712,53,309.5794,False,False
+VN,越南,Asia,2023,2,,2124,48,225.9887,False,False
+VN,越南,Asia,2023,3,,2512,55,218.949,False,False
+VN,越南,Asia,2023,4,,2339,54,230.8679,False,False
+VN,越南,Asia,2023,5,,1960,36,183.6735,False,False
+VN,越南,Asia,2023,6,,1669,37,221.6896,False,False
+VN,越南,Asia,2023,7,,1934,26,134.4364,False,False
+VN,越南,Asia,2023,8,,1885,39,206.8966,False,False
+VN,越南,Asia,2023,9,,1914,33,172.4138,False,False
+VN,越南,Asia,2023,10,,2242,42,187.3327,False,False
+VN,越南,Asia,2023,11,,2598,49,188.6066,False,False
+VN,越南,Asia,2023,12,,2435,52,213.5524,False,False
+VU,瓦努阿图,Oceania,2023,1,,9,0,0.0,True,True
+VU,瓦努阿图,Oceania,2023,2,,12,0,0.0,True,True
+VU,瓦努阿图,Oceania,2023,3,,6,0,0.0,True,True
+VU,瓦努阿图,Oceania,2023,4,,13,0,0.0,True,True
+VU,瓦努阿图,Oceania,2023,5,,20,0,0.0,True,True
+VU,瓦努阿图,Oceania,2023,6,,21,1,476.1905,True,True
+VU,瓦努阿图,Oceania,2023,7,,27,0,0.0,True,True
+VU,瓦努阿图,Oceania,2023,8,,28,0,0.0,True,True
+VU,瓦努阿图,Oceania,2023,9,,34,0,0.0,True,True
+VU,瓦努阿图,Oceania,2023,10,,27,0,0.0,True,True
+VU,瓦努阿图,Oceania,2023,11,,13,0,0.0,True,True
+VU,瓦努阿图,Oceania,2023,12,,20,0,0.0,True,True
+WS,萨摩亚,Oceania,2023,1,,24,1,416.6667,True,True
+WS,萨摩亚,Oceania,2023,2,,17,0,0.0,True,True
+WS,萨摩亚,Oceania,2023,3,,25,1,400.0,True,True
+WS,萨摩亚,Oceania,2023,4,,33,1,303.0303,True,True
+WS,萨摩亚,Oceania,2023,5,,31,1,322.5806,True,True
+WS,萨摩亚,Oceania,2023,6,,48,0,0.0,True,True
+WS,萨摩亚,Oceania,2023,7,,55,1,181.8182,True,True
+WS,萨摩亚,Oceania,2023,8,,46,0,0.0,True,True
+WS,萨摩亚,Oceania,2023,9,,37,1,270.2703,True,True
+WS,萨摩亚,Oceania,2023,10,,35,0,0.0,True,True
+WS,萨摩亚,Oceania,2023,11,,33,0,0.0,True,True
+WS,萨摩亚,Oceania,2023,12,,26,1,384.6154,True,True
+XK,科索沃,Europe,2023,1,,10,1,1000.0,True,True
+XK,科索沃,Europe,2023,2,,6,0,0.0,True,True
+XK,科索沃,Europe,2023,3,,13,0,0.0,True,True
+XK,科索沃,Europe,2023,4,,18,0,0.0,True,True
+XK,科索沃,Europe,2023,5,,57,0,0.0,True,True
+XK,科索沃,Europe,2023,6,,40,0,0.0,True,True
+XK,科索沃,Europe,2023,7,,61,0,0.0,True,True
+XK,科索沃,Europe,2023,8,,55,1,181.8182,True,True
+XK,科索沃,Europe,2023,9,,53,0,0.0,True,True
+XK,科索沃,Europe,2023,10,,49,0,0.0,True,True
+XK,科索沃,Europe,2023,11,,21,0,0.0,True,True
+XK,科索沃,Europe,2023,12,,11,0,0.0,True,True
+ZA,南非,Africa,2023,1,,2283,33,144.5466,False,False
+ZA,南非,Africa,2023,2,,2327,30,128.9214,False,False
+ZA,南非,Africa,2023,3,,2632,52,197.5684,False,False
+ZA,南非,Africa,2023,4,,2629,40,152.1491,False,False
+ZA,南非,Africa,2023,5,,1821,21,115.3213,False,False
+ZA,南非,Africa,2023,6,,1988,24,120.7243,False,False
+ZA,南非,Africa,2023,7,,2129,30,140.9112,False,False
+ZA,南非,Africa,2023,8,,2039,30,147.1309,False,False
+ZA,南非,Africa,2023,9,,2602,50,192.1599,False,False
+ZA,南非,Africa,2023,10,,2345,33,140.7249,False,False
+ZA,南非,Africa,2023,11,,2268,31,136.6843,False,False
+ZA,南非,Africa,2023,12,,2812,43,152.9161,False,False
+ZM,赞比亚,Africa,2023,1,,17,0,0.0,True,True
+ZM,赞比亚,Africa,2023,2,,14,0,0.0,True,True
+ZM,赞比亚,Africa,2023,3,,21,0,0.0,True,True
+ZM,赞比亚,Africa,2023,4,,38,0,0.0,True,True
+ZM,赞比亚,Africa,2023,5,,23,0,0.0,True,True
+ZM,赞比亚,Africa,2023,6,,24,0,0.0,True,True
+ZM,赞比亚,Africa,2023,7,,33,0,0.0,True,True
+ZM,赞比亚,Africa,2023,8,,31,0,0.0,True,True
+ZM,赞比亚,Africa,2023,9,,30,0,0.0,True,True
+ZM,赞比亚,Africa,2023,10,,33,1,303.0303,True,True
+ZM,赞比亚,Africa,2023,11,,26,0,0.0,True,True
+ZM,赞比亚,Africa,2023,12,,25,0,0.0,True,True
+ZW,津巴布韦,Africa,2023,1,,26,0,0.0,True,True
+ZW,津巴布韦,Africa,2023,2,,19,0,0.0,True,True
+ZW,津巴布韦,Africa,2023,3,,24,0,0.0,True,True
+ZW,津巴布韦,Africa,2023,4,,40,1,250.0,True,True
+ZW,津巴布韦,Africa,2023,5,,25,0,0.0,True,True
+ZW,津巴布韦,Africa,2023,6,,24,0,0.0,True,True
+ZW,津巴布韦,Africa,2023,7,,24,0,0.0,True,True
+ZW,津巴布韦,Africa,2023,8,,23,0,0.0,True,True
+ZW,津巴布韦,Africa,2023,9,,26,1,384.6154,True,True
+ZW,津巴布韦,Africa,2023,10,,23,0,0.0,True,True
+ZW,津巴布韦,Africa,2023,11,,26,1,384.6154,True,True
+ZW,津巴布韦,Africa,2023,12,,22,0,0.0,True,True

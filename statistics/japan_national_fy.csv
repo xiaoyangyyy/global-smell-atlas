@@ -1,0 +1,15 @@
+﻿fiscal_year,period_start,period_end,country,pdf_page,table_no,source_url,odor_complaints,local_sum,local_minus_published,municipal_units
+2011,2011-04-01,2012-03-31,JP,17,3,https://www.env.go.jp/content/900397372.pdf,14569,14569,0,123
+2012,2012-04-01,2013-03-31,JP,17,3,https://www.env.go.jp/content/900397491.pdf,14411,14411,0,124
+2013,2013-04-01,2014-03-31,JP,16,3,https://www.env.go.jp/air/akushu/h25report%20.pdf,13792,13792,0,813
+2014,2014-04-01,2015-03-31,JP,16,3,https://www.env.go.jp/content/900397299.pdf,13136,13136,0,813
+2015,2015-04-01,2016-03-31,JP,16,3,https://www.env.go.jp/content/900397302.pdf,12959,12959,0,813
+2016,2016-04-01,2017-03-31,JP,17,3,https://www.env.go.jp/content/900399449.pdf,12624,12624,0,814
+2017,2017-04-01,2018-03-31,JP,14,3,https://www.env.go.jp/content/900396274.pdf,12025,12025,0,814
+2018,2018-04-01,2019-03-31,JP,15,3,https://www.env.go.jp/content/900396280.pdf,12573,12573,0,815
+2019,2019-04-01,2020-03-31,JP,15,3,https://www.env.go.jp/content/900396291.pdf,12020,12018,-2,815
+2020,2020-04-01,2021-03-31,JP,15,3,https://www.env.go.jp/content/900396301.pdf,15438,15438,0,815
+2021,2021-04-01,2022-03-31,JP,15,3,https://www.env.go.jp/content/000118113.pdf,12950,12950,0,815
+2022,2022-04-01,2023-03-31,JP,15,3,https://www.env.go.jp/content/000203248.pdf,12435,12435,0,815
+2023,2023-04-01,2024-03-31,JP,16,3,https://www.env.go.jp/content/000295622.pdf,11735,11735,0,815
+2024,2024-04-01,2025-03-31,JP,16,3,https://www.env.go.jp/content/000384695.pdf,11076,11076,0,815

@@ -1,0 +1,106 @@
+{
+  "rows": 879158,
+  "unique_record_ids": 879158,
+  "has_position": 863238,
+  "country_codes": 90,
+  "unassigned_country": 51,
+  "codes_below_10": 46,
+  "event_or_stay_year_available": 211478,
+  "event_hour_available": 211387,
+  "record_date_range": [
+    "2005-04-18",
+    "2026-12-29"
+  ],
+  "columns": 43,
+  "counts_by_source": {
+    "canada311": 19496,
+    "cmu": 211038,
+    "cn_inspection": 87,
+    "dnoses": 10321,
+    "geograph": 297,
+    "inside_airbnb": 416824,
+    "nsw_epa814": 456,
+    "nyc311": 214499,
+    "sp156": 6140
+  },
+  "unique_source_links_checked": 840,
+  "parquet_and_csv_all_columns_checksums_by_source_match": true,
+  "formula_like_text_in_master": 0,
+  "weather_links": 420282,
+  "weather_stations": 37,
+  "weather_eligible": 425902,
+  "tri_proximity": 383734,
+  "tri_within_5km": 341935,
+  "tri_site_years": 7805,
+  "reference_cmu_subset": 113462,
+  "pittsburgh_utc_years_8am_local_peak": 9,
+  "review_markets": 43,
+  "reviews_eligible": 39053512,
+  "review_settings_checked": 682,
+  "excluded_after_both_review_checks": 11,
+  "qualitative_audit_rows": 129,
+  "sp156_archives": 57,
+  "sp156_service_rows_screened": 21698624,
+  "taipei_annual_rows": 35,
+  "japan_local_fy_rows": 10677,
+  "sample_records": 40,
+  "taxonomy_rows": 57,
+  "downloaded_files": 280,
+  "downloaded_bytes": 14494297604,
+  "source_register_rows": 25,
+  "historical_text_index": {
+    "rows": 2022,
+    "document_years": [
+      1617,
+      1920
+    ],
+    "documents": 1757,
+    "geonames_cities": 332,
+    "languages": 5
+  },
+  "korea_regions_year_rows": 85,
+  "korea_total_year_rows": 5,
+  "tw_year_local_sum_checked": 67248,
+  "tw_month_local_sum_checked": 6170,
+  "pittsburgh_reported_excl_test": {
+    "records": 102037,
+    "peak_8am_years_by_count": 9,
+    "peak_8am_years_by_reporting_days": 8
+  },
+  "pittsburgh_reported_4_5_excl_test": {
+    "records": 70190,
+    "peak_8am_years_by_count": 9,
+    "peak_8am_years_by_reporting_days": 7
+  },
+  "balanced_review_panel": {
+    "years": [
+      2017,
+      2025
+    ],
+    "market_years": 387,
+    "eligible": 30455145,
+    "mentions": 304667
+  },
+  "review_grid": {
+    "cell_years": 32237,
+    "market_cells": 6957,
+    "zero_mention_cell_years": 8114,
+    "eligible": 27102520,
+    "mentions": 285103,
+    "all_year_cells": 1224,
+    "markets": 43,
+    "fixed_markets": 42,
+    "fixed_eligible": 19961828,
+    "fixed_mentions": 213838
+  },
+  "geopackage_counts": {
+    "citizen_reports": 221359,
+    "reviews": 416824,
+    "government_requests": 223826,
+    "administrative_centres": 932,
+    "community_captions": 297,
+    "weather_stations": 37,
+    "tri_site_years": 7805,
+    "review_grid": 32237
+  }
+}

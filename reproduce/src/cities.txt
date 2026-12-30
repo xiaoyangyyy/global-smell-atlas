@@ -1,0 +1,47 @@
+barossavalley|AU|Barossa Valley||australia/sa/barossa-valley/2026-09-22
+barwonsouthwestvic|AU|Barwon South West||australia/vic/barwon-south-west-vic/2026-09-23
+brisbane|AU|Brisbane||australia/qld/brisbane/2026-09-16
+melbourne|AU|Melbourne||australia/vic/melbourne/2026-09-16
+midnorthcoast|AU|Mid North Coast||australia/nsw/mid-north-coast/2026-09-17
+northernrivers|AU|Northern Rivers||australia/nsw/northern-rivers/2026-09-19
+sunshinecoast|AU|Sunshine Coast||australia/qld/sunshine-coast/2026-09-28
+tasmania|AU|Tasmania||australia/tas/tasmania/2026-09-16
+westernaustralia|AU|Western Australia||australia/wa/western-australia/2026-09-21
+antwerp|BE|Antwerp||belgium/vlg/antwerp/2026-09-23
+bergamo|IT|Bergamo||italy/lombardia/bergamo/2026-09-25
+bologna|IT|Bologna||italy/emilia-romagna/bologna/2026-09-19
+bordeaux|FR|Bordeaux||france/nouvelle-aquitaine/bordeaux/2026-09-17
+bristol|GB|Bristol||united-kingdom/england/bristol/2026-09-22
+crete|GR|Crete||greece/crete/crete/2026-09-25
+edinburgh|GB|Edinburgh||united-kingdom/scotland/edinburgh/2026-09-19
+euskadi|ES|Euskadi||spain/pv/euskadi/2026-09-25
+florence|IT|Florence||italy/toscana/florence/2026-09-19
+geneva|CH|Geneva||switzerland/geneva/geneva/2026-09-23
+ghent|BE|Ghent||belgium/vlg/ghent/2026-09-22
+girona|ES|Girona||spain/catalonia/girona/2026-09-25
+greatermanchester|GB|Greater Manchester||united-kingdom/england/greater-manchester/2026-09-22
+lyon|FR|Lyon||france/auvergne-rhone-alpes/lyon/2026-09-17
+malaga|ES|Málaga||spain/andaluc%C3%ADa/malaga/2026-09-28
+mallorca|ES|Mallorca||spain/islas-baleares/mallorca/2026-09-19
+menorca|ES|Menorca||spain/islas-baleares/menorca/2026-09-28
+milan|IT|Milan||italy/lombardy/milan/2026-09-19
+montreal|CA|Montréal||canada/qc/montreal/2026-09-14
+munich|DE|Munich||germany/bv/munich/2026-09-23
+naples|IT|Naples||italy/campania/naples/2026-09-19
+newbrunswick|CA|New Brunswick||canada/nb/new-brunswick/2026-09-25
+ottawa|CA|Ottawa||canada/on/ottawa/2026-09-19
+paysbasque|FR|Pays Basque||france/pyr%C3%A9n%C3%A9es-atlantiques/pays-basque/2026-09-19
+puglia|IT|Puglia||italy/puglia/puglia/2026-09-25
+quebeccity|CA|Québec City||canada/qc/quebec-city/2026-09-17
+rotterdam|NL|Rotterdam||the-netherlands/south-holland/rotterdam/2026-09-21
+sevilla|ES|Sevilla||spain/andaluc%C3%ADa/sevilla/2026-09-25
+sicily|IT|Sicily||italy/sicilia/sicily/2026-09-25
+southaegean|GR|South Aegean||greece/south-aegean/south-aegean/2026-09-20
+thehague|NL|The Hague||the-netherlands/south-holland/the-hague/2026-09-21
+thessaloniki|GR|Thessaloniki||greece/central-macedonia/thessaloniki/2026-09-22
+trentino|IT|Trentino||italy/trentino-alto-adige-s%C3%BCdtirol/trentino/2026-09-28
+valencia|ES|Valencia||spain/vc/valencia/2026-09-20
+vaud|CH|Vaud||switzerland/vd/vaud/2026-11-01
+venice|IT|Venice||italy/veneto/venice/2026-09-16
+victoria|CA|Victoria||canada/bc/victoria/2026-09-25
+winnipeg|CA|Winnipeg||canada/mb/winnipeg/2026-09-19

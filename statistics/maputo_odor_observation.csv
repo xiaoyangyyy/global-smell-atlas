@@ -1,0 +1,8 @@
+﻿country,city,survey_year,item,odor,reporter,unit,category,n,valid_units,total_units
+MZ,Maputo,2019,obs_smellfa,faecal,enumerator,respondent_linked_row,detected,166,421,424
+MZ,Maputo,2019,obs_smellfa,faecal,enumerator,respondent_linked_row,not_detected,255,421,424
+MZ,Maputo,2019,obs_smellfa,faecal,enumerator,respondent_linked_row,unavailable,3,421,424
+MZ,Maputo,2019,obs_smellfa,faecal,enumerator,c2a_cluster,detected_only,93,272,272
+MZ,Maputo,2019,obs_smellfa,faecal,enumerator,c2a_cluster,not_detected_only,162,272,272
+MZ,Maputo,2019,obs_smellfa,faecal,enumerator,c2a_cluster,mixed,17,272,272
+MZ,Maputo,2019,obs_smellfa,faecal,enumerator,c2a_cluster,unavailable,0,272,272

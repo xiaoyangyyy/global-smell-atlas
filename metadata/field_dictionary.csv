@@ -1,0 +1,57 @@
+﻿column,parquet_type,name_zh,interpretation_zh
+record_id,string,记录键,本版唯一键，用于关联气象、设施和署名。一条记录只计一次。内容哈希键可能因上游修订或扰动点位改变，不宜用作跨版本人或店的标识。
+source_id,string,来源键,查 sources.csv。跨来源不要直接将总量比较成气味发生率。
+observation_type,string,记录类型,odor_patrol 为现场巡查，citizen_report 为应用上报，consumer_review 为消费评论，government_service 为工单，government_case 为案件，community_caption 为照片说明，community_note 为地图备注，nature_note 为自然观察，documented_account 为按地区缺口查找的公开报道或现场记述。specimen_annotation 为补充层的标本气味描述。
+country,string,国家或地区,来源地点或空间匹配的两位地区码，包括资料所用的 XK。未知时空缺。参照 regions.csv。
+city,string,城市或市场,可能为城市、片区、目的地或邻近地名。区域级市场可能跨城，不作全球标准城市标识。仅有国家时留空。
+area,string,子区或市场键,来源的市场代号、行政区、公开地名、项目站号或文献地点。站号和地名须结合 source_id。
+location_basis,string,位置依据,查 location_basis.csv。点可以是房源或照片主题、工单所涉地点、被扰动或舍入的上报点、行政区中心。都不能直接当作气味排放口。
+latitude,double,纬度,WGS 84 十进制度。纬度和经度同时为空的记录只用于区域统计。
+longitude,double,经度,WGS 84 十进制度。东经为正，西经为负。
+grid_degrees,double,坐标舍入步长,公开点位按度舍入。0.001 度在纬向约 111 米，0.01 度约 1.11 千米，0.1 度约 11.1 千米。上游偏移和行政区误差另计。
+place_type,string,场所类型,场所类别，来自设施属性或数据集语境，不能据此推定排放源。
+record_date,date32[day],来源日期,见 date_basis。仅在有到日精度时填日期。按月或年发表时仅填 record_year 等字段。应用、受理、发布和采集时间要分开分析。
+record_time,string,来源时刻,原始时钟或换算后的当地时间，HH:MM 或 HH:MM:SS。空白不代表零点。
+date_basis,string,来源时间含义,查 date_basis.csv。评论日、投诉日、事件时间和现场观察时间不可互换。
+record_precision,string,来源时间精度,记录时间的最细可用粒度。无法定日的评论可按年份、年月或未知保留。
+timezone,string,来源时区,可验证的 IANA 时区或 UTC。留空表示没有给出或无法确认。现场工具用带符号 UTC 偏移。
+recorded_at_utc,"timestamp[ms, tz=UTC]",来源时间的 UTC 值,仅在有可靠转换的情况下提供。政府工单的 UTC 是受理时刻。UTC 统计年份请先把读取会话设为 UTC。
+review_date,date32[day],评论平台日期,只填能精确到日的评论日期。缺日时改查 record_year 和 record_month。
+year,int16,观察或事发年份,来源明确的观察、事件开始、入住或访问年份。仅有受理、发表、采集年份时不推断体验年。核对 date_basis 与 quality_flags。
+month,int8,观察或事发月份,与 year 同口径的月份，精度参见 time_precision。只有入住月而没有年份的 Booking.com 数据另见 checkin_month。
+day,int8,观察或事发日,1 到 31。不根据评论日期推断。原始登记时间不明则留空。
+hour,int8,观察或事发小时,0 到 23。CMU 使用地点时区，澳洲按表中未指明时区的事件时钟，不能跨时区直接比较。
+time_of_day,string,时段,有小时的记录按 05–11 时 morning、12–17 时 afternoon、18–20 时 evening、其余 night。文本按邻近气味句的词语，冲突时留空。
+time_precision,string,体验时间精度,second、minute、day、month、daypart_only、unknown。记录按原有证据的最细可用精度填，daypart_only 不能定位到某一日。
+odor_status,string,气味证据类别,区别明确无味、最低评分、上报、文本提及、咨询、气味专类或混合菜单。查 odor_status.csv。
+odor_category,string,气味大类,描述性类别，对应 odor_taxonomy.csv。词语相似不构成物质鉴定。
+odor_subcategory,string,气味细类,主要词或菜单类型。unspecified 为未具体说明，unknown_foul 为仅能判别难闻。并列信息见 additional_odors。
+additional_odors,string,同条其他气味,以竖线分隔的其余细类，最多四个。展开后按 record_id 去重。多个词可能描述同一种感受。
+intensity,int8,气味强度,来源原有数值或按明示文字转为序数。仅适合同一 intensity_scale 内比较。空值并非 0。
+intensity_scale,string,强度量表,cmu_1_5 为 1–5，dnoses_ordinal_0_6 为七级，sentx_0_4 是站点巡查分级，hats_panel_0_4 仅保留三人一致且未发现冲突的强度。field_0_6 用于自采。量表不可直接互换。
+intensity_label,string,原强度标签,D-NOSES 的文字等级。没有原始等级时留空，不从评论形容词补分。
+pleasantness,string,愉悦度,negative、neutral、positive。应用按明示标签，文本按气味邻近词判断。无法确定、互相冲突或只有投诉类别时留空。
+hedonic_label,string,来源愉悦度标签,仅保留结构化来源的原标签，文本推断不回填该字段。
+duration,string,持续时间,来源声明的持续时间或区间，保留原口径。没有把报告到处理完结的时长当作气味时长。
+source_location,string,推测来源环境,indoor、outdoor 或空。指叙述中的来源环境，不是观察者所在位置。窗外等可能只是相对位置。经核对，只有相邻房源或楼下店铺线索时不标为户外。
+perception_location,string,感知环境,indoor、outdoor 或空。仅由描述或明确工单场景判断。现场工具还允许 mixed。
+native_category,string,来源主类别,来源类别或标签。hk_hats 的 # 表示污水或尿味，@ 表示垃圾，#@ 为两者兼有。缺少符号不代表未检出。
+native_detail,string,来源子类别,来源细类或工单选项，hk_sentx 为表中可能来源。没有收录个人身份或原评论。
+verification,string,原始状态,来源审核、工单进度、案件核实或照片接纳状态。行政核实结论适用于整件举报，不代表气味本身得到证实。
+extraction_rule,string,提取方法,指当前版本使用的规则分支，见 extraction_rule.csv 与复现脚本。
+evidence_language,string,线索语言,首次命中的规则组，非全文语种识别。cs_sk、nordic、other_latin、id_ms 等是合并词组。
+extraction_confidence,float,数值置信度,预留。没有标定概率，全部留空。
+quality_flags,string,质量与范围标记,多个代码用竖线分隔，见 quality_flags.csv。空值只表示这些检查未触发。
+collection_wave,string,收录批次,v1 是原版明细，world 是本次非美增补，territory_reference 为五个美国属地的文献索引。批次与记录发生时间分开。
+record_year,int16,记录年,依 date_basis 分为发布、受理、观察、行程、回忆或标本采集等。按年提供的评论只填这个时间列。
+record_month,int8,记录月,按记录口径的 1–12 月。只有年份时留空。
+checkin_month,int8,入住月份,Booking.com 原始入住月。无入住年，不与发布年组合。
+country_zh,string,地区中文名称,以来源国家或地区代码匹配 regions.csv。
+comparison_region,string,比较区,按 M49 划为六个有人长期居住的大区。美洲拆分为北美地区和拉丁美洲及加勒比地区。
+subregion,string,次区域,地理分组细类，见 regions.csv。
+ghsl_2020,int8,聚落分类,GHSL 2020 年 1 千米网格，舍入后的点匹配。行政中心、无点和补充层不赋值。代码表见 ghsl_classes.csv。
+spatial_scope,string,空间粒度,zero_coordinate 为舍入至经纬度零点的不可用坐标，coarsened_point 为概化点，area_centre 为行政中心，place_or_district 有城市或聚落，area_only 有地区标签，country_only 只有国家层级或地理未知。核对 country 及 location_basis。
+is_non_us,bool,非美范围,排除 US、AS、GU、MP、PR、UM、VI。无法判定国家或地区时留空。
+repeated_wording,bool,重复措辞,新增评论中命中了重复全文或相同局部语境的风险清单。false 仅表示不在清单中，不保证唯一体验。补充层未统一处理。
+comparison_ok,bool,基本筛选,状态、地理归属、审核结论、否定和重复等筛选，具体见 METHODS.md。不能保证气味发生或不同来源可以混合比较。补充层为 false。
+layer,string,明细层,仅 extended_evidence.parquet 有此列。main 是主表，other_nature 是城镇网格外或不确定的生物记录，herbarium 是历史标本，undated_review 是无可靠日期的评价。

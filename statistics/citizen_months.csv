@@ -1,0 +1,3133 @@
+﻿source_id,date_basis,country,area,record_month,intensity_scale,all_reports,reports_with_odor,no_odor,lowest_rating,mean_all_scores
+cmu,app_observed,AE,,2024-06,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,AU,,2019-04,cmu_1_5,4,4,0,0,4.0
+cmu,app_observed,AU,,2019-11,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,AU,,2021-05,cmu_1_5,2,1,0,1,3.0
+cmu,app_observed,AU,,2021-08,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,AU,,2024-11,cmu_1_5,3,0,0,3,1.0
+cmu,app_observed,AU,,2025-03,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,AU,,2025-10,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,AU,,2026-05,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,AW,,2026-06,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,AZ,,2017-01,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,AZ,,2018-11,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,BD,,2024-08,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,BO,,2022-11,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,BR,,2020-01,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,BR,,2024-01,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,BY,,2019-04,cmu_1_5,2,2,0,0,4.5
+cmu,app_observed,CA,,2017-03,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,CA,,2018-06,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,CA,,2019-04,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,CA,,2019-06,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,CA,,2020-03,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,CA,,2020-05,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,CA,,2020-06,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,CA,,2021-01,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,CA,,2022-06,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,CA,,2022-09,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,CA,,2023-04,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,CA,,2023-05,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,CA,,2023-07,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,CA,,2023-09,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,CA,,2024-02,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,CA,,2024-07,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,CA,,2025-07,cmu_1_5,3,0,0,3,1.0
+cmu,app_observed,CA,,2025-09,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,CA,,2026-03,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,CA,,2026-05,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,CA,,2026-06,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,CH,,2017-08,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,CH,,2020-08,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,CH,,2021-02,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,CH,,2021-06,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,CH,,2021-07,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,CH,,2021-08,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,CH,,2021-12,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,CH,,2024-10,cmu_1_5,3,1,0,2,1.333
+cmu,app_observed,CH,,2025-06,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,CI,,2023-01,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,CL,,2017-05,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,CL,,2018-09,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,CL,,2023-08,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,CL,,2023-12,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,CL,,2026-03,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,CN,,2016-06,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,CN,,2017-07,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,CN,,2022-08,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,CN,,2022-12,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,CN,,2023-05,cmu_1_5,6,2,0,4,1.333
+cmu,app_observed,CN,,2024-05,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,CN,,2025-04,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,CN,,2026-09,cmu_1_5,2,1,0,1,1.5
+cmu,app_observed,CR,,2022-08,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,CZ,,2019-04,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,CZ,,2022-07,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,DE,,2019-05,cmu_1_5,6,4,0,2,2.0
+cmu,app_observed,DE,,2019-06,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,DE,,2019-08,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,DE,,2019-10,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,DE,,2020-08,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,DE,,2020-12,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,DE,,2021-03,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,DE,,2023-04,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,DE,,2025-01,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,DK,,2025-04,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,DK,,2026-07,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,DZ,,2023-05,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,ES,,2019-04,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,ES,,2019-07,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,ES,,2019-09,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,ES,,2019-12,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,ES,,2023-12,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,FO,,2023-07,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,FR,,2025-05,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,FR,,2025-10,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,GB,,2019-04,cmu_1_5,7,2,0,5,2.0
+cmu,app_observed,GB,,2021-02,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,GB,,2021-09,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,GB,,2022-11,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,GB,,2024-01,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,GB,,2024-05,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,GB,,2024-09,cmu_1_5,5,2,0,3,1.8
+cmu,app_observed,GB,,2024-11,cmu_1_5,6,3,0,3,2.0
+cmu,app_observed,GB,,2025-02,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,GB,,2025-04,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,GB,,2025-05,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,GB,,2025-06,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,GB,,2025-07,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,GB,,2025-08,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,GB,,2025-09,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,GB,,2026-02,cmu_1_5,4,3,0,1,3.25
+cmu,app_observed,GB,,2026-04,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,GB,,2026-08,cmu_1_5,2,2,0,0,2.5
+cmu,app_observed,GB,,2026-09,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,GR,,2020-01,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,GR,,2020-10,cmu_1_5,2,1,0,1,1.5
+cmu,app_observed,GR,,2024-07,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,HK,,2018-06,cmu_1_5,3,0,0,3,1.0
+cmu,app_observed,HR,,2019-07,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,IE,,2025-06,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,IL,,2019-10,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,IL,,2021-02,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,IL,,2021-12,cmu_1_5,2,1,0,1,3.0
+cmu,app_observed,IL,,2022-05,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,IL,,2022-07,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,IL,,2022-08,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,IN,,2017-05,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,IN,,2018-03,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,IN,,2018-10,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,IN,,2019-05,cmu_1_5,2,1,0,1,1.5
+cmu,app_observed,IN,,2019-09,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,IN,,2019-11,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,IN,,2022-07,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,IN,,2023-10,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,IN,,2024-05,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,IN,,2024-11,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,IN,,2025-06,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,IN,,2025-08,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,IN,,2026-03,cmu_1_5,2,1,0,1,2.5
+cmu,app_observed,IR,,2017-06,cmu_1_5,3,2,0,1,2.667
+cmu,app_observed,IR,,2019-12,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,IR,,2023-12,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,IT,,2021-10,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,IT,,2023-09,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,IT,,2024-07,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,IT,,2026-07,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,JM,,2020-02,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,JP,,2017-01,cmu_1_5,2,1,0,1,1.5
+cmu,app_observed,JP,,2018-01,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,JP,,2019-05,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,JP,,2019-09,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,JP,,2021-12,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,JP,,2024-05,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,KE,,2022-09,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,KE,,2023-06,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,KH,,2023-03,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,KR,,2019-09,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,KR,,2023-07,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,KY,,2022-07,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,KZ,,2026-03,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,LB,,2025-04,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,LT,,2021-03,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,ME,,2018-05,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,MG,,2022-11,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,MX,,2018-09,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,MX,,2022-04,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,MX,,2022-06,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,MX,,2023-02,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,MX,,2023-10,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,NG,,2021-06,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,NG,,2026-03,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,NL,,2018-04,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,NL,,2019-04,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,NL,,2021-11,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,NL,,2021-12,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,NL,,2023-08,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,NL,,2025-06,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,NO,,2017-12,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,NO,,2018-10,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,NZ,,2022-04,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,OM,,2017-02,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,PE,,2019-10,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,PK,,2017-01,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,PL,,2025-08,cmu_1_5,5,5,0,0,5.0
+cmu,app_observed,PR,,2019-09,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,PR,,2024-01,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,RO,,2022-07,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,RO,,2023-06,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,RS,,2019-11,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,RS,,2019-12,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,RS,,2022-08,cmu_1_5,4,1,0,3,2.0
+cmu,app_observed,RS,,2022-09,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,RU,,2018-02,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,RU,,2019-04,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,RU,,2019-09,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,RU,,2019-10,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,RU,,2025-12,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,RU,,2026-03,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,SA,,2017-05,cmu_1_5,5,2,0,3,1.6
+cmu,app_observed,SA,,2018-11,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,SA,,2019-05,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,SA,,2024-09,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,SE,,2022-04,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,SE,,2023-10,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,SE,,2025-12,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,SG,,2020-01,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,SG,,2020-03,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,SG,,2020-09,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,TH,,2024-06,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,TH,,2025-05,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,TN,,2017-01,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,TR,,2023-01,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,TR,,2024-05,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,TT,,2019-09,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,TW,,2016-12,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,TW,,2018-06,cmu_1_5,2,2,0,0,2.5
+cmu,app_observed,TW,,2020-01,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,UA,,2017-01,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,UA,,2022-09,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,AL,2019-04,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,AL,2021-08,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,AL,2021-10,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,AL,2021-11,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,AL,2022-08,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,AL,2022-09,cmu_1_5,4,1,0,3,1.5
+cmu,app_observed,US,AL,2024-03,cmu_1_5,2,1,0,1,2.5
+cmu,app_observed,US,AL,2024-07,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,AL,2024-08,cmu_1_5,3,2,0,1,2.667
+cmu,app_observed,US,AL,2024-10,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,AL,2025-09,cmu_1_5,2,1,0,1,2.5
+cmu,app_observed,US,AL,2026-10,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,AR,2019-07,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,AR,2024-07,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,AR,2024-08,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,AR,2024-10,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,AR,2025-09,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,AR,2025-11,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,AZ,2019-04,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,AZ,2020-04,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,AZ,2020-05,cmu_1_5,3,2,0,1,2.333
+cmu,app_observed,US,AZ,2020-06,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,AZ,2020-08,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,AZ,2020-10,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,AZ,2020-12,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,AZ,2021-02,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,AZ,2021-03,cmu_1_5,2,1,0,1,2.5
+cmu,app_observed,US,AZ,2021-10,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,AZ,2022-04,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,AZ,2023-05,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,AZ,2023-12,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,AZ,2024-01,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,AZ,2024-05,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,AZ,2024-07,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,AZ,2024-09,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,AZ,2024-10,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,AZ,2025-04,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,AZ,2025-05,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,AZ,2026-03,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,AZ,2026-05,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,AZ,2026-08,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,AZ,2026-09,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,AZ,2026-12,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,Allegheny County,2016-06,cmu_1_5,24,19,0,5,3.125
+cmu,app_observed,US,Allegheny County,2016-07,cmu_1_5,41,30,0,11,2.659
+cmu,app_observed,US,Allegheny County,2016-08,cmu_1_5,73,66,0,7,3.274
+cmu,app_observed,US,Allegheny County,2016-09,cmu_1_5,161,103,0,58,2.528
+cmu,app_observed,US,Allegheny County,2016-10,cmu_1_5,298,238,1,59,2.718
+cmu,app_observed,US,Allegheny County,2016-11,cmu_1_5,862,760,1,101,3.317
+cmu,app_observed,US,Allegheny County,2016-12,cmu_1_5,323,239,1,83,2.916
+cmu,app_observed,US,Allegheny County,2017-01,cmu_1_5,337,237,0,100,2.831
+cmu,app_observed,US,Allegheny County,2017-02,cmu_1_5,649,531,0,118,3.185
+cmu,app_observed,US,Allegheny County,2017-03,cmu_1_5,409,261,0,148,2.633
+cmu,app_observed,US,Allegheny County,2017-04,cmu_1_5,684,491,1,192,2.814
+cmu,app_observed,US,Allegheny County,2017-05,cmu_1_5,481,355,0,126,2.917
+cmu,app_observed,US,Allegheny County,2017-06,cmu_1_5,610,444,1,165,2.874
+cmu,app_observed,US,Allegheny County,2017-07,cmu_1_5,1010,727,0,283,2.806
+cmu,app_observed,US,Allegheny County,2017-08,cmu_1_5,1136,942,0,194,3.135
+cmu,app_observed,US,Allegheny County,2017-09,cmu_1_5,929,787,0,142,3.319
+cmu,app_observed,US,Allegheny County,2017-10,cmu_1_5,1155,1026,0,129,3.481
+cmu,app_observed,US,Allegheny County,2017-11,cmu_1_5,482,443,0,39,3.541
+cmu,app_observed,US,Allegheny County,2017-12,cmu_1_5,497,448,0,49,3.668
+cmu,app_observed,US,Allegheny County,2018-01,cmu_1_5,605,537,0,68,3.545
+cmu,app_observed,US,Allegheny County,2018-02,cmu_1_5,639,587,0,52,3.631
+cmu,app_observed,US,Allegheny County,2018-03,cmu_1_5,504,432,0,72,3.437
+cmu,app_observed,US,Allegheny County,2018-04,cmu_1_5,641,555,0,86,3.36
+cmu,app_observed,US,Allegheny County,2018-05,cmu_1_5,1081,957,0,124,3.468
+cmu,app_observed,US,Allegheny County,2018-06,cmu_1_5,1007,884,0,123,3.436
+cmu,app_observed,US,Allegheny County,2018-07,cmu_1_5,1120,919,0,201,3.144
+cmu,app_observed,US,Allegheny County,2018-08,cmu_1_5,931,800,0,131,3.325
+cmu,app_observed,US,Allegheny County,2018-09,cmu_1_5,693,594,0,99,3.355
+cmu,app_observed,US,Allegheny County,2018-10,cmu_1_5,780,691,0,89,3.481
+cmu,app_observed,US,Allegheny County,2018-11,cmu_1_5,372,299,0,73,3.14
+cmu,app_observed,US,Allegheny County,2018-12,cmu_1_5,1029,928,0,101,3.718
+cmu,app_observed,US,Allegheny County,2019-01,cmu_1_5,711,597,3,111,3.354
+cmu,app_observed,US,Allegheny County,2019-02,cmu_1_5,1904,1688,0,216,3.664
+cmu,app_observed,US,Allegheny County,2019-03,cmu_1_5,1842,1630,0,212,3.632
+cmu,app_observed,US,Allegheny County,2019-04,cmu_1_5,1847,1598,0,249,3.489
+cmu,app_observed,US,Allegheny County,2019-05,cmu_1_5,989,801,0,188,3.304
+cmu,app_observed,US,Allegheny County,2019-06,cmu_1_5,1128,1019,0,109,3.653
+cmu,app_observed,US,Allegheny County,2019-07,cmu_1_5,955,853,0,102,3.482
+cmu,app_observed,US,Allegheny County,2019-08,cmu_1_5,1012,927,0,85,3.564
+cmu,app_observed,US,Allegheny County,2019-09,cmu_1_5,2474,2326,0,148,3.823
+cmu,app_observed,US,Allegheny County,2019-10,cmu_1_5,1962,1863,0,99,3.869
+cmu,app_observed,US,Allegheny County,2019-11,cmu_1_5,1532,1454,0,78,3.875
+cmu,app_observed,US,Allegheny County,2019-12,cmu_1_5,1981,1834,0,147,3.9
+cmu,app_observed,US,Allegheny County,2020-01,cmu_1_5,2650,2308,1,341,3.472
+cmu,app_observed,US,Allegheny County,2020-02,cmu_1_5,1560,1382,0,178,3.632
+cmu,app_observed,US,Allegheny County,2020-03,cmu_1_5,1733,1528,0,205,3.555
+cmu,app_observed,US,Allegheny County,2020-04,cmu_1_5,1040,864,0,176,3.326
+cmu,app_observed,US,Allegheny County,2020-05,cmu_1_5,1113,950,0,163,3.45
+cmu,app_observed,US,Allegheny County,2020-06,cmu_1_5,1474,1328,0,146,3.627
+cmu,app_observed,US,Allegheny County,2020-07,cmu_1_5,1507,1410,0,97,3.786
+cmu,app_observed,US,Allegheny County,2020-08,cmu_1_5,1384,1268,0,116,3.678
+cmu,app_observed,US,Allegheny County,2020-09,cmu_1_5,1949,1832,0,117,3.823
+cmu,app_observed,US,Allegheny County,2020-10,cmu_1_5,1609,1550,0,59,3.999
+cmu,app_observed,US,Allegheny County,2020-11,cmu_1_5,2217,2148,0,69,4.095
+cmu,app_observed,US,Allegheny County,2020-12,cmu_1_5,1224,1172,0,52,4.007
+cmu,app_observed,US,Allegheny County,2021-01,cmu_1_5,531,494,2,35,3.766
+cmu,app_observed,US,Allegheny County,2021-02,cmu_1_5,833,794,0,39,3.994
+cmu,app_observed,US,Allegheny County,2021-03,cmu_1_5,1960,1842,0,118,3.891
+cmu,app_observed,US,Allegheny County,2021-04,cmu_1_5,1561,1471,0,90,3.803
+cmu,app_observed,US,Allegheny County,2021-05,cmu_1_5,991,935,0,56,3.803
+cmu,app_observed,US,Allegheny County,2021-06,cmu_1_5,860,786,0,74,3.683
+cmu,app_observed,US,Allegheny County,2021-07,cmu_1_5,779,722,0,57,3.782
+cmu,app_observed,US,Allegheny County,2021-08,cmu_1_5,927,891,0,36,3.857
+cmu,app_observed,US,Allegheny County,2021-09,cmu_1_5,965,880,0,85,3.71
+cmu,app_observed,US,Allegheny County,2021-10,cmu_1_5,1269,1204,0,65,3.798
+cmu,app_observed,US,Allegheny County,2021-11,cmu_1_5,1144,1101,0,43,4.03
+cmu,app_observed,US,Allegheny County,2021-12,cmu_1_5,874,844,0,30,4.006
+cmu,app_observed,US,Allegheny County,2022-01,cmu_1_5,616,584,0,32,3.964
+cmu,app_observed,US,Allegheny County,2022-02,cmu_1_5,936,908,0,28,4.061
+cmu,app_observed,US,Allegheny County,2022-03,cmu_1_5,1547,1497,0,50,4.081
+cmu,app_observed,US,Allegheny County,2022-04,cmu_1_5,939,878,0,61,3.798
+cmu,app_observed,US,Allegheny County,2022-05,cmu_1_5,858,798,0,60,3.76
+cmu,app_observed,US,Allegheny County,2022-06,cmu_1_5,620,567,0,53,3.663
+cmu,app_observed,US,Allegheny County,2022-07,cmu_1_5,507,461,0,46,3.602
+cmu,app_observed,US,Allegheny County,2022-08,cmu_1_5,654,627,0,27,3.884
+cmu,app_observed,US,Allegheny County,2022-09,cmu_1_5,724,698,0,26,3.927
+cmu,app_observed,US,Allegheny County,2022-10,cmu_1_5,1537,1497,0,40,4.156
+cmu,app_observed,US,Allegheny County,2022-11,cmu_1_5,1099,1062,0,37,4.062
+cmu,app_observed,US,Allegheny County,2022-12,cmu_1_5,775,754,0,21,4.126
+cmu,app_observed,US,Allegheny County,2023-01,cmu_1_5,716,691,0,25,4.006
+cmu,app_observed,US,Allegheny County,2023-02,cmu_1_5,1271,1190,0,81,3.895
+cmu,app_observed,US,Allegheny County,2023-03,cmu_1_5,871,830,0,41,3.899
+cmu,app_observed,US,Allegheny County,2023-04,cmu_1_5,1323,1254,0,69,3.92
+cmu,app_observed,US,Allegheny County,2023-05,cmu_1_5,1341,1233,0,108,3.792
+cmu,app_observed,US,Allegheny County,2023-06,cmu_1_5,1160,1086,0,74,3.919
+cmu,app_observed,US,Allegheny County,2023-07,cmu_1_5,595,537,0,58,3.677
+cmu,app_observed,US,Allegheny County,2023-08,cmu_1_5,736,680,0,56,3.755
+cmu,app_observed,US,Allegheny County,2023-09,cmu_1_5,895,840,1,54,3.823
+cmu,app_observed,US,Allegheny County,2023-10,cmu_1_5,842,798,0,44,3.954
+cmu,app_observed,US,Allegheny County,2023-11,cmu_1_5,903,865,0,38,4.04
+cmu,app_observed,US,Allegheny County,2023-12,cmu_1_5,736,715,0,21,4.077
+cmu,app_observed,US,Allegheny County,2024-01,cmu_1_5,525,489,0,36,3.878
+cmu,app_observed,US,Allegheny County,2024-02,cmu_1_5,1170,1128,0,42,4.032
+cmu,app_observed,US,Allegheny County,2024-03,cmu_1_5,1228,1169,0,59,3.94
+cmu,app_observed,US,Allegheny County,2024-04,cmu_1_5,1042,962,0,80,3.788
+cmu,app_observed,US,Allegheny County,2024-05,cmu_1_5,1168,1074,0,94,3.795
+cmu,app_observed,US,Allegheny County,2024-06,cmu_1_5,892,833,0,59,3.72
+cmu,app_observed,US,Allegheny County,2024-07,cmu_1_5,604,548,1,55,3.664
+cmu,app_observed,US,Allegheny County,2024-08,cmu_1_5,1185,1131,1,53,3.886
+cmu,app_observed,US,Allegheny County,2024-09,cmu_1_5,1083,1036,0,47,3.916
+cmu,app_observed,US,Allegheny County,2024-10,cmu_1_5,1515,1479,0,36,4.034
+cmu,app_observed,US,Allegheny County,2024-11,cmu_1_5,623,602,0,21,3.732
+cmu,app_observed,US,Allegheny County,2024-12,cmu_1_5,573,562,0,11,3.862
+cmu,app_observed,US,Allegheny County,2025-01,cmu_1_5,397,384,0,13,3.899
+cmu,app_observed,US,Allegheny County,2025-02,cmu_1_5,589,571,0,18,3.939
+cmu,app_observed,US,Allegheny County,2025-03,cmu_1_5,1037,1016,0,21,3.988
+cmu,app_observed,US,Allegheny County,2025-04,cmu_1_5,763,728,0,35,3.371
+cmu,app_observed,US,Allegheny County,2025-05,cmu_1_5,466,437,0,29,3.491
+cmu,app_observed,US,Allegheny County,2025-06,cmu_1_5,971,914,0,57,3.863
+cmu,app_observed,US,Allegheny County,2025-07,cmu_1_5,534,501,0,33,3.792
+cmu,app_observed,US,Allegheny County,2025-08,cmu_1_5,849,773,0,76,3.737
+cmu,app_observed,US,Allegheny County,2025-09,cmu_1_5,1190,1123,0,67,3.866
+cmu,app_observed,US,Allegheny County,2025-10,cmu_1_5,995,925,0,70,3.795
+cmu,app_observed,US,Allegheny County,2025-11,cmu_1_5,962,934,0,28,4.002
+cmu,app_observed,US,Allegheny County,2025-12,cmu_1_5,532,499,0,33,3.893
+cmu,app_observed,US,Allegheny County,2026-01,cmu_1_5,666,629,0,37,3.946
+cmu,app_observed,US,Allegheny County,2026-02,cmu_1_5,1204,1159,0,45,4.09
+cmu,app_observed,US,Allegheny County,2026-03,cmu_1_5,1221,1159,0,62,3.861
+cmu,app_observed,US,Allegheny County,2026-04,cmu_1_5,834,768,0,66,3.664
+cmu,app_observed,US,Allegheny County,2026-05,cmu_1_5,869,818,0,51,3.81
+cmu,app_observed,US,Allegheny County,2026-06,cmu_1_5,795,721,0,74,3.659
+cmu,app_observed,US,Allegheny County,2026-07,cmu_1_5,816,768,2,46,3.936
+cmu,app_observed,US,Allegheny County,2026-08,cmu_1_5,602,580,0,22,3.711
+cmu,app_observed,US,Allegheny County,2026-09,cmu_1_5,625,597,0,28,3.789
+cmu,app_observed,US,Allegheny County,2026-10,cmu_1_5,968,941,0,27,3.924
+cmu,app_observed,US,Allegheny County,2026-11,cmu_1_5,1408,1375,1,32,4.14
+cmu,app_observed,US,Allegheny County,2026-12,cmu_1_5,1041,1014,0,27,4.117
+cmu,app_observed,US,Bay Area,2017-01,cmu_1_5,4,4,0,0,3.0
+cmu,app_observed,US,Bay Area,2017-02,cmu_1_5,3,1,0,2,1.667
+cmu,app_observed,US,Bay Area,2017-05,cmu_1_5,4,4,0,0,3.25
+cmu,app_observed,US,Bay Area,2017-06,cmu_1_5,2,1,0,1,2.5
+cmu,app_observed,US,Bay Area,2017-07,cmu_1_5,4,4,0,0,3.75
+cmu,app_observed,US,Bay Area,2017-08,cmu_1_5,7,3,0,4,2.0
+cmu,app_observed,US,Bay Area,2017-09,cmu_1_5,4,4,0,0,3.0
+cmu,app_observed,US,Bay Area,2017-10,cmu_1_5,8,8,0,0,3.0
+cmu,app_observed,US,Bay Area,2017-11,cmu_1_5,3,3,0,0,3.0
+cmu,app_observed,US,Bay Area,2017-12,cmu_1_5,5,5,0,0,3.2
+cmu,app_observed,US,Bay Area,2018-01,cmu_1_5,7,6,0,1,3.143
+cmu,app_observed,US,Bay Area,2018-02,cmu_1_5,3,3,0,0,3.333
+cmu,app_observed,US,Bay Area,2018-03,cmu_1_5,4,2,0,2,2.0
+cmu,app_observed,US,Bay Area,2018-04,cmu_1_5,4,3,0,1,3.0
+cmu,app_observed,US,Bay Area,2018-05,cmu_1_5,4,4,0,0,3.25
+cmu,app_observed,US,Bay Area,2018-06,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,Bay Area,2018-07,cmu_1_5,3,2,1,0,2.333
+cmu,app_observed,US,Bay Area,2018-08,cmu_1_5,6,5,0,1,2.5
+cmu,app_observed,US,Bay Area,2018-09,cmu_1_5,5,5,0,0,3.6
+cmu,app_observed,US,Bay Area,2018-10,cmu_1_5,6,6,0,0,3.0
+cmu,app_observed,US,Bay Area,2018-11,cmu_1_5,6,6,0,0,3.667
+cmu,app_observed,US,Bay Area,2018-12,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,Bay Area,2019-01,cmu_1_5,3,3,0,0,4.0
+cmu,app_observed,US,Bay Area,2019-03,cmu_1_5,10,8,0,2,2.1
+cmu,app_observed,US,Bay Area,2019-04,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,Bay Area,2019-05,cmu_1_5,4,3,0,1,2.0
+cmu,app_observed,US,Bay Area,2019-06,cmu_1_5,4,3,0,1,2.5
+cmu,app_observed,US,Bay Area,2019-07,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,Bay Area,2019-08,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,Bay Area,2019-09,cmu_1_5,4,4,0,0,2.75
+cmu,app_observed,US,Bay Area,2019-10,cmu_1_5,2,2,0,0,2.5
+cmu,app_observed,US,Bay Area,2019-11,cmu_1_5,3,1,0,2,1.667
+cmu,app_observed,US,Bay Area,2019-12,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,Bay Area,2020-01,cmu_1_5,2,1,0,1,1.5
+cmu,app_observed,US,Bay Area,2020-02,cmu_1_5,5,2,0,3,1.8
+cmu,app_observed,US,Bay Area,2020-04,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,Bay Area,2020-06,cmu_1_5,5,2,0,3,2.6
+cmu,app_observed,US,Bay Area,2020-07,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,Bay Area,2020-08,cmu_1_5,11,11,0,0,3.818
+cmu,app_observed,US,Bay Area,2020-09,cmu_1_5,5,5,0,0,3.6
+cmu,app_observed,US,Bay Area,2020-10,cmu_1_5,9,8,0,1,3.667
+cmu,app_observed,US,Bay Area,2020-11,cmu_1_5,5,3,0,2,2.6
+cmu,app_observed,US,Bay Area,2020-12,cmu_1_5,5,5,0,0,3.8
+cmu,app_observed,US,Bay Area,2021-01,cmu_1_5,3,2,0,1,3.0
+cmu,app_observed,US,Bay Area,2021-02,cmu_1_5,9,8,0,1,3.333
+cmu,app_observed,US,Bay Area,2021-03,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,Bay Area,2021-04,cmu_1_5,4,1,0,3,2.0
+cmu,app_observed,US,Bay Area,2021-05,cmu_1_5,3,1,0,2,1.667
+cmu,app_observed,US,Bay Area,2021-06,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,Bay Area,2021-07,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,Bay Area,2021-08,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,Bay Area,2021-10,cmu_1_5,3,3,0,0,3.333
+cmu,app_observed,US,Bay Area,2021-11,cmu_1_5,7,4,0,3,2.714
+cmu,app_observed,US,Bay Area,2021-12,cmu_1_5,3,1,0,2,1.333
+cmu,app_observed,US,Bay Area,2022-01,cmu_1_5,4,4,0,0,3.5
+cmu,app_observed,US,Bay Area,2022-02,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,Bay Area,2022-03,cmu_1_5,5,1,0,4,1.4
+cmu,app_observed,US,Bay Area,2022-04,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,Bay Area,2022-05,cmu_1_5,7,1,0,6,1.286
+cmu,app_observed,US,Bay Area,2022-06,cmu_1_5,2,2,0,0,2.5
+cmu,app_observed,US,Bay Area,2022-07,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,Bay Area,2022-08,cmu_1_5,5,3,0,2,2.4
+cmu,app_observed,US,Bay Area,2022-09,cmu_1_5,4,3,0,1,2.75
+cmu,app_observed,US,Bay Area,2022-10,cmu_1_5,5,4,0,1,3.8
+cmu,app_observed,US,Bay Area,2022-11,cmu_1_5,2,1,0,1,1.5
+cmu,app_observed,US,Bay Area,2022-12,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,Bay Area,2023-01,cmu_1_5,4,1,0,3,1.25
+cmu,app_observed,US,Bay Area,2023-02,cmu_1_5,7,4,0,3,2.571
+cmu,app_observed,US,Bay Area,2023-03,cmu_1_5,7,6,0,1,2.714
+cmu,app_observed,US,Bay Area,2023-04,cmu_1_5,3,2,0,1,2.333
+cmu,app_observed,US,Bay Area,2023-06,cmu_1_5,4,1,0,3,1.5
+cmu,app_observed,US,Bay Area,2023-07,cmu_1_5,4,2,0,2,2.0
+cmu,app_observed,US,Bay Area,2023-08,cmu_1_5,6,4,0,2,2.5
+cmu,app_observed,US,Bay Area,2023-09,cmu_1_5,4,4,0,0,4.0
+cmu,app_observed,US,Bay Area,2023-10,cmu_1_5,3,3,0,0,3.0
+cmu,app_observed,US,Bay Area,2023-11,cmu_1_5,4,4,0,0,3.75
+cmu,app_observed,US,Bay Area,2023-12,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,Bay Area,2024-01,cmu_1_5,4,3,0,1,2.25
+cmu,app_observed,US,Bay Area,2024-02,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,Bay Area,2024-03,cmu_1_5,4,2,0,2,2.0
+cmu,app_observed,US,Bay Area,2024-04,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,Bay Area,2024-05,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,Bay Area,2024-06,cmu_1_5,5,3,0,2,2.4
+cmu,app_observed,US,Bay Area,2024-07,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,Bay Area,2024-08,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,Bay Area,2024-09,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,Bay Area,2024-10,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,Bay Area,2025-03,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,Bay Area,2025-04,cmu_1_5,12,10,0,2,2.833
+cmu,app_observed,US,Bay Area,2025-05,cmu_1_5,5,5,0,0,3.8
+cmu,app_observed,US,Bay Area,2025-09,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,Bay Area,2025-10,cmu_1_5,2,2,0,0,2.5
+cmu,app_observed,US,Bay Area,2025-11,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,Bay Area,2025-12,cmu_1_5,2,2,0,0,2.5
+cmu,app_observed,US,Bay Area,2026-10,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,Bay Area,2026-11,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,CA,2016-10,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,CA,2017-02,cmu_1_5,12,8,0,4,2.667
+cmu,app_observed,US,CA,2017-06,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,CA,2017-08,cmu_1_5,3,0,0,3,1.0
+cmu,app_observed,US,CA,2017-10,cmu_1_5,6,6,0,0,3.0
+cmu,app_observed,US,CA,2017-11,cmu_1_5,4,0,0,4,1.0
+cmu,app_observed,US,CA,2017-12,cmu_1_5,2,1,0,1,3.0
+cmu,app_observed,US,CA,2018-01,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,CA,2018-06,cmu_1_5,3,2,0,1,2.667
+cmu,app_observed,US,CA,2018-07,cmu_1_5,5,2,0,3,2.0
+cmu,app_observed,US,CA,2018-08,cmu_1_5,4,3,0,1,3.5
+cmu,app_observed,US,CA,2018-09,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,CA,2018-10,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,CA,2018-11,cmu_1_5,7,4,0,3,2.714
+cmu,app_observed,US,CA,2019-01,cmu_1_5,2,1,0,1,3.0
+cmu,app_observed,US,CA,2019-02,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,CA,2019-03,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,CA,2019-04,cmu_1_5,8,3,0,5,1.875
+cmu,app_observed,US,CA,2019-05,cmu_1_5,5,4,0,1,2.8
+cmu,app_observed,US,CA,2019-06,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,CA,2019-07,cmu_1_5,3,3,0,0,3.0
+cmu,app_observed,US,CA,2019-08,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,US,CA,2019-09,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,CA,2019-10,cmu_1_5,4,3,0,1,3.0
+cmu,app_observed,US,CA,2019-11,cmu_1_5,8,7,0,1,4.5
+cmu,app_observed,US,CA,2019-12,cmu_1_5,9,8,0,1,4.333
+cmu,app_observed,US,CA,2020-01,cmu_1_5,6,5,0,1,4.333
+cmu,app_observed,US,CA,2020-02,cmu_1_5,6,3,0,3,2.667
+cmu,app_observed,US,CA,2020-03,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,CA,2020-05,cmu_1_5,12,11,0,1,4.083
+cmu,app_observed,US,CA,2020-06,cmu_1_5,7,7,0,0,4.714
+cmu,app_observed,US,CA,2020-07,cmu_1_5,4,4,0,0,5.0
+cmu,app_observed,US,CA,2020-08,cmu_1_5,8,8,0,0,3.375
+cmu,app_observed,US,CA,2020-09,cmu_1_5,6,6,0,0,3.5
+cmu,app_observed,US,CA,2020-10,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,CA,2020-11,cmu_1_5,6,6,0,0,4.333
+cmu,app_observed,US,CA,2020-12,cmu_1_5,8,8,0,0,3.375
+cmu,app_observed,US,CA,2021-01,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,CA,2021-02,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,CA,2021-03,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,CA,2021-05,cmu_1_5,3,3,0,0,3.0
+cmu,app_observed,US,CA,2021-06,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,CA,2021-08,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,CA,2021-09,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,CA,2021-10,cmu_1_5,4,3,0,1,3.0
+cmu,app_observed,US,CA,2021-11,cmu_1_5,4,3,0,1,3.25
+cmu,app_observed,US,CA,2022-01,cmu_1_5,4,4,0,0,4.0
+cmu,app_observed,US,CA,2022-02,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,CA,2022-03,cmu_1_5,6,5,0,1,3.333
+cmu,app_observed,US,CA,2022-04,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,US,CA,2022-05,cmu_1_5,3,2,0,1,3.0
+cmu,app_observed,US,CA,2022-06,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,CA,2022-07,cmu_1_5,3,3,0,0,3.333
+cmu,app_observed,US,CA,2022-09,cmu_1_5,4,4,0,0,3.75
+cmu,app_observed,US,CA,2022-10,cmu_1_5,2,1,0,1,2.5
+cmu,app_observed,US,CA,2022-11,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,CA,2022-12,cmu_1_5,5,3,0,2,2.0
+cmu,app_observed,US,CA,2023-01,cmu_1_5,2,1,0,1,2.5
+cmu,app_observed,US,CA,2023-02,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,CA,2023-03,cmu_1_5,4,4,0,0,3.25
+cmu,app_observed,US,CA,2023-04,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,CA,2023-05,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,CA,2023-07,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,CA,2023-08,cmu_1_5,3,3,0,0,4.0
+cmu,app_observed,US,CA,2023-09,cmu_1_5,9,4,0,5,2.444
+cmu,app_observed,US,CA,2023-10,cmu_1_5,3,3,0,0,3.333
+cmu,app_observed,US,CA,2023-11,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,CA,2023-12,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,CA,2024-01,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,CA,2024-02,cmu_1_5,5,4,0,1,3.0
+cmu,app_observed,US,CA,2024-03,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,CA,2024-04,cmu_1_5,5,5,0,0,3.6
+cmu,app_observed,US,CA,2024-05,cmu_1_5,3,3,0,0,4.0
+cmu,app_observed,US,CA,2024-06,cmu_1_5,11,9,0,2,4.182
+cmu,app_observed,US,CA,2024-07,cmu_1_5,12,11,0,1,3.167
+cmu,app_observed,US,CA,2024-08,cmu_1_5,10,10,0,0,3.4
+cmu,app_observed,US,CA,2024-09,cmu_1_5,9,8,0,1,3.333
+cmu,app_observed,US,CA,2024-10,cmu_1_5,18,17,0,1,3.167
+cmu,app_observed,US,CA,2024-11,cmu_1_5,5,5,0,0,3.8
+cmu,app_observed,US,CA,2024-12,cmu_1_5,12,12,0,0,3.583
+cmu,app_observed,US,CA,2025-01,cmu_1_5,10,8,0,2,3.4
+cmu,app_observed,US,CA,2025-02,cmu_1_5,6,5,0,1,3.167
+cmu,app_observed,US,CA,2025-03,cmu_1_5,3,2,0,1,2.667
+cmu,app_observed,US,CA,2025-04,cmu_1_5,5,4,0,1,3.2
+cmu,app_observed,US,CA,2025-05,cmu_1_5,8,8,0,0,3.5
+cmu,app_observed,US,CA,2025-06,cmu_1_5,7,7,0,0,3.429
+cmu,app_observed,US,CA,2025-07,cmu_1_5,7,6,0,1,2.714
+cmu,app_observed,US,CA,2025-08,cmu_1_5,2,2,0,0,4.5
+cmu,app_observed,US,CA,2025-09,cmu_1_5,8,8,0,0,3.5
+cmu,app_observed,US,CA,2025-10,cmu_1_5,8,6,0,2,2.75
+cmu,app_observed,US,CA,2025-11,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,CA,2025-12,cmu_1_5,18,11,0,7,2.5
+cmu,app_observed,US,CA,2026-01,cmu_1_5,10,10,0,0,3.6
+cmu,app_observed,US,CA,2026-02,cmu_1_5,7,7,0,0,3.714
+cmu,app_observed,US,CA,2026-03,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,CA,2026-04,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,CA,2026-05,cmu_1_5,4,3,0,1,2.5
+cmu,app_observed,US,CA,2026-06,cmu_1_5,3,3,0,0,3.0
+cmu,app_observed,US,CA,2026-07,cmu_1_5,6,6,0,0,3.833
+cmu,app_observed,US,CA,2026-08,cmu_1_5,5,5,0,0,3.8
+cmu,app_observed,US,CA,2026-09,cmu_1_5,10,10,0,0,3.9
+cmu,app_observed,US,CA,2026-10,cmu_1_5,3,3,0,0,3.333
+cmu,app_observed,US,CA,2026-11,cmu_1_5,10,10,0,0,4.4
+cmu,app_observed,US,CA,2026-12,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,CO,2017-05,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,CO,2019-04,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,CO,2020-02,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,CO,2021-02,cmu_1_5,3,3,0,0,4.333
+cmu,app_observed,US,CO,2021-03,cmu_1_5,2,2,0,0,2.5
+cmu,app_observed,US,CO,2022-02,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,CO,2023-01,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,CO,2023-10,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,CO,2023-11,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,CO,2024-01,cmu_1_5,2,1,0,1,2.5
+cmu,app_observed,US,CO,2024-02,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,CO,2024-06,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,CO,2024-10,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,CO,2024-11,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,CO,2025-08,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,CO,2025-11,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,CO,2025-12,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,CO,2026-02,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,CO,2026-03,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,CO,2026-06,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,CO,2026-08,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,CO,2026-10,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,CT,2018-07,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,CT,2019-04,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,CT,2020-03,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,CT,2022-06,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,CT,2024-03,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,CT,2025-09,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,CT,2026-03,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,CT,2026-09,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,CT,2026-10,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,DC,2016-11,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,DC,2017-11,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,DC,2021-02,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,DC,2023-10,cmu_1_5,2,2,0,0,2.0
+cmu,app_observed,US,DC,2023-11,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,DC,2024-01,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,DC,2024-06,cmu_1_5,4,0,0,4,1.0
+cmu,app_observed,US,DC,2024-09,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,DC,2024-10,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,DC,2024-12,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,DC,2026-05,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,DC,2026-08,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,DC,2026-09,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,DE,2021-12,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,DE,2022-09,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,DE,2022-11,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,DE,2023-04,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,DE,2024-05,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,DE,2024-08,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,DE,2024-10,cmu_1_5,4,0,0,4,1.0
+cmu,app_observed,US,DE,2025-02,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,DE,2025-03,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,US,DE,2026-07,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,DE,2026-10,cmu_1_5,4,3,0,1,3.75
+cmu,app_observed,US,DE,2026-11,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,DE,2026-12,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,FL,2017-01,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,FL,2017-03,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,FL,2017-08,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,FL,2018-04,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,FL,2018-05,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,FL,2019-04,cmu_1_5,2,1,0,1,1.5
+cmu,app_observed,US,FL,2019-05,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,FL,2019-08,cmu_1_5,3,0,0,3,1.0
+cmu,app_observed,US,FL,2019-09,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,FL,2020-12,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,FL,2021-01,cmu_1_5,21,16,0,5,2.952
+cmu,app_observed,US,FL,2021-02,cmu_1_5,7,5,0,2,3.143
+cmu,app_observed,US,FL,2021-03,cmu_1_5,9,7,0,2,3.444
+cmu,app_observed,US,FL,2021-04,cmu_1_5,4,3,0,1,3.0
+cmu,app_observed,US,FL,2021-05,cmu_1_5,3,3,0,0,3.333
+cmu,app_observed,US,FL,2021-08,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,FL,2021-12,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,FL,2022-01,cmu_1_5,2,1,0,1,1.5
+cmu,app_observed,US,FL,2022-02,cmu_1_5,2,1,0,1,2.5
+cmu,app_observed,US,FL,2022-03,cmu_1_5,3,0,0,3,1.0
+cmu,app_observed,US,FL,2022-09,cmu_1_5,3,3,0,0,2.667
+cmu,app_observed,US,FL,2023-01,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,FL,2023-02,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,FL,2023-03,cmu_1_5,2,1,0,1,2.5
+cmu,app_observed,US,FL,2023-04,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,FL,2023-09,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,FL,2023-10,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,FL,2023-12,cmu_1_5,5,5,0,0,4.2
+cmu,app_observed,US,FL,2024-01,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,FL,2024-02,cmu_1_5,20,18,0,2,3.25
+cmu,app_observed,US,FL,2024-03,cmu_1_5,9,8,0,1,3.222
+cmu,app_observed,US,FL,2024-04,cmu_1_5,10,10,0,0,3.2
+cmu,app_observed,US,FL,2024-05,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,FL,2024-06,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,FL,2024-07,cmu_1_5,3,2,0,1,3.667
+cmu,app_observed,US,FL,2024-08,cmu_1_5,4,4,0,0,3.75
+cmu,app_observed,US,FL,2024-09,cmu_1_5,333,330,0,3,4.327
+cmu,app_observed,US,FL,2024-10,cmu_1_5,395,384,0,11,4.21
+cmu,app_observed,US,FL,2024-11,cmu_1_5,756,673,0,83,3.905
+cmu,app_observed,US,FL,2024-12,cmu_1_5,681,619,0,62,3.894
+cmu,app_observed,US,FL,2025-01,cmu_1_5,675,606,0,69,3.89
+cmu,app_observed,US,FL,2025-02,cmu_1_5,594,541,0,53,3.941
+cmu,app_observed,US,FL,2025-03,cmu_1_5,282,237,0,45,3.656
+cmu,app_observed,US,FL,2025-04,cmu_1_5,149,91,0,58,2.631
+cmu,app_observed,US,FL,2025-05,cmu_1_5,113,84,0,29,3.044
+cmu,app_observed,US,FL,2025-06,cmu_1_5,156,126,0,30,3.359
+cmu,app_observed,US,FL,2025-07,cmu_1_5,195,158,0,37,3.626
+cmu,app_observed,US,FL,2025-08,cmu_1_5,191,158,0,33,3.545
+cmu,app_observed,US,FL,2025-09,cmu_1_5,191,165,0,26,3.759
+cmu,app_observed,US,FL,2025-10,cmu_1_5,150,120,0,30,3.393
+cmu,app_observed,US,FL,2025-11,cmu_1_5,440,412,0,28,4.182
+cmu,app_observed,US,FL,2025-12,cmu_1_5,330,310,0,20,4.094
+cmu,app_observed,US,FL,2026-01,cmu_1_5,310,286,0,24,4.052
+cmu,app_observed,US,FL,2026-02,cmu_1_5,205,183,0,22,3.976
+cmu,app_observed,US,FL,2026-03,cmu_1_5,141,114,0,27,3.638
+cmu,app_observed,US,FL,2026-04,cmu_1_5,160,134,0,26,3.638
+cmu,app_observed,US,FL,2026-05,cmu_1_5,86,61,0,25,3.174
+cmu,app_observed,US,FL,2026-06,cmu_1_5,72,52,0,20,3.083
+cmu,app_observed,US,FL,2026-07,cmu_1_5,102,76,0,26,3.294
+cmu,app_observed,US,FL,2026-08,cmu_1_5,97,70,0,27,3.206
+cmu,app_observed,US,FL,2026-09,cmu_1_5,158,138,0,20,3.981
+cmu,app_observed,US,FL,2026-10,cmu_1_5,162,139,0,23,3.765
+cmu,app_observed,US,FL,2026-11,cmu_1_5,405,382,0,23,4.19
+cmu,app_observed,US,FL,2026-12,cmu_1_5,209,190,0,19,4.072
+cmu,app_observed,US,GA,2018-06,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,GA,2019-01,cmu_1_5,3,0,0,3,1.0
+cmu,app_observed,US,GA,2019-02,cmu_1_5,3,1,0,2,1.333
+cmu,app_observed,US,GA,2019-03,cmu_1_5,16,6,0,10,1.5
+cmu,app_observed,US,GA,2019-04,cmu_1_5,71,28,0,43,1.887
+cmu,app_observed,US,GA,2019-05,cmu_1_5,52,29,0,23,2.135
+cmu,app_observed,US,GA,2019-06,cmu_1_5,45,18,0,27,1.956
+cmu,app_observed,US,GA,2019-07,cmu_1_5,44,14,0,30,1.773
+cmu,app_observed,US,GA,2019-08,cmu_1_5,47,26,0,21,2.085
+cmu,app_observed,US,GA,2019-09,cmu_1_5,68,51,0,17,2.868
+cmu,app_observed,US,GA,2019-10,cmu_1_5,71,49,0,22,2.732
+cmu,app_observed,US,GA,2019-11,cmu_1_5,26,18,0,8,2.769
+cmu,app_observed,US,GA,2019-12,cmu_1_5,30,13,0,17,1.933
+cmu,app_observed,US,GA,2020-01,cmu_1_5,27,15,0,12,2.148
+cmu,app_observed,US,GA,2020-02,cmu_1_5,18,8,0,10,2.056
+cmu,app_observed,US,GA,2020-03,cmu_1_5,17,10,0,7,2.471
+cmu,app_observed,US,GA,2020-04,cmu_1_5,40,31,0,9,2.825
+cmu,app_observed,US,GA,2020-05,cmu_1_5,47,45,0,2,3.936
+cmu,app_observed,US,GA,2020-06,cmu_1_5,38,37,0,1,4.0
+cmu,app_observed,US,GA,2020-07,cmu_1_5,39,38,0,1,3.821
+cmu,app_observed,US,GA,2020-08,cmu_1_5,14,11,0,3,2.929
+cmu,app_observed,US,GA,2020-09,cmu_1_5,15,14,0,1,3.0
+cmu,app_observed,US,GA,2020-10,cmu_1_5,28,27,0,1,3.321
+cmu,app_observed,US,GA,2020-11,cmu_1_5,23,21,0,2,3.478
+cmu,app_observed,US,GA,2020-12,cmu_1_5,41,39,0,2,3.488
+cmu,app_observed,US,GA,2021-01,cmu_1_5,29,26,0,3,3.414
+cmu,app_observed,US,GA,2021-02,cmu_1_5,20,19,0,1,3.2
+cmu,app_observed,US,GA,2021-03,cmu_1_5,18,18,0,0,3.889
+cmu,app_observed,US,GA,2021-04,cmu_1_5,14,14,0,0,3.5
+cmu,app_observed,US,GA,2021-05,cmu_1_5,13,12,0,1,3.231
+cmu,app_observed,US,GA,2021-06,cmu_1_5,10,8,0,2,3.2
+cmu,app_observed,US,GA,2021-07,cmu_1_5,5,5,0,0,4.0
+cmu,app_observed,US,GA,2021-08,cmu_1_5,20,19,0,1,4.0
+cmu,app_observed,US,GA,2021-09,cmu_1_5,37,36,0,1,3.811
+cmu,app_observed,US,GA,2021-10,cmu_1_5,39,38,0,1,3.667
+cmu,app_observed,US,GA,2021-11,cmu_1_5,110,108,0,2,3.745
+cmu,app_observed,US,GA,2021-12,cmu_1_5,36,34,0,2,3.5
+cmu,app_observed,US,GA,2022-01,cmu_1_5,96,93,0,3,3.76
+cmu,app_observed,US,GA,2022-02,cmu_1_5,94,91,0,3,3.734
+cmu,app_observed,US,GA,2022-03,cmu_1_5,138,135,0,3,3.841
+cmu,app_observed,US,GA,2022-04,cmu_1_5,163,161,0,2,3.988
+cmu,app_observed,US,GA,2022-05,cmu_1_5,130,124,0,6,3.815
+cmu,app_observed,US,GA,2022-06,cmu_1_5,98,94,0,4,3.796
+cmu,app_observed,US,GA,2022-07,cmu_1_5,128,122,0,6,3.977
+cmu,app_observed,US,GA,2022-08,cmu_1_5,125,122,0,3,3.984
+cmu,app_observed,US,GA,2022-09,cmu_1_5,70,70,0,0,3.7
+cmu,app_observed,US,GA,2022-10,cmu_1_5,70,70,0,0,3.929
+cmu,app_observed,US,GA,2022-11,cmu_1_5,57,53,0,4,3.579
+cmu,app_observed,US,GA,2022-12,cmu_1_5,111,109,0,2,4.099
+cmu,app_observed,US,GA,2023-01,cmu_1_5,199,194,0,5,4.06
+cmu,app_observed,US,GA,2023-02,cmu_1_5,118,114,0,4,3.966
+cmu,app_observed,US,GA,2023-03,cmu_1_5,126,122,0,4,3.976
+cmu,app_observed,US,GA,2023-04,cmu_1_5,106,102,0,4,3.934
+cmu,app_observed,US,GA,2023-05,cmu_1_5,65,65,0,0,4.185
+cmu,app_observed,US,GA,2023-06,cmu_1_5,54,53,0,1,3.907
+cmu,app_observed,US,GA,2023-07,cmu_1_5,50,50,0,0,3.96
+cmu,app_observed,US,GA,2023-08,cmu_1_5,30,27,0,3,3.567
+cmu,app_observed,US,GA,2023-09,cmu_1_5,22,22,0,0,3.909
+cmu,app_observed,US,GA,2023-10,cmu_1_5,20,20,0,0,4.0
+cmu,app_observed,US,GA,2023-11,cmu_1_5,15,14,0,1,3.6
+cmu,app_observed,US,GA,2023-12,cmu_1_5,6,6,0,0,3.833
+cmu,app_observed,US,GA,2024-01,cmu_1_5,12,9,0,3,2.75
+cmu,app_observed,US,GA,2024-02,cmu_1_5,22,20,0,2,3.591
+cmu,app_observed,US,GA,2024-03,cmu_1_5,27,26,0,1,3.667
+cmu,app_observed,US,GA,2024-04,cmu_1_5,33,32,0,1,3.697
+cmu,app_observed,US,GA,2024-05,cmu_1_5,27,26,0,1,3.556
+cmu,app_observed,US,GA,2024-06,cmu_1_5,27,27,0,0,3.926
+cmu,app_observed,US,GA,2024-07,cmu_1_5,21,20,0,1,4.19
+cmu,app_observed,US,GA,2024-08,cmu_1_5,52,49,0,3,4.0
+cmu,app_observed,US,GA,2024-09,cmu_1_5,32,31,0,1,3.938
+cmu,app_observed,US,GA,2024-10,cmu_1_5,50,50,0,0,4.16
+cmu,app_observed,US,GA,2024-11,cmu_1_5,22,22,0,0,4.318
+cmu,app_observed,US,GA,2024-12,cmu_1_5,16,16,0,0,4.188
+cmu,app_observed,US,GA,2025-01,cmu_1_5,16,14,0,2,4.063
+cmu,app_observed,US,GA,2025-02,cmu_1_5,38,37,0,1,3.974
+cmu,app_observed,US,GA,2025-03,cmu_1_5,37,37,0,0,4.108
+cmu,app_observed,US,GA,2025-04,cmu_1_5,15,15,0,0,3.933
+cmu,app_observed,US,GA,2025-05,cmu_1_5,20,20,0,0,4.1
+cmu,app_observed,US,GA,2025-06,cmu_1_5,7,7,0,0,3.571
+cmu,app_observed,US,GA,2025-07,cmu_1_5,10,9,0,1,3.7
+cmu,app_observed,US,GA,2025-08,cmu_1_5,3,3,0,0,3.0
+cmu,app_observed,US,GA,2025-09,cmu_1_5,9,9,0,0,3.778
+cmu,app_observed,US,GA,2025-10,cmu_1_5,5,5,0,0,4.0
+cmu,app_observed,US,GA,2025-11,cmu_1_5,9,9,0,0,4.111
+cmu,app_observed,US,GA,2025-12,cmu_1_5,9,9,0,0,3.778
+cmu,app_observed,US,GA,2026-01,cmu_1_5,14,14,0,0,4.571
+cmu,app_observed,US,GA,2026-02,cmu_1_5,14,14,0,0,3.571
+cmu,app_observed,US,GA,2026-03,cmu_1_5,21,21,0,0,3.857
+cmu,app_observed,US,GA,2026-04,cmu_1_5,9,9,0,0,3.889
+cmu,app_observed,US,GA,2026-05,cmu_1_5,10,10,0,0,3.7
+cmu,app_observed,US,GA,2026-06,cmu_1_5,11,11,0,0,2.909
+cmu,app_observed,US,GA,2026-07,cmu_1_5,26,25,0,1,3.192
+cmu,app_observed,US,GA,2026-08,cmu_1_5,11,10,0,1,3.364
+cmu,app_observed,US,GA,2026-09,cmu_1_5,12,12,0,0,3.583
+cmu,app_observed,US,GA,2026-10,cmu_1_5,18,17,0,1,4.0
+cmu,app_observed,US,GA,2026-11,cmu_1_5,17,17,0,0,4.0
+cmu,app_observed,US,GA,2026-12,cmu_1_5,4,4,0,0,4.25
+cmu,app_observed,US,HI,2019-10,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,HI,2019-11,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,HI,2021-02,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,HI,2024-11,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,HI,2025-06,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,HI,2026-01,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,IA,2018-05,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,IA,2019-05,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,IA,2021-10,cmu_1_5,7,5,0,2,2.857
+cmu,app_observed,US,IA,2022-09,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,IA,2022-10,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,IA,2023-06,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,IA,2023-09,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,IA,2023-11,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,IA,2024-01,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,IA,2024-03,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,IA,2024-06,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,IA,2024-07,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,IA,2024-08,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,IA,2024-09,cmu_1_5,3,3,0,0,4.0
+cmu,app_observed,US,IA,2024-10,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,IA,2025-02,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,IA,2025-06,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,IA,2025-08,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,IA,2026-05,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,IA,2026-08,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,IA,2026-10,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,IA,2026-11,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,IL,2018-06,cmu_1_5,2,1,0,1,1.5
+cmu,app_observed,US,IL,2019-07,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,IL,2019-08,cmu_1_5,8,6,0,2,2.875
+cmu,app_observed,US,IL,2019-09,cmu_1_5,28,25,0,3,3.571
+cmu,app_observed,US,IL,2019-10,cmu_1_5,5,5,0,0,3.6
+cmu,app_observed,US,IL,2019-11,cmu_1_5,5,5,0,0,4.4
+cmu,app_observed,US,IL,2019-12,cmu_1_5,5,5,0,0,4.4
+cmu,app_observed,US,IL,2020-01,cmu_1_5,3,3,0,0,5.0
+cmu,app_observed,US,IL,2020-02,cmu_1_5,6,3,0,3,3.0
+cmu,app_observed,US,IL,2020-03,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,IL,2020-04,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,US,IL,2020-05,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,IL,2020-06,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,IL,2021-02,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,IL,2021-04,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,IL,2021-05,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,IL,2021-09,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,IL,2021-12,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,IL,2022-04,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,IL,2022-06,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,IL,2022-08,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,IL,2022-09,cmu_1_5,10,2,0,8,1.3
+cmu,app_observed,US,IL,2022-10,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,IL,2022-11,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,IL,2023-02,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,IL,2023-06,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,IL,2023-09,cmu_1_5,3,1,0,2,2.0
+cmu,app_observed,US,IL,2023-10,cmu_1_5,3,3,0,0,3.333
+cmu,app_observed,US,IL,2023-11,cmu_1_5,2,2,0,0,4.5
+cmu,app_observed,US,IL,2023-12,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,IL,2024-01,cmu_1_5,3,0,0,3,1.0
+cmu,app_observed,US,IL,2024-02,cmu_1_5,3,2,0,1,2.333
+cmu,app_observed,US,IL,2024-03,cmu_1_5,2,1,0,1,3.0
+cmu,app_observed,US,IL,2024-04,cmu_1_5,3,3,0,0,5.0
+cmu,app_observed,US,IL,2024-05,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,IL,2024-06,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,IL,2024-07,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,IL,2024-09,cmu_1_5,5,5,0,0,3.6
+cmu,app_observed,US,IL,2024-10,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,IL,2024-11,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,IL,2024-12,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,IL,2025-01,cmu_1_5,3,2,0,1,2.667
+cmu,app_observed,US,IL,2025-02,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,IL,2025-03,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,IL,2025-04,cmu_1_5,2,2,0,0,4.5
+cmu,app_observed,US,IL,2025-05,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,IL,2025-06,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,IL,2025-07,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,IL,2025-08,cmu_1_5,4,4,0,0,3.75
+cmu,app_observed,US,IL,2025-09,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,IL,2025-10,cmu_1_5,4,3,0,1,3.0
+cmu,app_observed,US,IL,2025-11,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,IL,2025-12,cmu_1_5,3,3,0,0,4.333
+cmu,app_observed,US,IL,2026-01,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,IL,2026-02,cmu_1_5,2,2,0,0,4.5
+cmu,app_observed,US,IL,2026-03,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,IL,2026-04,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,IL,2026-06,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,IL,2026-07,cmu_1_5,3,3,0,0,3.333
+cmu,app_observed,US,IL,2026-10,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,IL,2026-12,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,IN,2016-12,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,IN,2017-11,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,IN,2018-03,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,IN,2019-04,cmu_1_5,5,5,0,0,3.2
+cmu,app_observed,US,IN,2019-07,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,IN,2019-08,cmu_1_5,3,2,0,1,2.667
+cmu,app_observed,US,IN,2020-03,cmu_1_5,6,4,0,2,3.167
+cmu,app_observed,US,IN,2020-04,cmu_1_5,3,3,0,0,4.0
+cmu,app_observed,US,IN,2020-05,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,IN,2020-09,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,IN,2020-10,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,IN,2020-11,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,US,IN,2021-02,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,IN,2021-05,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,US,IN,2021-07,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,IN,2021-08,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,IN,2021-10,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,IN,2021-11,cmu_1_5,3,2,0,1,3.333
+cmu,app_observed,US,IN,2022-03,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,IN,2022-04,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,IN,2022-10,cmu_1_5,7,7,0,0,3.714
+cmu,app_observed,US,IN,2022-11,cmu_1_5,2,2,0,0,4.5
+cmu,app_observed,US,IN,2023-02,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,IN,2023-04,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,IN,2023-05,cmu_1_5,2,2,0,0,4.5
+cmu,app_observed,US,IN,2023-06,cmu_1_5,4,3,0,1,3.25
+cmu,app_observed,US,IN,2023-07,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,IN,2023-08,cmu_1_5,4,4,0,0,3.75
+cmu,app_observed,US,IN,2023-09,cmu_1_5,6,5,0,1,2.833
+cmu,app_observed,US,IN,2023-10,cmu_1_5,20,19,0,1,4.05
+cmu,app_observed,US,IN,2023-11,cmu_1_5,8,8,0,0,3.875
+cmu,app_observed,US,IN,2023-12,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,IN,2024-01,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,IN,2024-02,cmu_1_5,2,1,0,1,3.0
+cmu,app_observed,US,IN,2024-03,cmu_1_5,4,3,0,1,3.0
+cmu,app_observed,US,IN,2024-04,cmu_1_5,3,2,0,1,3.667
+cmu,app_observed,US,IN,2024-05,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,IN,2024-06,cmu_1_5,4,3,0,1,3.0
+cmu,app_observed,US,IN,2024-08,cmu_1_5,4,2,0,2,2.25
+cmu,app_observed,US,IN,2024-09,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,IN,2024-10,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,IN,2024-12,cmu_1_5,3,3,0,0,4.0
+cmu,app_observed,US,IN,2025-01,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,IN,2025-02,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,IN,2025-03,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,IN,2025-04,cmu_1_5,2,2,0,0,4.5
+cmu,app_observed,US,IN,2025-05,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,IN,2025-06,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,IN,2025-07,cmu_1_5,4,4,0,0,3.0
+cmu,app_observed,US,IN,2025-09,cmu_1_5,4,3,0,1,2.5
+cmu,app_observed,US,IN,2025-10,cmu_1_5,5,1,0,4,1.4
+cmu,app_observed,US,IN,2025-11,cmu_1_5,3,1,0,2,2.0
+cmu,app_observed,US,IN,2025-12,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,IN,2026-01,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,IN,2026-02,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,IN,2026-03,cmu_1_5,3,3,0,0,4.0
+cmu,app_observed,US,IN,2026-06,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,IN,2026-07,cmu_1_5,4,4,0,0,3.75
+cmu,app_observed,US,IN,2026-08,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,IN,2026-09,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,IN,2026-10,cmu_1_5,4,4,0,0,3.75
+cmu,app_observed,US,IN,2026-11,cmu_1_5,3,3,0,0,4.333
+cmu,app_observed,US,IN,2026-12,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,Jefferson County,2017-03,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,Jefferson County,2017-05,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,Jefferson County,2017-11,cmu_1_5,8,4,0,4,2.125
+cmu,app_observed,US,Jefferson County,2018-01,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,Jefferson County,2018-03,cmu_1_5,5,4,0,1,2.2
+cmu,app_observed,US,Jefferson County,2018-04,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,Jefferson County,2018-05,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,Jefferson County,2018-06,cmu_1_5,10,6,0,4,2.2
+cmu,app_observed,US,Jefferson County,2018-07,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,Jefferson County,2019-01,cmu_1_5,3,0,0,3,1.0
+cmu,app_observed,US,Jefferson County,2019-02,cmu_1_5,10,0,0,10,1.0
+cmu,app_observed,US,Jefferson County,2019-03,cmu_1_5,28,17,0,11,2.643
+cmu,app_observed,US,Jefferson County,2019-04,cmu_1_5,59,50,0,9,3.678
+cmu,app_observed,US,Jefferson County,2019-05,cmu_1_5,77,39,0,38,2.675
+cmu,app_observed,US,Jefferson County,2019-06,cmu_1_5,78,47,0,31,2.808
+cmu,app_observed,US,Jefferson County,2019-07,cmu_1_5,60,37,0,23,2.817
+cmu,app_observed,US,Jefferson County,2019-08,cmu_1_5,77,58,0,19,3.169
+cmu,app_observed,US,Jefferson County,2019-09,cmu_1_5,125,114,0,11,3.56
+cmu,app_observed,US,Jefferson County,2019-10,cmu_1_5,69,66,0,3,3.797
+cmu,app_observed,US,Jefferson County,2019-11,cmu_1_5,27,20,0,7,3.148
+cmu,app_observed,US,Jefferson County,2019-12,cmu_1_5,30,25,0,5,3.333
+cmu,app_observed,US,Jefferson County,2020-01,cmu_1_5,23,16,0,7,2.522
+cmu,app_observed,US,Jefferson County,2020-02,cmu_1_5,22,18,0,4,3.364
+cmu,app_observed,US,Jefferson County,2020-03,cmu_1_5,70,53,0,17,3.143
+cmu,app_observed,US,Jefferson County,2020-04,cmu_1_5,53,45,0,8,3.208
+cmu,app_observed,US,Jefferson County,2020-05,cmu_1_5,45,33,0,12,3.111
+cmu,app_observed,US,Jefferson County,2020-06,cmu_1_5,54,42,0,12,3.259
+cmu,app_observed,US,Jefferson County,2020-07,cmu_1_5,39,28,0,11,3.051
+cmu,app_observed,US,Jefferson County,2020-08,cmu_1_5,50,35,0,15,2.98
+cmu,app_observed,US,Jefferson County,2020-09,cmu_1_5,59,46,0,13,3.271
+cmu,app_observed,US,Jefferson County,2020-10,cmu_1_5,75,58,0,17,3.24
+cmu,app_observed,US,Jefferson County,2020-11,cmu_1_5,45,36,0,9,3.6
+cmu,app_observed,US,Jefferson County,2020-12,cmu_1_5,39,30,0,9,3.641
+cmu,app_observed,US,Jefferson County,2021-01,cmu_1_5,38,25,0,13,2.974
+cmu,app_observed,US,Jefferson County,2021-02,cmu_1_5,38,30,0,8,3.316
+cmu,app_observed,US,Jefferson County,2021-03,cmu_1_5,45,33,0,12,2.956
+cmu,app_observed,US,Jefferson County,2021-04,cmu_1_5,26,18,0,8,2.846
+cmu,app_observed,US,Jefferson County,2021-05,cmu_1_5,29,20,0,9,3.103
+cmu,app_observed,US,Jefferson County,2021-06,cmu_1_5,61,55,0,6,3.689
+cmu,app_observed,US,Jefferson County,2021-07,cmu_1_5,20,18,0,2,3.35
+cmu,app_observed,US,Jefferson County,2021-08,cmu_1_5,41,40,0,1,3.707
+cmu,app_observed,US,Jefferson County,2021-09,cmu_1_5,33,31,0,2,4.212
+cmu,app_observed,US,Jefferson County,2021-10,cmu_1_5,61,56,0,5,3.738
+cmu,app_observed,US,Jefferson County,2021-11,cmu_1_5,66,63,0,3,3.909
+cmu,app_observed,US,Jefferson County,2021-12,cmu_1_5,34,32,0,2,3.794
+cmu,app_observed,US,Jefferson County,2022-01,cmu_1_5,16,12,0,4,3.188
+cmu,app_observed,US,Jefferson County,2022-02,cmu_1_5,26,22,0,4,3.577
+cmu,app_observed,US,Jefferson County,2022-03,cmu_1_5,34,33,0,1,3.912
+cmu,app_observed,US,Jefferson County,2022-04,cmu_1_5,34,34,0,0,3.765
+cmu,app_observed,US,Jefferson County,2022-05,cmu_1_5,35,32,0,3,3.514
+cmu,app_observed,US,Jefferson County,2022-06,cmu_1_5,71,66,0,5,3.887
+cmu,app_observed,US,Jefferson County,2022-07,cmu_1_5,19,17,0,2,3.526
+cmu,app_observed,US,Jefferson County,2022-08,cmu_1_5,54,50,0,4,3.648
+cmu,app_observed,US,Jefferson County,2022-09,cmu_1_5,291,250,0,41,3.787
+cmu,app_observed,US,Jefferson County,2022-10,cmu_1_5,525,514,0,11,4.215
+cmu,app_observed,US,Jefferson County,2022-11,cmu_1_5,253,248,0,5,4.348
+cmu,app_observed,US,Jefferson County,2022-12,cmu_1_5,95,89,0,6,4.074
+cmu,app_observed,US,Jefferson County,2023-01,cmu_1_5,77,72,0,5,3.922
+cmu,app_observed,US,Jefferson County,2023-02,cmu_1_5,56,52,0,4,3.946
+cmu,app_observed,US,Jefferson County,2023-03,cmu_1_5,59,58,0,1,4.203
+cmu,app_observed,US,Jefferson County,2023-04,cmu_1_5,112,106,0,6,3.964
+cmu,app_observed,US,Jefferson County,2023-05,cmu_1_5,160,156,0,4,4.231
+cmu,app_observed,US,Jefferson County,2023-06,cmu_1_5,271,263,0,8,4.207
+cmu,app_observed,US,Jefferson County,2023-07,cmu_1_5,130,127,0,3,4.146
+cmu,app_observed,US,Jefferson County,2023-08,cmu_1_5,303,297,0,6,4.459
+cmu,app_observed,US,Jefferson County,2023-09,cmu_1_5,693,673,0,20,4.261
+cmu,app_observed,US,Jefferson County,2023-10,cmu_1_5,787,764,1,22,4.379
+cmu,app_observed,US,Jefferson County,2023-11,cmu_1_5,524,512,0,12,4.41
+cmu,app_observed,US,Jefferson County,2023-12,cmu_1_5,274,259,0,15,4.259
+cmu,app_observed,US,Jefferson County,2024-01,cmu_1_5,114,92,0,22,3.684
+cmu,app_observed,US,Jefferson County,2024-02,cmu_1_5,171,163,0,8,4.0
+cmu,app_observed,US,Jefferson County,2024-03,cmu_1_5,145,124,0,21,3.828
+cmu,app_observed,US,Jefferson County,2024-04,cmu_1_5,143,119,0,24,3.839
+cmu,app_observed,US,Jefferson County,2024-05,cmu_1_5,224,205,0,19,4.089
+cmu,app_observed,US,Jefferson County,2024-06,cmu_1_5,338,323,0,15,4.331
+cmu,app_observed,US,Jefferson County,2024-07,cmu_1_5,126,98,0,28,3.587
+cmu,app_observed,US,Jefferson County,2024-08,cmu_1_5,169,147,0,22,4.0
+cmu,app_observed,US,Jefferson County,2024-09,cmu_1_5,149,148,0,1,4.295
+cmu,app_observed,US,Jefferson County,2024-10,cmu_1_5,243,241,0,2,4.267
+cmu,app_observed,US,Jefferson County,2024-11,cmu_1_5,121,119,0,2,4.248
+cmu,app_observed,US,Jefferson County,2024-12,cmu_1_5,71,69,0,2,4.169
+cmu,app_observed,US,Jefferson County,2025-01,cmu_1_5,57,57,0,0,4.246
+cmu,app_observed,US,Jefferson County,2025-02,cmu_1_5,85,85,0,0,4.282
+cmu,app_observed,US,Jefferson County,2025-03,cmu_1_5,93,92,0,1,4.376
+cmu,app_observed,US,Jefferson County,2025-04,cmu_1_5,82,80,0,2,4.183
+cmu,app_observed,US,Jefferson County,2025-05,cmu_1_5,81,80,0,1,4.0
+cmu,app_observed,US,Jefferson County,2025-06,cmu_1_5,86,83,0,3,4.14
+cmu,app_observed,US,Jefferson County,2025-07,cmu_1_5,72,69,0,3,4.111
+cmu,app_observed,US,Jefferson County,2025-08,cmu_1_5,125,125,0,0,4.176
+cmu,app_observed,US,Jefferson County,2025-09,cmu_1_5,173,171,0,2,4.214
+cmu,app_observed,US,Jefferson County,2025-10,cmu_1_5,154,152,0,2,4.364
+cmu,app_observed,US,Jefferson County,2025-11,cmu_1_5,102,98,0,4,4.196
+cmu,app_observed,US,Jefferson County,2025-12,cmu_1_5,83,83,0,0,4.265
+cmu,app_observed,US,Jefferson County,2026-01,cmu_1_5,81,81,0,0,4.321
+cmu,app_observed,US,Jefferson County,2026-02,cmu_1_5,77,72,0,5,4.0
+cmu,app_observed,US,Jefferson County,2026-03,cmu_1_5,75,73,0,2,3.973
+cmu,app_observed,US,Jefferson County,2026-04,cmu_1_5,121,111,0,10,4.066
+cmu,app_observed,US,Jefferson County,2026-05,cmu_1_5,133,126,0,7,4.188
+cmu,app_observed,US,Jefferson County,2026-06,cmu_1_5,120,117,0,3,4.075
+cmu,app_observed,US,Jefferson County,2026-07,cmu_1_5,112,111,0,1,4.188
+cmu,app_observed,US,Jefferson County,2026-08,cmu_1_5,120,114,0,6,3.875
+cmu,app_observed,US,Jefferson County,2026-09,cmu_1_5,181,164,0,17,3.735
+cmu,app_observed,US,Jefferson County,2026-10,cmu_1_5,192,180,0,12,4.042
+cmu,app_observed,US,Jefferson County,2026-11,cmu_1_5,204,191,0,13,4.25
+cmu,app_observed,US,Jefferson County,2026-12,cmu_1_5,116,114,0,2,4.302
+cmu,app_observed,US,KS,2019-04,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,KS,2019-08,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,KS,2020-04,cmu_1_5,11,5,0,6,2.273
+cmu,app_observed,US,KS,2020-12,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,KS,2023-03,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,KS,2023-10,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,KS,2024-01,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,KS,2024-11,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,KS,2024-12,cmu_1_5,5,5,0,0,4.2
+cmu,app_observed,US,KS,2026-02,cmu_1_5,2,1,0,1,3.0
+cmu,app_observed,US,KS,2026-11,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,KY,2019-04,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,KY,2019-05,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,KY,2019-06,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,KY,2019-08,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,KY,2019-09,cmu_1_5,3,0,0,3,1.0
+cmu,app_observed,US,KY,2020-01,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,KY,2020-03,cmu_1_5,3,0,0,3,1.0
+cmu,app_observed,US,KY,2020-04,cmu_1_5,5,5,0,0,3.0
+cmu,app_observed,US,KY,2021-06,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,KY,2021-09,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,KY,2021-11,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,KY,2022-05,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,KY,2022-06,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,KY,2022-07,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,KY,2022-09,cmu_1_5,5,2,0,3,1.8
+cmu,app_observed,US,KY,2022-10,cmu_1_5,3,2,0,1,3.0
+cmu,app_observed,US,KY,2022-11,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,KY,2023-01,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,KY,2023-02,cmu_1_5,5,3,0,2,3.0
+cmu,app_observed,US,KY,2023-03,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,KY,2023-04,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,KY,2023-05,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,KY,2023-08,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,KY,2023-09,cmu_1_5,3,2,0,1,3.333
+cmu,app_observed,US,KY,2023-10,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,KY,2023-12,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,KY,2024-01,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,KY,2024-02,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,KY,2024-04,cmu_1_5,3,2,0,1,2.333
+cmu,app_observed,US,KY,2024-06,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,KY,2024-08,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,KY,2024-09,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,KY,2024-11,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,KY,2025-03,cmu_1_5,5,5,0,0,4.2
+cmu,app_observed,US,KY,2025-04,cmu_1_5,3,3,0,0,4.0
+cmu,app_observed,US,KY,2025-05,cmu_1_5,3,3,0,0,4.0
+cmu,app_observed,US,KY,2025-06,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,KY,2025-08,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,KY,2025-09,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,KY,2025-11,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,KY,2026-01,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,KY,2026-02,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,KY,2026-03,cmu_1_5,6,4,0,2,3.167
+cmu,app_observed,US,KY,2026-04,cmu_1_5,4,4,0,0,3.5
+cmu,app_observed,US,KY,2026-05,cmu_1_5,3,2,0,1,3.0
+cmu,app_observed,US,KY,2026-06,cmu_1_5,15,12,0,3,2.8
+cmu,app_observed,US,KY,2026-07,cmu_1_5,16,14,0,2,2.375
+cmu,app_observed,US,KY,2026-08,cmu_1_5,12,9,0,3,2.083
+cmu,app_observed,US,KY,2026-09,cmu_1_5,12,7,0,5,1.833
+cmu,app_observed,US,KY,2026-10,cmu_1_5,11,7,0,4,1.909
+cmu,app_observed,US,KY,2026-11,cmu_1_5,8,6,0,2,2.375
+cmu,app_observed,US,KY,2026-12,cmu_1_5,9,7,0,2,2.444
+cmu,app_observed,US,LA,2016-08,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,US,LA,2017-07,cmu_1_5,4,4,0,0,4.75
+cmu,app_observed,US,LA,2018-11,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,LA,2021-07,cmu_1_5,6,6,0,0,4.333
+cmu,app_observed,US,LA,2021-08,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,LA,2022-01,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,LA,2022-02,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,LA,2022-03,cmu_1_5,3,1,0,2,2.0
+cmu,app_observed,US,LA,2022-04,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,LA,2022-05,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,LA,2022-07,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,LA,2022-08,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,LA,2022-11,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,LA,2022-12,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,LA,2023-01,cmu_1_5,4,3,0,1,2.75
+cmu,app_observed,US,LA,2023-05,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,LA,2023-06,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,LA,2023-10,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,LA,2023-11,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,LA,2024-03,cmu_1_5,5,4,0,1,3.0
+cmu,app_observed,US,LA,2024-04,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,LA,2024-05,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,LA,2024-06,cmu_1_5,4,3,0,1,2.5
+cmu,app_observed,US,LA,2024-07,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,LA,2024-08,cmu_1_5,2,2,0,0,4.5
+cmu,app_observed,US,LA,2024-09,cmu_1_5,4,4,0,0,4.5
+cmu,app_observed,US,LA,2024-10,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,LA,2024-11,cmu_1_5,5,5,0,0,3.6
+cmu,app_observed,US,LA,2024-12,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,LA,2025-01,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,LA,2025-02,cmu_1_5,3,3,0,0,4.333
+cmu,app_observed,US,LA,2025-03,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,LA,2025-09,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,LA,2025-10,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,LA,2025-11,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,LA,2026-01,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,LA,2026-02,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,LA,2026-04,cmu_1_5,2,2,0,0,4.5
+cmu,app_observed,US,LA,2026-07,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,LA,2026-09,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,LA,2026-10,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,LA,2026-11,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,MA,2016-09,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,MA,2017-07,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,MA,2017-09,cmu_1_5,2,1,0,1,1.5
+cmu,app_observed,US,MA,2019-04,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,MA,2019-05,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,MA,2020-05,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,MA,2021-06,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,MA,2021-07,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,MA,2021-08,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,MA,2022-07,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,MA,2022-11,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,MA,2023-05,cmu_1_5,10,8,0,2,2.4
+cmu,app_observed,US,MA,2023-06,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,MA,2023-07,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,MA,2023-08,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,MA,2024-01,cmu_1_5,3,1,0,2,1.667
+cmu,app_observed,US,MA,2024-06,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,MA,2024-07,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,MA,2024-09,cmu_1_5,3,2,0,1,2.333
+cmu,app_observed,US,MA,2024-11,cmu_1_5,3,3,0,0,3.333
+cmu,app_observed,US,MA,2024-12,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,MA,2025-02,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,MA,2025-08,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,MA,2025-09,cmu_1_5,6,5,0,1,3.333
+cmu,app_observed,US,MA,2025-10,cmu_1_5,5,5,0,0,2.8
+cmu,app_observed,US,MA,2025-11,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,MA,2026-03,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,MA,2026-04,cmu_1_5,8,8,0,0,3.625
+cmu,app_observed,US,MA,2026-05,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,MA,2026-06,cmu_1_5,4,4,0,0,4.75
+cmu,app_observed,US,MA,2026-08,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,MA,2026-10,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,MA,2026-11,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,US,MD,2020-08,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,MD,2024-10,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,MD,2026-02,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,ME,2019-05,cmu_1_5,4,3,0,1,2.5
+cmu,app_observed,US,ME,2019-06,cmu_1_5,43,30,0,13,2.814
+cmu,app_observed,US,ME,2019-07,cmu_1_5,64,61,0,3,3.828
+cmu,app_observed,US,ME,2019-08,cmu_1_5,78,69,0,9,3.474
+cmu,app_observed,US,ME,2019-09,cmu_1_5,92,89,0,3,3.707
+cmu,app_observed,US,ME,2019-10,cmu_1_5,35,34,0,1,3.771
+cmu,app_observed,US,ME,2019-11,cmu_1_5,23,22,0,1,3.696
+cmu,app_observed,US,ME,2019-12,cmu_1_5,12,12,0,0,3.833
+cmu,app_observed,US,ME,2020-01,cmu_1_5,4,4,0,0,3.5
+cmu,app_observed,US,ME,2020-02,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,ME,2020-03,cmu_1_5,44,44,0,0,4.091
+cmu,app_observed,US,ME,2020-04,cmu_1_5,62,61,0,1,3.774
+cmu,app_observed,US,ME,2020-05,cmu_1_5,195,191,0,4,3.723
+cmu,app_observed,US,ME,2020-06,cmu_1_5,246,238,0,8,3.805
+cmu,app_observed,US,ME,2020-07,cmu_1_5,196,190,0,6,3.755
+cmu,app_observed,US,ME,2020-08,cmu_1_5,282,264,0,18,3.709
+cmu,app_observed,US,ME,2020-09,cmu_1_5,168,159,0,9,3.512
+cmu,app_observed,US,ME,2020-10,cmu_1_5,108,107,0,1,3.685
+cmu,app_observed,US,ME,2020-11,cmu_1_5,171,167,1,3,3.842
+cmu,app_observed,US,ME,2020-12,cmu_1_5,62,62,0,0,3.726
+cmu,app_observed,US,ME,2021-01,cmu_1_5,14,12,0,2,3.214
+cmu,app_observed,US,ME,2021-02,cmu_1_5,8,8,0,0,3.75
+cmu,app_observed,US,ME,2021-03,cmu_1_5,94,94,0,0,3.936
+cmu,app_observed,US,ME,2021-04,cmu_1_5,230,216,0,14,3.743
+cmu,app_observed,US,ME,2021-05,cmu_1_5,180,168,0,12,3.511
+cmu,app_observed,US,ME,2021-06,cmu_1_5,110,103,0,7,3.636
+cmu,app_observed,US,ME,2021-07,cmu_1_5,124,122,0,2,3.871
+cmu,app_observed,US,ME,2021-08,cmu_1_5,122,121,0,1,3.795
+cmu,app_observed,US,ME,2021-09,cmu_1_5,117,113,0,4,3.821
+cmu,app_observed,US,ME,2021-10,cmu_1_5,37,35,0,2,3.649
+cmu,app_observed,US,ME,2021-11,cmu_1_5,46,45,0,1,3.935
+cmu,app_observed,US,ME,2021-12,cmu_1_5,43,42,0,1,3.674
+cmu,app_observed,US,ME,2022-01,cmu_1_5,18,15,0,3,2.889
+cmu,app_observed,US,ME,2022-02,cmu_1_5,10,9,0,1,3.3
+cmu,app_observed,US,ME,2022-03,cmu_1_5,18,15,0,3,3.167
+cmu,app_observed,US,ME,2022-04,cmu_1_5,23,21,0,2,3.522
+cmu,app_observed,US,ME,2022-05,cmu_1_5,18,18,0,0,3.833
+cmu,app_observed,US,ME,2022-06,cmu_1_5,28,27,0,1,3.286
+cmu,app_observed,US,ME,2022-07,cmu_1_5,52,51,0,1,3.577
+cmu,app_observed,US,ME,2022-08,cmu_1_5,65,64,0,1,3.631
+cmu,app_observed,US,ME,2022-09,cmu_1_5,52,49,0,3,3.808
+cmu,app_observed,US,ME,2022-10,cmu_1_5,59,59,0,0,3.864
+cmu,app_observed,US,ME,2022-11,cmu_1_5,30,30,0,0,3.867
+cmu,app_observed,US,ME,2022-12,cmu_1_5,19,19,0,0,4.105
+cmu,app_observed,US,ME,2023-01,cmu_1_5,22,21,0,1,3.591
+cmu,app_observed,US,ME,2023-02,cmu_1_5,10,10,0,0,4.0
+cmu,app_observed,US,ME,2023-03,cmu_1_5,9,9,0,0,3.778
+cmu,app_observed,US,ME,2023-04,cmu_1_5,54,54,0,0,3.889
+cmu,app_observed,US,ME,2023-05,cmu_1_5,30,29,0,1,3.533
+cmu,app_observed,US,ME,2023-06,cmu_1_5,95,95,0,0,4.0
+cmu,app_observed,US,ME,2023-07,cmu_1_5,40,39,0,1,3.7
+cmu,app_observed,US,ME,2023-08,cmu_1_5,54,53,0,1,3.889
+cmu,app_observed,US,ME,2023-09,cmu_1_5,56,56,0,0,3.875
+cmu,app_observed,US,ME,2023-10,cmu_1_5,24,22,0,2,3.875
+cmu,app_observed,US,ME,2023-11,cmu_1_5,6,5,0,1,2.833
+cmu,app_observed,US,ME,2023-12,cmu_1_5,8,8,0,0,4.0
+cmu,app_observed,US,ME,2024-01,cmu_1_5,6,6,0,0,3.667
+cmu,app_observed,US,ME,2024-02,cmu_1_5,12,12,0,0,4.0
+cmu,app_observed,US,ME,2024-03,cmu_1_5,11,10,0,1,3.818
+cmu,app_observed,US,ME,2024-04,cmu_1_5,14,14,0,0,3.643
+cmu,app_observed,US,ME,2024-05,cmu_1_5,23,23,0,0,3.739
+cmu,app_observed,US,ME,2024-06,cmu_1_5,36,36,0,0,3.889
+cmu,app_observed,US,ME,2024-07,cmu_1_5,23,23,0,0,3.913
+cmu,app_observed,US,ME,2024-08,cmu_1_5,41,41,0,0,3.732
+cmu,app_observed,US,ME,2024-09,cmu_1_5,30,30,0,0,3.967
+cmu,app_observed,US,ME,2024-10,cmu_1_5,28,28,0,0,4.0
+cmu,app_observed,US,ME,2024-11,cmu_1_5,33,33,0,0,4.061
+cmu,app_observed,US,ME,2024-12,cmu_1_5,9,9,0,0,3.556
+cmu,app_observed,US,ME,2025-01,cmu_1_5,5,5,0,0,3.8
+cmu,app_observed,US,ME,2025-02,cmu_1_5,10,10,0,0,4.0
+cmu,app_observed,US,ME,2025-03,cmu_1_5,6,6,0,0,3.667
+cmu,app_observed,US,ME,2025-04,cmu_1_5,34,34,0,0,4.176
+cmu,app_observed,US,ME,2025-05,cmu_1_5,21,21,0,0,3.524
+cmu,app_observed,US,ME,2025-06,cmu_1_5,12,12,0,0,3.667
+cmu,app_observed,US,ME,2025-07,cmu_1_5,32,32,0,0,3.938
+cmu,app_observed,US,ME,2025-08,cmu_1_5,37,36,0,1,3.838
+cmu,app_observed,US,ME,2025-09,cmu_1_5,69,69,0,0,4.101
+cmu,app_observed,US,ME,2025-10,cmu_1_5,91,91,0,0,4.198
+cmu,app_observed,US,ME,2025-11,cmu_1_5,10,10,0,0,4.2
+cmu,app_observed,US,ME,2025-12,cmu_1_5,8,8,0,0,4.25
+cmu,app_observed,US,ME,2026-01,cmu_1_5,8,8,0,0,4.375
+cmu,app_observed,US,ME,2026-02,cmu_1_5,7,7,0,0,4.143
+cmu,app_observed,US,ME,2026-03,cmu_1_5,3,3,0,0,4.0
+cmu,app_observed,US,ME,2026-04,cmu_1_5,6,6,0,0,3.5
+cmu,app_observed,US,ME,2026-05,cmu_1_5,4,4,0,0,3.75
+cmu,app_observed,US,ME,2026-06,cmu_1_5,24,24,0,0,3.708
+cmu,app_observed,US,ME,2026-07,cmu_1_5,23,21,0,2,3.739
+cmu,app_observed,US,ME,2026-08,cmu_1_5,17,17,0,0,3.941
+cmu,app_observed,US,ME,2026-09,cmu_1_5,24,24,0,0,3.625
+cmu,app_observed,US,ME,2026-10,cmu_1_5,9,9,0,0,3.778
+cmu,app_observed,US,ME,2026-11,cmu_1_5,17,16,0,1,4.235
+cmu,app_observed,US,ME,2026-12,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,MI,2019-01,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,MI,2019-03,cmu_1_5,4,4,0,0,3.25
+cmu,app_observed,US,MI,2019-04,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,MI,2019-05,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,MI,2019-06,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,MI,2019-09,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,MI,2019-10,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,MI,2019-11,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,MI,2019-12,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,MI,2021-05,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,MI,2021-06,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,MI,2021-07,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,MI,2022-04,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,MI,2022-10,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,MI,2022-11,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,MI,2023-04,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,MI,2023-06,cmu_1_5,9,9,0,0,4.111
+cmu,app_observed,US,MI,2023-07,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,MI,2023-08,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,MI,2023-10,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,MI,2023-11,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,MI,2023-12,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,US,MI,2024-02,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,MI,2024-03,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,MI,2024-04,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,MI,2024-06,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,MI,2024-07,cmu_1_5,3,2,0,1,2.333
+cmu,app_observed,US,MI,2024-09,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,MI,2024-10,cmu_1_5,19,18,0,1,2.947
+cmu,app_observed,US,MI,2024-12,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,MI,2025-07,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,MI,2025-08,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,MI,2025-09,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,MI,2025-10,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,MI,2025-11,cmu_1_5,2,2,0,0,2.0
+cmu,app_observed,US,MI,2026-03,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,MI,2026-06,cmu_1_5,4,3,0,1,2.25
+cmu,app_observed,US,MI,2026-07,cmu_1_5,16,16,0,0,3.063
+cmu,app_observed,US,MI,2026-08,cmu_1_5,23,23,0,0,2.261
+cmu,app_observed,US,MI,2026-09,cmu_1_5,8,8,0,0,3.0
+cmu,app_observed,US,MI,2026-10,cmu_1_5,5,5,0,0,3.4
+cmu,app_observed,US,MI,2026-11,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,MI,2026-12,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,MN,2017-06,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,MN,2019-04,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,MN,2020-06,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,MN,2021-02,cmu_1_5,1,0,1,0,2.0
+cmu,app_observed,US,MN,2021-06,cmu_1_5,3,2,0,1,3.0
+cmu,app_observed,US,MN,2022-08,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,MN,2023-06,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,MN,2023-11,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,MN,2024-05,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,MN,2024-10,cmu_1_5,4,4,0,0,3.75
+cmu,app_observed,US,MN,2025-01,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,MN,2025-02,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,MN,2025-08,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,MN,2025-09,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,MN,2025-10,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,MN,2026-03,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,MO,2019-06,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,MO,2019-08,cmu_1_5,4,3,0,1,2.75
+cmu,app_observed,US,MO,2019-10,cmu_1_5,8,7,0,1,3.5
+cmu,app_observed,US,MO,2019-11,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,MO,2020-01,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,MO,2020-03,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,MO,2020-04,cmu_1_5,6,1,0,5,1.667
+cmu,app_observed,US,MO,2020-05,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,MO,2020-06,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,US,MO,2020-07,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,MO,2020-08,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,MO,2020-09,cmu_1_5,3,2,0,1,2.667
+cmu,app_observed,US,MO,2020-11,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,MO,2021-01,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,MO,2021-04,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,MO,2022-04,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,MO,2023-08,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,MO,2023-09,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,MO,2024-02,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,MO,2024-03,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,MO,2024-04,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,MO,2024-05,cmu_1_5,5,4,0,1,2.6
+cmu,app_observed,US,MO,2024-07,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,MO,2024-08,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,MO,2024-10,cmu_1_5,4,3,0,1,3.5
+cmu,app_observed,US,MO,2024-12,cmu_1_5,4,1,0,3,1.75
+cmu,app_observed,US,MO,2025-03,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,MO,2025-06,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,MO,2025-08,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,MO,2025-09,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,MO,2026-07,cmu_1_5,2,1,0,1,3.0
+cmu,app_observed,US,MO,2026-11,cmu_1_5,3,3,0,0,4.0
+cmu,app_observed,US,MO,2026-12,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,MS,2019-11,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,MS,2021-03,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,MS,2023-02,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,MS,2023-04,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,MS,2026-04,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,MS,2026-11,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,MT,2022-10,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,MT,2026-09,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,Maryland,2018-11,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,Maryland,2019-03,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,Maryland,2019-06,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,Maryland,2019-07,cmu_1_5,3,3,0,0,5.0
+cmu,app_observed,US,Maryland,2019-10,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,Maryland,2020-01,cmu_1_5,2,1,0,1,3.0
+cmu,app_observed,US,Maryland,2020-02,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,Maryland,2020-05,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,Maryland,2020-06,cmu_1_5,3,1,0,2,1.333
+cmu,app_observed,US,Maryland,2020-07,cmu_1_5,101,5,0,96,1.089
+cmu,app_observed,US,Maryland,2020-08,cmu_1_5,225,69,0,156,1.609
+cmu,app_observed,US,Maryland,2020-09,cmu_1_5,470,298,0,172,2.772
+cmu,app_observed,US,Maryland,2020-10,cmu_1_5,53,21,0,32,1.811
+cmu,app_observed,US,Maryland,2020-11,cmu_1_5,22,0,0,22,1.0
+cmu,app_observed,US,Maryland,2021-01,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,Maryland,2021-02,cmu_1_5,8,5,0,3,2.5
+cmu,app_observed,US,Maryland,2021-03,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,Maryland,2021-05,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,Maryland,2021-06,cmu_1_5,8,8,0,0,2.375
+cmu,app_observed,US,Maryland,2021-07,cmu_1_5,4,4,0,0,3.25
+cmu,app_observed,US,Maryland,2021-08,cmu_1_5,5,4,0,1,2.8
+cmu,app_observed,US,Maryland,2021-09,cmu_1_5,35,24,0,11,3.0
+cmu,app_observed,US,Maryland,2021-10,cmu_1_5,20,11,0,9,2.8
+cmu,app_observed,US,Maryland,2021-11,cmu_1_5,9,7,0,2,2.667
+cmu,app_observed,US,Maryland,2021-12,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,Maryland,2022-02,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,Maryland,2022-03,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,Maryland,2022-06,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,Maryland,2022-07,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,Maryland,2022-08,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,Maryland,2022-10,cmu_1_5,6,3,0,3,2.0
+cmu,app_observed,US,Maryland,2022-11,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,Maryland,2022-12,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,Maryland,2023-03,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,Maryland,2023-04,cmu_1_5,3,3,0,0,3.333
+cmu,app_observed,US,Maryland,2023-06,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,Maryland,2023-08,cmu_1_5,2,2,0,0,4.5
+cmu,app_observed,US,Maryland,2023-09,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,Maryland,2023-10,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,Maryland,2023-11,cmu_1_5,128,109,0,19,2.82
+cmu,app_observed,US,Maryland,2023-12,cmu_1_5,236,211,0,25,3.419
+cmu,app_observed,US,Maryland,2024-01,cmu_1_5,255,222,0,33,3.384
+cmu,app_observed,US,Maryland,2024-02,cmu_1_5,429,273,0,156,2.599
+cmu,app_observed,US,Maryland,2024-03,cmu_1_5,393,338,0,55,3.501
+cmu,app_observed,US,Maryland,2024-04,cmu_1_5,666,595,0,71,4.002
+cmu,app_observed,US,Maryland,2024-05,cmu_1_5,536,392,0,144,3.373
+cmu,app_observed,US,Maryland,2024-06,cmu_1_5,577,284,0,293,2.343
+cmu,app_observed,US,Maryland,2024-07,cmu_1_5,487,286,0,201,2.659
+cmu,app_observed,US,Maryland,2024-08,cmu_1_5,436,396,0,40,3.683
+cmu,app_observed,US,Maryland,2024-09,cmu_1_5,448,400,0,48,3.915
+cmu,app_observed,US,Maryland,2024-10,cmu_1_5,319,251,0,68,3.73
+cmu,app_observed,US,Maryland,2024-11,cmu_1_5,285,208,0,77,3.47
+cmu,app_observed,US,Maryland,2024-12,cmu_1_5,219,163,0,56,3.493
+cmu,app_observed,US,Maryland,2025-01,cmu_1_5,190,187,0,3,4.426
+cmu,app_observed,US,Maryland,2025-02,cmu_1_5,243,226,0,17,4.218
+cmu,app_observed,US,Maryland,2025-03,cmu_1_5,492,469,0,23,4.159
+cmu,app_observed,US,Maryland,2025-04,cmu_1_5,302,253,0,49,3.904
+cmu,app_observed,US,Maryland,2025-05,cmu_1_5,245,194,0,51,3.327
+cmu,app_observed,US,Maryland,2025-06,cmu_1_5,395,192,0,203,2.463
+cmu,app_observed,US,Maryland,2025-07,cmu_1_5,215,150,0,65,3.153
+cmu,app_observed,US,Maryland,2025-08,cmu_1_5,376,361,0,15,4.154
+cmu,app_observed,US,Maryland,2025-09,cmu_1_5,382,326,1,55,3.83
+cmu,app_observed,US,Maryland,2025-10,cmu_1_5,457,404,0,53,3.827
+cmu,app_observed,US,Maryland,2025-11,cmu_1_5,545,505,0,40,3.864
+cmu,app_observed,US,Maryland,2025-12,cmu_1_5,347,331,0,16,4.086
+cmu,app_observed,US,Maryland,2026-01,cmu_1_5,211,193,0,18,3.9
+cmu,app_observed,US,Maryland,2026-02,cmu_1_5,140,123,0,17,3.586
+cmu,app_observed,US,Maryland,2026-03,cmu_1_5,233,190,0,43,3.438
+cmu,app_observed,US,Maryland,2026-04,cmu_1_5,341,302,0,39,3.598
+cmu,app_observed,US,Maryland,2026-05,cmu_1_5,337,269,0,68,3.362
+cmu,app_observed,US,Maryland,2026-06,cmu_1_5,306,229,0,77,3.258
+cmu,app_observed,US,Maryland,2026-07,cmu_1_5,231,177,0,54,3.039
+cmu,app_observed,US,Maryland,2026-08,cmu_1_5,300,252,0,48,3.513
+cmu,app_observed,US,Maryland,2026-09,cmu_1_5,464,415,0,49,3.856
+cmu,app_observed,US,Maryland,2026-10,cmu_1_5,523,511,0,12,4.199
+cmu,app_observed,US,Maryland,2026-11,cmu_1_5,548,541,0,7,4.327
+cmu,app_observed,US,Maryland,2026-12,cmu_1_5,208,204,0,4,4.26
+cmu,app_observed,US,NC,2017-10,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,NC,2017-11,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,NC,2018-06,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,NC,2018-07,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,NC,2019-03,cmu_1_5,3,3,0,0,2.333
+cmu,app_observed,US,NC,2019-04,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,US,NC,2019-08,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,NC,2020-11,cmu_1_5,12,6,0,6,2.417
+cmu,app_observed,US,NC,2020-12,cmu_1_5,11,10,0,1,4.091
+cmu,app_observed,US,NC,2021-01,cmu_1_5,3,3,0,0,4.333
+cmu,app_observed,US,NC,2021-02,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NC,2021-03,cmu_1_5,4,4,0,0,4.0
+cmu,app_observed,US,NC,2021-04,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,NC,2021-06,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,NC,2021-08,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NC,2021-10,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,NC,2021-11,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,NC,2022-01,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,NC,2022-02,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,US,NC,2022-03,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,NC,2022-05,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,NC,2022-06,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NC,2022-09,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,NC,2022-10,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,NC,2023-02,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,NC,2023-03,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,NC,2023-09,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,NC,2023-11,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,NC,2024-02,cmu_1_5,12,3,0,9,1.75
+cmu,app_observed,US,NC,2024-05,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NC,2024-06,cmu_1_5,4,3,0,1,3.25
+cmu,app_observed,US,NC,2024-12,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NC,2025-06,cmu_1_5,4,3,0,1,3.5
+cmu,app_observed,US,NC,2025-10,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,NC,2026-04,cmu_1_5,4,4,0,0,3.75
+cmu,app_observed,US,NC,2026-05,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,NC,2026-06,cmu_1_5,2,1,0,1,1.5
+cmu,app_observed,US,NC,2026-07,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,NC,2026-09,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NC,2026-10,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,NE,2022-02,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,NE,2024-03,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,NE,2024-10,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NE,2025-07,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,NE,2025-12,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,NE,2026-06,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,NH,2017-07,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,NH,2018-04,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,NH,2021-01,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,NH,2021-06,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,NH,2021-07,cmu_1_5,4,4,0,0,3.5
+cmu,app_observed,US,NH,2021-08,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,NH,2021-10,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,US,NH,2021-12,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,NH,2022-02,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,NH,2023-02,cmu_1_5,3,3,0,0,4.333
+cmu,app_observed,US,NH,2023-04,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,NH,2023-08,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,NH,2024-06,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,NH,2024-11,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,NH,2024-12,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,NH,2026-05,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,NH,2026-06,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,NH,2026-11,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,US,NJ,2017-08,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,NJ,2019-03,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,NJ,2019-04,cmu_1_5,5,3,0,2,2.4
+cmu,app_observed,US,NJ,2019-06,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NJ,2019-07,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,NJ,2019-12,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,NJ,2020-07,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NJ,2020-09,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,NJ,2020-11,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,NJ,2021-08,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,NJ,2022-12,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,NJ,2023-02,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,NJ,2023-05,cmu_1_5,2,2,0,0,4.5
+cmu,app_observed,US,NJ,2023-06,cmu_1_5,5,4,0,1,3.4
+cmu,app_observed,US,NJ,2023-07,cmu_1_5,8,3,0,5,1.5
+cmu,app_observed,US,NJ,2023-08,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,NJ,2023-09,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,NJ,2023-10,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,NJ,2023-11,cmu_1_5,2,1,0,1,2.5
+cmu,app_observed,US,NJ,2023-12,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,NJ,2024-01,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,NJ,2024-02,cmu_1_5,2,1,0,1,2.5
+cmu,app_observed,US,NJ,2024-03,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NJ,2024-06,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,NJ,2024-07,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,NJ,2024-09,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NJ,2024-10,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NJ,2024-11,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,NJ,2024-12,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,NJ,2025-02,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,NJ,2025-03,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NJ,2025-05,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,NJ,2025-07,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NJ,2026-01,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NJ,2026-06,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,NJ,2026-08,cmu_1_5,2,1,0,1,2.5
+cmu,app_observed,US,NJ,2026-10,cmu_1_5,3,3,0,0,4.333
+cmu,app_observed,US,NJ,2026-12,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,NM,2020-12,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,US,NM,2021-01,cmu_1_5,15,15,0,0,4.533
+cmu,app_observed,US,NM,2021-02,cmu_1_5,14,13,0,1,3.857
+cmu,app_observed,US,NM,2021-03,cmu_1_5,31,27,0,4,3.806
+cmu,app_observed,US,NM,2021-04,cmu_1_5,11,11,0,0,4.545
+cmu,app_observed,US,NM,2021-05,cmu_1_5,13,12,0,1,4.154
+cmu,app_observed,US,NM,2021-07,cmu_1_5,39,39,0,0,4.769
+cmu,app_observed,US,NM,2021-08,cmu_1_5,22,22,0,0,4.182
+cmu,app_observed,US,NM,2021-09,cmu_1_5,63,63,0,0,4.524
+cmu,app_observed,US,NM,2021-10,cmu_1_5,30,30,0,0,4.967
+cmu,app_observed,US,NM,2021-11,cmu_1_5,24,24,0,0,4.5
+cmu,app_observed,US,NM,2021-12,cmu_1_5,25,24,0,1,4.24
+cmu,app_observed,US,NM,2022-01,cmu_1_5,36,35,0,1,4.111
+cmu,app_observed,US,NM,2022-02,cmu_1_5,15,15,0,0,4.4
+cmu,app_observed,US,NM,2022-03,cmu_1_5,22,22,0,0,4.818
+cmu,app_observed,US,NM,2022-04,cmu_1_5,34,34,0,0,4.853
+cmu,app_observed,US,NM,2022-05,cmu_1_5,31,31,0,0,4.742
+cmu,app_observed,US,NM,2022-06,cmu_1_5,29,29,0,0,4.586
+cmu,app_observed,US,NM,2022-07,cmu_1_5,20,20,0,0,4.85
+cmu,app_observed,US,NM,2022-08,cmu_1_5,18,17,0,1,4.111
+cmu,app_observed,US,NM,2022-09,cmu_1_5,8,8,0,0,4.5
+cmu,app_observed,US,NM,2022-10,cmu_1_5,4,4,0,0,2.75
+cmu,app_observed,US,NM,2022-11,cmu_1_5,4,4,0,0,4.5
+cmu,app_observed,US,NM,2022-12,cmu_1_5,6,6,0,0,4.833
+cmu,app_observed,US,NM,2023-01,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,US,NM,2023-02,cmu_1_5,5,5,0,0,4.2
+cmu,app_observed,US,NM,2023-03,cmu_1_5,31,31,0,0,4.613
+cmu,app_observed,US,NM,2023-04,cmu_1_5,17,17,0,0,4.647
+cmu,app_observed,US,NM,2023-05,cmu_1_5,20,20,0,0,4.85
+cmu,app_observed,US,NM,2023-06,cmu_1_5,19,19,0,0,4.947
+cmu,app_observed,US,NM,2023-07,cmu_1_5,5,5,0,0,5.0
+cmu,app_observed,US,NM,2023-08,cmu_1_5,15,15,0,0,5.0
+cmu,app_observed,US,NM,2023-09,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,NM,2025-01,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,NM,2026-03,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,NM,2026-07,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,NV,2022-05,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NV,2022-10,cmu_1_5,3,2,0,1,3.333
+cmu,app_observed,US,NV,2023-04,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,NV,2023-05,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,NV,2023-10,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NV,2025-04,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NV,2025-06,cmu_1_5,3,3,0,0,4.667
+cmu,app_observed,US,NV,2025-07,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NV,2025-08,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,US,NV,2025-10,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,NV,2026-07,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,NV,2026-09,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,NY,2016-12,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,NY,2017-06,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,NY,2017-11,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,NY,2018-04,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,NY,2018-06,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,NY,2018-08,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,NY,2018-09,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,NY,2018-10,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,NY,2019-03,cmu_1_5,5,5,0,0,2.8
+cmu,app_observed,US,NY,2019-04,cmu_1_5,3,0,0,3,1.0
+cmu,app_observed,US,NY,2019-05,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,NY,2019-06,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,NY,2019-07,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NY,2019-12,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,NY,2020-01,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,NY,2020-02,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NY,2020-06,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,NY,2020-07,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,NY,2020-09,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,NY,2020-10,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,NY,2021-01,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,NY,2021-04,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,US,NY,2021-05,cmu_1_5,3,2,0,1,3.667
+cmu,app_observed,US,NY,2021-06,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,NY,2021-07,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,NY,2021-09,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NY,2022-01,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,NY,2022-02,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NY,2022-03,cmu_1_5,2,2,0,0,4.5
+cmu,app_observed,US,NY,2022-04,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NY,2022-06,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,NY,2022-09,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NY,2022-11,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,NY,2022-12,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,NY,2023-02,cmu_1_5,2,1,0,1,3.0
+cmu,app_observed,US,NY,2023-04,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,NY,2023-06,cmu_1_5,5,4,0,1,3.0
+cmu,app_observed,US,NY,2023-07,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,NY,2023-09,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,NY,2023-10,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,NY,2023-11,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,NY,2023-12,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,NY,2024-01,cmu_1_5,7,1,0,6,1.286
+cmu,app_observed,US,NY,2024-02,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,NY,2024-03,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,NY,2024-07,cmu_1_5,106,100,0,6,4.104
+cmu,app_observed,US,NY,2024-08,cmu_1_5,49,46,0,3,4.49
+cmu,app_observed,US,NY,2024-09,cmu_1_5,8,7,0,1,3.0
+cmu,app_observed,US,NY,2024-10,cmu_1_5,4,4,0,0,3.5
+cmu,app_observed,US,NY,2024-11,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,NY,2025-01,cmu_1_5,5,5,0,0,4.8
+cmu,app_observed,US,NY,2025-02,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,NY,2025-03,cmu_1_5,3,3,0,0,4.667
+cmu,app_observed,US,NY,2025-04,cmu_1_5,2,2,0,0,4.5
+cmu,app_observed,US,NY,2025-06,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,US,NY,2025-07,cmu_1_5,11,9,0,2,3.545
+cmu,app_observed,US,NY,2025-08,cmu_1_5,3,2,0,1,2.667
+cmu,app_observed,US,NY,2025-09,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,NY,2026-01,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,NY,2026-02,cmu_1_5,3,3,0,0,4.667
+cmu,app_observed,US,NY,2026-03,cmu_1_5,4,4,0,0,3.25
+cmu,app_observed,US,NY,2026-04,cmu_1_5,11,10,0,1,3.0
+cmu,app_observed,US,NY,2026-05,cmu_1_5,13,10,0,3,2.769
+cmu,app_observed,US,NY,2026-06,cmu_1_5,17,16,0,1,3.882
+cmu,app_observed,US,NY,2026-07,cmu_1_5,15,14,0,1,3.6
+cmu,app_observed,US,NY,2026-08,cmu_1_5,7,6,0,1,3.857
+cmu,app_observed,US,NY,2026-09,cmu_1_5,12,12,0,0,4.25
+cmu,app_observed,US,NY,2026-10,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,NY,2026-11,cmu_1_5,2,2,0,0,4.5
+cmu,app_observed,US,NY,2026-12,cmu_1_5,4,3,0,1,2.75
+cmu,app_observed,US,OH,2018-06,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,OH,2018-10,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,OH,2019-03,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,OH,2019-04,cmu_1_5,3,1,0,2,1.333
+cmu,app_observed,US,OH,2019-05,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,OH,2019-07,cmu_1_5,6,3,0,3,2.5
+cmu,app_observed,US,OH,2019-08,cmu_1_5,6,4,0,2,2.833
+cmu,app_observed,US,OH,2019-09,cmu_1_5,14,13,0,1,3.286
+cmu,app_observed,US,OH,2019-10,cmu_1_5,6,6,0,0,4.167
+cmu,app_observed,US,OH,2019-11,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,OH,2019-12,cmu_1_5,17,16,0,1,4.353
+cmu,app_observed,US,OH,2020-01,cmu_1_5,9,8,0,1,3.222
+cmu,app_observed,US,OH,2020-02,cmu_1_5,6,5,0,1,3.333
+cmu,app_observed,US,OH,2020-03,cmu_1_5,6,5,0,1,3.0
+cmu,app_observed,US,OH,2020-04,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,OH,2020-05,cmu_1_5,4,3,0,1,3.0
+cmu,app_observed,US,OH,2020-06,cmu_1_5,3,3,0,0,4.0
+cmu,app_observed,US,OH,2020-07,cmu_1_5,12,12,0,0,4.083
+cmu,app_observed,US,OH,2020-08,cmu_1_5,8,8,0,0,4.125
+cmu,app_observed,US,OH,2020-09,cmu_1_5,32,31,0,1,3.781
+cmu,app_observed,US,OH,2020-10,cmu_1_5,68,68,0,0,3.941
+cmu,app_observed,US,OH,2020-11,cmu_1_5,42,41,0,1,4.31
+cmu,app_observed,US,OH,2020-12,cmu_1_5,4,4,0,0,4.0
+cmu,app_observed,US,OH,2021-01,cmu_1_5,11,11,0,0,4.455
+cmu,app_observed,US,OH,2021-02,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,OH,2021-03,cmu_1_5,59,58,0,1,3.814
+cmu,app_observed,US,OH,2021-04,cmu_1_5,256,253,0,3,4.055
+cmu,app_observed,US,OH,2021-05,cmu_1_5,372,368,0,4,4.035
+cmu,app_observed,US,OH,2021-06,cmu_1_5,373,357,0,16,4.075
+cmu,app_observed,US,OH,2021-07,cmu_1_5,267,260,0,7,4.075
+cmu,app_observed,US,OH,2021-08,cmu_1_5,1030,1012,0,18,4.133
+cmu,app_observed,US,OH,2021-09,cmu_1_5,782,751,0,31,4.087
+cmu,app_observed,US,OH,2021-10,cmu_1_5,539,477,0,62,3.844
+cmu,app_observed,US,OH,2021-11,cmu_1_5,370,336,0,34,3.895
+cmu,app_observed,US,OH,2021-12,cmu_1_5,225,219,0,6,4.08
+cmu,app_observed,US,OH,2022-01,cmu_1_5,47,37,0,10,2.936
+cmu,app_observed,US,OH,2022-02,cmu_1_5,68,65,0,3,3.735
+cmu,app_observed,US,OH,2022-03,cmu_1_5,223,217,0,6,4.049
+cmu,app_observed,US,OH,2022-04,cmu_1_5,70,66,0,4,3.657
+cmu,app_observed,US,OH,2022-05,cmu_1_5,149,146,0,3,3.772
+cmu,app_observed,US,OH,2022-06,cmu_1_5,211,205,0,6,3.991
+cmu,app_observed,US,OH,2022-07,cmu_1_5,97,93,0,4,3.928
+cmu,app_observed,US,OH,2022-08,cmu_1_5,255,246,0,9,4.094
+cmu,app_observed,US,OH,2022-09,cmu_1_5,654,639,0,15,4.261
+cmu,app_observed,US,OH,2022-10,cmu_1_5,407,396,0,11,4.206
+cmu,app_observed,US,OH,2022-11,cmu_1_5,268,260,0,8,4.112
+cmu,app_observed,US,OH,2022-12,cmu_1_5,142,138,0,4,4.042
+cmu,app_observed,US,OH,2023-01,cmu_1_5,175,171,0,4,4.109
+cmu,app_observed,US,OH,2023-02,cmu_1_5,183,181,0,2,4.339
+cmu,app_observed,US,OH,2023-03,cmu_1_5,60,60,0,0,3.85
+cmu,app_observed,US,OH,2023-04,cmu_1_5,325,325,0,0,4.32
+cmu,app_observed,US,OH,2023-05,cmu_1_5,250,247,0,3,4.168
+cmu,app_observed,US,OH,2023-06,cmu_1_5,155,149,0,6,4.026
+cmu,app_observed,US,OH,2023-07,cmu_1_5,453,450,0,3,4.466
+cmu,app_observed,US,OH,2023-08,cmu_1_5,600,596,0,4,4.358
+cmu,app_observed,US,OH,2023-09,cmu_1_5,700,691,0,9,4.326
+cmu,app_observed,US,OH,2023-10,cmu_1_5,300,295,0,5,4.283
+cmu,app_observed,US,OH,2023-11,cmu_1_5,236,231,0,5,4.297
+cmu,app_observed,US,OH,2023-12,cmu_1_5,84,84,0,0,4.107
+cmu,app_observed,US,OH,2024-01,cmu_1_5,18,13,0,5,2.833
+cmu,app_observed,US,OH,2024-02,cmu_1_5,32,30,0,2,3.563
+cmu,app_observed,US,OH,2024-03,cmu_1_5,34,33,0,1,3.882
+cmu,app_observed,US,OH,2024-04,cmu_1_5,36,27,0,9,3.556
+cmu,app_observed,US,OH,2024-05,cmu_1_5,34,30,0,4,3.676
+cmu,app_observed,US,OH,2024-06,cmu_1_5,36,36,0,0,4.194
+cmu,app_observed,US,OH,2024-07,cmu_1_5,45,40,0,5,3.511
+cmu,app_observed,US,OH,2024-08,cmu_1_5,69,66,0,3,3.841
+cmu,app_observed,US,OH,2024-09,cmu_1_5,48,44,0,4,4.125
+cmu,app_observed,US,OH,2024-10,cmu_1_5,83,48,0,35,2.916
+cmu,app_observed,US,OH,2024-11,cmu_1_5,44,39,0,5,4.068
+cmu,app_observed,US,OH,2024-12,cmu_1_5,22,19,0,3,3.955
+cmu,app_observed,US,OH,2025-01,cmu_1_5,22,19,0,3,4.182
+cmu,app_observed,US,OH,2025-02,cmu_1_5,8,8,0,0,4.125
+cmu,app_observed,US,OH,2025-03,cmu_1_5,16,16,0,0,4.438
+cmu,app_observed,US,OH,2025-04,cmu_1_5,18,17,0,1,4.444
+cmu,app_observed,US,OH,2025-05,cmu_1_5,11,11,0,0,4.727
+cmu,app_observed,US,OH,2025-06,cmu_1_5,13,12,0,1,4.0
+cmu,app_observed,US,OH,2025-07,cmu_1_5,15,14,0,1,4.467
+cmu,app_observed,US,OH,2025-08,cmu_1_5,14,14,0,0,4.357
+cmu,app_observed,US,OH,2025-09,cmu_1_5,32,32,0,0,4.438
+cmu,app_observed,US,OH,2025-10,cmu_1_5,16,16,0,0,4.688
+cmu,app_observed,US,OH,2025-11,cmu_1_5,20,20,0,0,4.3
+cmu,app_observed,US,OH,2025-12,cmu_1_5,11,11,0,0,4.545
+cmu,app_observed,US,OH,2026-01,cmu_1_5,6,6,0,0,4.667
+cmu,app_observed,US,OH,2026-02,cmu_1_5,6,6,0,0,4.667
+cmu,app_observed,US,OH,2026-03,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,OH,2026-04,cmu_1_5,24,23,0,1,3.917
+cmu,app_observed,US,OH,2026-05,cmu_1_5,8,8,0,0,3.75
+cmu,app_observed,US,OH,2026-06,cmu_1_5,17,17,0,0,4.353
+cmu,app_observed,US,OH,2026-07,cmu_1_5,25,24,0,1,4.12
+cmu,app_observed,US,OH,2026-08,cmu_1_5,21,20,0,1,4.238
+cmu,app_observed,US,OH,2026-09,cmu_1_5,31,31,0,0,3.871
+cmu,app_observed,US,OH,2026-10,cmu_1_5,31,31,0,0,4.129
+cmu,app_observed,US,OH,2026-11,cmu_1_5,15,15,0,0,4.333
+cmu,app_observed,US,OH,2026-12,cmu_1_5,13,12,0,1,4.231
+cmu,app_observed,US,OK,2022-09,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,OK,2023-04,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,OK,2023-08,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,OK,2023-10,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,OK,2023-12,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,OK,2024-01,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,OK,2024-04,cmu_1_5,3,3,0,0,3.0
+cmu,app_observed,US,OK,2024-05,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,OK,2024-10,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,OK,2025-06,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,OK,2025-12,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,OK,2026-03,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,OK,2026-12,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,OR,2017-10,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,OR,2018-05,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,OR,2018-11,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,OR,2019-01,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,OR,2019-11,cmu_1_5,24,14,0,10,2.125
+cmu,app_observed,US,OR,2019-12,cmu_1_5,28,15,0,13,2.143
+cmu,app_observed,US,OR,2020-01,cmu_1_5,7,5,0,2,2.571
+cmu,app_observed,US,OR,2020-02,cmu_1_5,6,4,0,2,3.0
+cmu,app_observed,US,OR,2020-03,cmu_1_5,6,4,0,2,2.333
+cmu,app_observed,US,OR,2020-04,cmu_1_5,8,4,0,4,1.875
+cmu,app_observed,US,OR,2020-05,cmu_1_5,2,2,0,0,2.0
+cmu,app_observed,US,OR,2020-08,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,OR,2020-09,cmu_1_5,13,11,0,2,3.923
+cmu,app_observed,US,OR,2020-10,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,OR,2020-11,cmu_1_5,2,2,0,0,2.0
+cmu,app_observed,US,OR,2020-12,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,OR,2021-01,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,OR,2021-02,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,OR,2021-03,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,OR,2021-04,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,OR,2021-09,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,OR,2021-11,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,OR,2021-12,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,OR,2022-03,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,OR,2022-08,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,OR,2022-10,cmu_1_5,2,2,0,0,4.5
+cmu,app_observed,US,OR,2022-11,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,OR,2023-04,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,OR,2023-05,cmu_1_5,10,9,0,1,2.3
+cmu,app_observed,US,OR,2023-06,cmu_1_5,2,2,0,0,2.5
+cmu,app_observed,US,OR,2023-07,cmu_1_5,3,1,0,2,1.667
+cmu,app_observed,US,OR,2023-08,cmu_1_5,3,3,0,0,2.333
+cmu,app_observed,US,OR,2023-09,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,OR,2023-10,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,OR,2023-11,cmu_1_5,3,2,0,1,1.667
+cmu,app_observed,US,OR,2023-12,cmu_1_5,3,1,0,2,1.333
+cmu,app_observed,US,OR,2024-01,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,OR,2024-02,cmu_1_5,2,2,0,0,2.5
+cmu,app_observed,US,OR,2024-03,cmu_1_5,3,3,0,0,2.667
+cmu,app_observed,US,OR,2024-04,cmu_1_5,4,2,0,2,2.0
+cmu,app_observed,US,OR,2024-05,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,OR,2024-06,cmu_1_5,3,2,0,1,2.333
+cmu,app_observed,US,OR,2024-07,cmu_1_5,2,1,0,1,1.5
+cmu,app_observed,US,OR,2024-08,cmu_1_5,2,1,0,1,1.5
+cmu,app_observed,US,OR,2024-10,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,OR,2025-01,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,OR,2025-07,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,OR,2025-08,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,OR,2025-09,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,OR,2025-11,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,OR,2026-01,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,OR,2026-02,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,OR,2026-03,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,OR,2026-04,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,OR,2026-06,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,PA,2016-07,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,PA,2016-08,cmu_1_5,10,9,0,1,3.3
+cmu,app_observed,US,PA,2016-09,cmu_1_5,15,13,0,2,2.8
+cmu,app_observed,US,PA,2016-10,cmu_1_5,38,36,0,2,3.184
+cmu,app_observed,US,PA,2016-11,cmu_1_5,133,122,0,11,3.271
+cmu,app_observed,US,PA,2016-12,cmu_1_5,62,58,0,4,3.581
+cmu,app_observed,US,PA,2017-01,cmu_1_5,52,50,0,2,3.635
+cmu,app_observed,US,PA,2017-02,cmu_1_5,59,46,0,13,3.169
+cmu,app_observed,US,PA,2017-03,cmu_1_5,79,57,0,22,2.987
+cmu,app_observed,US,PA,2017-04,cmu_1_5,79,52,0,27,2.557
+cmu,app_observed,US,PA,2017-05,cmu_1_5,60,52,0,8,3.067
+cmu,app_observed,US,PA,2017-06,cmu_1_5,38,28,0,10,3.132
+cmu,app_observed,US,PA,2017-07,cmu_1_5,37,29,0,8,3.189
+cmu,app_observed,US,PA,2017-08,cmu_1_5,36,26,0,10,3.028
+cmu,app_observed,US,PA,2017-09,cmu_1_5,56,50,0,6,3.179
+cmu,app_observed,US,PA,2017-10,cmu_1_5,49,44,0,5,3.265
+cmu,app_observed,US,PA,2017-11,cmu_1_5,31,30,0,1,3.903
+cmu,app_observed,US,PA,2017-12,cmu_1_5,57,55,0,2,4.088
+cmu,app_observed,US,PA,2018-01,cmu_1_5,48,47,0,1,4.542
+cmu,app_observed,US,PA,2018-02,cmu_1_5,26,25,0,1,4.192
+cmu,app_observed,US,PA,2018-03,cmu_1_5,36,36,0,0,4.111
+cmu,app_observed,US,PA,2018-04,cmu_1_5,42,39,0,3,3.738
+cmu,app_observed,US,PA,2018-05,cmu_1_5,28,21,0,7,3.071
+cmu,app_observed,US,PA,2018-06,cmu_1_5,30,21,0,9,2.767
+cmu,app_observed,US,PA,2018-07,cmu_1_5,48,33,0,15,2.813
+cmu,app_observed,US,PA,2018-08,cmu_1_5,32,24,0,8,2.875
+cmu,app_observed,US,PA,2018-09,cmu_1_5,22,18,0,4,3.182
+cmu,app_observed,US,PA,2018-10,cmu_1_5,30,29,0,1,3.667
+cmu,app_observed,US,PA,2018-11,cmu_1_5,38,38,0,0,4.105
+cmu,app_observed,US,PA,2018-12,cmu_1_5,57,54,0,3,3.702
+cmu,app_observed,US,PA,2019-01,cmu_1_5,65,57,0,8,3.769
+cmu,app_observed,US,PA,2019-02,cmu_1_5,70,57,0,13,3.6
+cmu,app_observed,US,PA,2019-03,cmu_1_5,72,48,0,24,2.806
+cmu,app_observed,US,PA,2019-04,cmu_1_5,84,39,0,45,2.25
+cmu,app_observed,US,PA,2019-05,cmu_1_5,87,35,0,52,1.977
+cmu,app_observed,US,PA,2019-06,cmu_1_5,96,77,0,19,2.927
+cmu,app_observed,US,PA,2019-07,cmu_1_5,80,67,0,13,3.363
+cmu,app_observed,US,PA,2019-08,cmu_1_5,54,48,0,6,3.204
+cmu,app_observed,US,PA,2019-09,cmu_1_5,60,59,0,1,4.0
+cmu,app_observed,US,PA,2019-10,cmu_1_5,61,58,0,3,3.459
+cmu,app_observed,US,PA,2019-11,cmu_1_5,60,54,0,6,3.267
+cmu,app_observed,US,PA,2019-12,cmu_1_5,65,57,0,8,3.292
+cmu,app_observed,US,PA,2020-01,cmu_1_5,119,76,0,43,2.563
+cmu,app_observed,US,PA,2020-02,cmu_1_5,61,44,0,17,2.787
+cmu,app_observed,US,PA,2020-03,cmu_1_5,58,43,0,15,2.655
+cmu,app_observed,US,PA,2020-04,cmu_1_5,43,30,0,13,2.279
+cmu,app_observed,US,PA,2020-05,cmu_1_5,19,14,0,5,2.526
+cmu,app_observed,US,PA,2020-06,cmu_1_5,39,31,0,8,2.846
+cmu,app_observed,US,PA,2020-07,cmu_1_5,34,27,0,7,3.118
+cmu,app_observed,US,PA,2020-08,cmu_1_5,26,19,0,7,2.962
+cmu,app_observed,US,PA,2020-09,cmu_1_5,36,31,0,5,3.389
+cmu,app_observed,US,PA,2020-10,cmu_1_5,36,29,0,7,3.333
+cmu,app_observed,US,PA,2020-11,cmu_1_5,28,22,0,6,3.286
+cmu,app_observed,US,PA,2020-12,cmu_1_5,22,20,0,2,3.318
+cmu,app_observed,US,PA,2021-01,cmu_1_5,24,18,0,6,3.125
+cmu,app_observed,US,PA,2021-02,cmu_1_5,20,17,0,3,3.25
+cmu,app_observed,US,PA,2021-03,cmu_1_5,40,32,0,8,3.225
+cmu,app_observed,US,PA,2021-04,cmu_1_5,28,24,0,4,3.536
+cmu,app_observed,US,PA,2021-05,cmu_1_5,28,22,0,6,3.25
+cmu,app_observed,US,PA,2021-06,cmu_1_5,25,19,0,6,2.96
+cmu,app_observed,US,PA,2021-07,cmu_1_5,38,37,0,1,3.921
+cmu,app_observed,US,PA,2021-08,cmu_1_5,36,32,0,4,3.75
+cmu,app_observed,US,PA,2021-09,cmu_1_5,33,23,0,10,3.182
+cmu,app_observed,US,PA,2021-10,cmu_1_5,28,27,0,1,4.25
+cmu,app_observed,US,PA,2021-11,cmu_1_5,28,28,0,0,4.179
+cmu,app_observed,US,PA,2021-12,cmu_1_5,39,38,0,1,3.667
+cmu,app_observed,US,PA,2022-01,cmu_1_5,12,12,0,0,4.167
+cmu,app_observed,US,PA,2022-02,cmu_1_5,14,14,0,0,3.429
+cmu,app_observed,US,PA,2022-03,cmu_1_5,31,28,0,3,3.71
+cmu,app_observed,US,PA,2022-04,cmu_1_5,23,18,0,5,3.652
+cmu,app_observed,US,PA,2022-05,cmu_1_5,27,17,0,10,3.185
+cmu,app_observed,US,PA,2022-06,cmu_1_5,27,20,0,7,2.926
+cmu,app_observed,US,PA,2022-07,cmu_1_5,27,18,0,9,3.0
+cmu,app_observed,US,PA,2022-08,cmu_1_5,12,9,0,3,3.083
+cmu,app_observed,US,PA,2022-09,cmu_1_5,14,11,0,3,2.857
+cmu,app_observed,US,PA,2022-10,cmu_1_5,35,28,0,7,3.114
+cmu,app_observed,US,PA,2022-11,cmu_1_5,31,23,0,8,3.516
+cmu,app_observed,US,PA,2022-12,cmu_1_5,23,19,0,4,3.565
+cmu,app_observed,US,PA,2023-01,cmu_1_5,12,11,0,1,4.083
+cmu,app_observed,US,PA,2023-02,cmu_1_5,31,22,0,9,3.032
+cmu,app_observed,US,PA,2023-03,cmu_1_5,39,31,0,8,3.154
+cmu,app_observed,US,PA,2023-04,cmu_1_5,25,21,0,4,3.32
+cmu,app_observed,US,PA,2023-05,cmu_1_5,44,33,0,11,3.091
+cmu,app_observed,US,PA,2023-06,cmu_1_5,69,54,0,15,3.246
+cmu,app_observed,US,PA,2023-07,cmu_1_5,39,22,0,17,2.564
+cmu,app_observed,US,PA,2023-08,cmu_1_5,31,24,0,7,3.484
+cmu,app_observed,US,PA,2023-09,cmu_1_5,33,22,0,11,2.939
+cmu,app_observed,US,PA,2023-10,cmu_1_5,23,20,0,3,3.652
+cmu,app_observed,US,PA,2023-11,cmu_1_5,22,17,0,5,3.5
+cmu,app_observed,US,PA,2023-12,cmu_1_5,25,18,0,7,3.04
+cmu,app_observed,US,PA,2024-01,cmu_1_5,30,23,0,7,3.033
+cmu,app_observed,US,PA,2024-02,cmu_1_5,46,38,0,8,3.283
+cmu,app_observed,US,PA,2024-03,cmu_1_5,36,27,0,9,3.111
+cmu,app_observed,US,PA,2024-04,cmu_1_5,23,17,0,6,2.87
+cmu,app_observed,US,PA,2024-05,cmu_1_5,42,37,0,5,3.5
+cmu,app_observed,US,PA,2024-06,cmu_1_5,31,23,0,8,2.839
+cmu,app_observed,US,PA,2024-07,cmu_1_5,35,30,0,5,3.457
+cmu,app_observed,US,PA,2024-08,cmu_1_5,26,25,0,1,4.038
+cmu,app_observed,US,PA,2024-09,cmu_1_5,23,21,0,2,3.826
+cmu,app_observed,US,PA,2024-10,cmu_1_5,32,29,0,3,3.469
+cmu,app_observed,US,PA,2024-11,cmu_1_5,25,24,0,1,3.88
+cmu,app_observed,US,PA,2024-12,cmu_1_5,19,19,0,0,3.684
+cmu,app_observed,US,PA,2025-01,cmu_1_5,19,18,0,1,3.526
+cmu,app_observed,US,PA,2025-02,cmu_1_5,21,21,0,0,3.714
+cmu,app_observed,US,PA,2025-03,cmu_1_5,39,36,0,3,3.59
+cmu,app_observed,US,PA,2025-04,cmu_1_5,36,33,0,3,3.083
+cmu,app_observed,US,PA,2025-05,cmu_1_5,23,22,0,1,2.913
+cmu,app_observed,US,PA,2025-06,cmu_1_5,26,26,0,0,3.5
+cmu,app_observed,US,PA,2025-07,cmu_1_5,17,15,0,2,2.941
+cmu,app_observed,US,PA,2025-08,cmu_1_5,36,30,0,6,3.028
+cmu,app_observed,US,PA,2025-09,cmu_1_5,50,50,0,0,3.68
+cmu,app_observed,US,PA,2025-10,cmu_1_5,48,47,0,1,3.5
+cmu,app_observed,US,PA,2025-11,cmu_1_5,32,32,0,0,3.406
+cmu,app_observed,US,PA,2025-12,cmu_1_5,11,10,0,1,3.545
+cmu,app_observed,US,PA,2026-01,cmu_1_5,16,13,0,3,3.438
+cmu,app_observed,US,PA,2026-02,cmu_1_5,21,19,0,2,3.476
+cmu,app_observed,US,PA,2026-03,cmu_1_5,27,24,0,3,3.481
+cmu,app_observed,US,PA,2026-04,cmu_1_5,25,21,0,4,2.96
+cmu,app_observed,US,PA,2026-05,cmu_1_5,42,32,0,10,3.024
+cmu,app_observed,US,PA,2026-06,cmu_1_5,35,32,0,3,3.543
+cmu,app_observed,US,PA,2026-07,cmu_1_5,44,40,0,4,3.659
+cmu,app_observed,US,PA,2026-08,cmu_1_5,21,21,0,0,3.857
+cmu,app_observed,US,PA,2026-09,cmu_1_5,17,15,0,2,3.412
+cmu,app_observed,US,PA,2026-10,cmu_1_5,25,25,0,0,3.88
+cmu,app_observed,US,PA,2026-11,cmu_1_5,22,21,0,1,3.864
+cmu,app_observed,US,PA,2026-12,cmu_1_5,22,21,0,1,4.409
+cmu,app_observed,US,Portland Area,2016-10,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,Portland Area,2019-04,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,Portland Area,2019-05,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,Portland Area,2019-06,cmu_1_5,2,1,0,1,2.5
+cmu,app_observed,US,Portland Area,2019-08,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,Portland Area,2019-09,cmu_1_5,4,3,0,1,2.75
+cmu,app_observed,US,Portland Area,2019-11,cmu_1_5,175,125,1,49,2.646
+cmu,app_observed,US,Portland Area,2019-12,cmu_1_5,239,210,0,29,3.134
+cmu,app_observed,US,Portland Area,2020-01,cmu_1_5,107,83,0,24,2.916
+cmu,app_observed,US,Portland Area,2020-02,cmu_1_5,187,160,0,27,3.064
+cmu,app_observed,US,Portland Area,2020-03,cmu_1_5,147,121,0,26,2.905
+cmu,app_observed,US,Portland Area,2020-04,cmu_1_5,84,62,0,22,2.702
+cmu,app_observed,US,Portland Area,2020-05,cmu_1_5,83,62,0,21,2.771
+cmu,app_observed,US,Portland Area,2020-06,cmu_1_5,55,34,0,21,2.727
+cmu,app_observed,US,Portland Area,2020-07,cmu_1_5,75,49,0,26,2.533
+cmu,app_observed,US,Portland Area,2020-08,cmu_1_5,69,47,0,22,2.623
+cmu,app_observed,US,Portland Area,2020-09,cmu_1_5,131,123,0,8,4.137
+cmu,app_observed,US,Portland Area,2020-10,cmu_1_5,60,54,0,6,3.167
+cmu,app_observed,US,Portland Area,2020-11,cmu_1_5,57,53,0,4,3.421
+cmu,app_observed,US,Portland Area,2020-12,cmu_1_5,40,36,0,4,3.3
+cmu,app_observed,US,Portland Area,2021-01,cmu_1_5,41,35,0,6,3.488
+cmu,app_observed,US,Portland Area,2021-02,cmu_1_5,13,11,0,2,3.154
+cmu,app_observed,US,Portland Area,2021-03,cmu_1_5,32,25,0,7,2.938
+cmu,app_observed,US,Portland Area,2021-04,cmu_1_5,39,34,0,5,3.103
+cmu,app_observed,US,Portland Area,2021-05,cmu_1_5,29,22,0,7,2.897
+cmu,app_observed,US,Portland Area,2021-06,cmu_1_5,26,16,0,10,2.5
+cmu,app_observed,US,Portland Area,2021-07,cmu_1_5,23,13,0,10,2.174
+cmu,app_observed,US,Portland Area,2021-08,cmu_1_5,26,22,0,4,2.885
+cmu,app_observed,US,Portland Area,2021-09,cmu_1_5,34,24,0,10,2.529
+cmu,app_observed,US,Portland Area,2021-10,cmu_1_5,15,9,0,6,2.467
+cmu,app_observed,US,Portland Area,2021-11,cmu_1_5,10,4,0,6,2.2
+cmu,app_observed,US,Portland Area,2021-12,cmu_1_5,16,15,0,1,2.813
+cmu,app_observed,US,Portland Area,2022-01,cmu_1_5,19,17,0,2,3.0
+cmu,app_observed,US,Portland Area,2022-02,cmu_1_5,21,19,0,2,2.905
+cmu,app_observed,US,Portland Area,2022-03,cmu_1_5,20,17,0,3,3.15
+cmu,app_observed,US,Portland Area,2022-04,cmu_1_5,12,10,0,2,2.583
+cmu,app_observed,US,Portland Area,2022-05,cmu_1_5,19,13,0,6,2.368
+cmu,app_observed,US,Portland Area,2022-06,cmu_1_5,12,7,0,5,2.417
+cmu,app_observed,US,Portland Area,2022-07,cmu_1_5,11,7,0,4,2.455
+cmu,app_observed,US,Portland Area,2022-08,cmu_1_5,12,6,0,6,2.25
+cmu,app_observed,US,Portland Area,2022-09,cmu_1_5,12,8,0,4,2.917
+cmu,app_observed,US,Portland Area,2022-10,cmu_1_5,26,24,0,2,3.154
+cmu,app_observed,US,Portland Area,2022-11,cmu_1_5,13,12,0,1,2.923
+cmu,app_observed,US,Portland Area,2022-12,cmu_1_5,18,17,0,1,3.167
+cmu,app_observed,US,Portland Area,2023-01,cmu_1_5,16,15,0,1,2.938
+cmu,app_observed,US,Portland Area,2023-02,cmu_1_5,15,13,0,2,3.4
+cmu,app_observed,US,Portland Area,2023-03,cmu_1_5,8,8,0,0,3.375
+cmu,app_observed,US,Portland Area,2023-04,cmu_1_5,13,12,0,1,2.923
+cmu,app_observed,US,Portland Area,2023-05,cmu_1_5,15,11,0,4,2.4
+cmu,app_observed,US,Portland Area,2023-06,cmu_1_5,16,13,0,3,3.063
+cmu,app_observed,US,Portland Area,2023-07,cmu_1_5,10,9,0,1,2.6
+cmu,app_observed,US,Portland Area,2023-08,cmu_1_5,11,8,0,3,3.091
+cmu,app_observed,US,Portland Area,2023-09,cmu_1_5,10,8,0,2,3.2
+cmu,app_observed,US,Portland Area,2023-10,cmu_1_5,20,19,0,1,3.35
+cmu,app_observed,US,Portland Area,2023-11,cmu_1_5,8,8,0,0,3.875
+cmu,app_observed,US,Portland Area,2023-12,cmu_1_5,6,6,0,0,3.333
+cmu,app_observed,US,Portland Area,2024-01,cmu_1_5,3,2,0,1,2.0
+cmu,app_observed,US,Portland Area,2024-02,cmu_1_5,9,9,0,0,3.444
+cmu,app_observed,US,Portland Area,2024-03,cmu_1_5,5,4,0,1,3.0
+cmu,app_observed,US,Portland Area,2024-04,cmu_1_5,6,5,0,1,3.5
+cmu,app_observed,US,Portland Area,2024-05,cmu_1_5,4,3,0,1,3.0
+cmu,app_observed,US,Portland Area,2024-06,cmu_1_5,5,5,0,0,3.2
+cmu,app_observed,US,Portland Area,2024-07,cmu_1_5,6,4,0,2,2.333
+cmu,app_observed,US,Portland Area,2024-08,cmu_1_5,3,3,0,0,2.333
+cmu,app_observed,US,Portland Area,2024-09,cmu_1_5,8,6,0,2,3.25
+cmu,app_observed,US,Portland Area,2024-10,cmu_1_5,4,4,0,0,4.25
+cmu,app_observed,US,Portland Area,2024-11,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,Portland Area,2024-12,cmu_1_5,4,3,0,1,3.25
+cmu,app_observed,US,Portland Area,2025-01,cmu_1_5,7,6,0,1,3.571
+cmu,app_observed,US,Portland Area,2025-02,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,Portland Area,2025-03,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,Portland Area,2025-04,cmu_1_5,3,2,0,1,2.667
+cmu,app_observed,US,Portland Area,2025-05,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,Portland Area,2025-06,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,Portland Area,2025-07,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,Portland Area,2025-08,cmu_1_5,3,1,0,2,1.667
+cmu,app_observed,US,Portland Area,2025-09,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,Portland Area,2025-10,cmu_1_5,6,6,0,0,3.167
+cmu,app_observed,US,Portland Area,2025-11,cmu_1_5,3,3,0,0,4.0
+cmu,app_observed,US,Portland Area,2026-01,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,Portland Area,2026-02,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,Portland Area,2026-03,cmu_1_5,6,6,0,0,4.0
+cmu,app_observed,US,Portland Area,2026-04,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,Portland Area,2026-05,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,Portland Area,2026-06,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,Portland Area,2026-07,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,Portland Area,2026-08,cmu_1_5,4,4,0,0,2.75
+cmu,app_observed,US,Portland Area,2026-09,cmu_1_5,7,7,0,0,3.714
+cmu,app_observed,US,Portland Area,2026-10,cmu_1_5,7,7,0,0,3.286
+cmu,app_observed,US,Portland Area,2026-11,cmu_1_5,2,2,0,0,2.5
+cmu,app_observed,US,Portland Area,2026-12,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,RI,2017-07,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,RI,2022-04,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,RI,2023-10,cmu_1_5,2,1,0,1,1.5
+cmu,app_observed,US,RI,2023-11,cmu_1_5,13,7,0,6,2.0
+cmu,app_observed,US,RI,2023-12,cmu_1_5,5,4,0,1,2.4
+cmu,app_observed,US,RI,2024-01,cmu_1_5,19,13,0,6,2.263
+cmu,app_observed,US,RI,2024-02,cmu_1_5,12,11,0,1,2.333
+cmu,app_observed,US,RI,2024-03,cmu_1_5,21,15,0,6,2.143
+cmu,app_observed,US,RI,2024-04,cmu_1_5,19,14,0,5,2.421
+cmu,app_observed,US,RI,2024-05,cmu_1_5,14,12,0,2,2.571
+cmu,app_observed,US,RI,2024-06,cmu_1_5,16,13,0,3,2.688
+cmu,app_observed,US,RI,2024-07,cmu_1_5,21,20,0,1,2.905
+cmu,app_observed,US,RI,2024-08,cmu_1_5,14,13,0,1,3.0
+cmu,app_observed,US,RI,2024-09,cmu_1_5,21,21,0,0,3.667
+cmu,app_observed,US,RI,2024-10,cmu_1_5,26,25,0,1,3.077
+cmu,app_observed,US,RI,2024-11,cmu_1_5,13,11,0,2,2.846
+cmu,app_observed,US,RI,2024-12,cmu_1_5,7,7,0,0,4.0
+cmu,app_observed,US,RI,2025-01,cmu_1_5,7,5,0,2,2.714
+cmu,app_observed,US,RI,2025-02,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,RI,2025-03,cmu_1_5,6,5,0,1,3.0
+cmu,app_observed,US,RI,2025-04,cmu_1_5,15,13,0,2,3.2
+cmu,app_observed,US,RI,2025-05,cmu_1_5,18,18,0,0,3.944
+cmu,app_observed,US,RI,2025-06,cmu_1_5,13,12,0,1,3.462
+cmu,app_observed,US,RI,2025-07,cmu_1_5,13,13,0,0,3.462
+cmu,app_observed,US,RI,2025-08,cmu_1_5,17,17,0,0,3.059
+cmu,app_observed,US,RI,2025-09,cmu_1_5,59,58,0,1,3.949
+cmu,app_observed,US,RI,2025-10,cmu_1_5,26,26,0,0,4.346
+cmu,app_observed,US,RI,2025-11,cmu_1_5,9,8,0,1,3.556
+cmu,app_observed,US,RI,2025-12,cmu_1_5,10,10,0,0,4.0
+cmu,app_observed,US,RI,2026-01,cmu_1_5,41,33,1,7,2.951
+cmu,app_observed,US,RI,2026-02,cmu_1_5,8,7,0,1,3.625
+cmu,app_observed,US,RI,2026-03,cmu_1_5,10,8,0,2,3.0
+cmu,app_observed,US,RI,2026-04,cmu_1_5,21,20,0,1,3.524
+cmu,app_observed,US,RI,2026-05,cmu_1_5,13,13,0,0,3.538
+cmu,app_observed,US,RI,2026-06,cmu_1_5,16,16,0,0,3.563
+cmu,app_observed,US,RI,2026-07,cmu_1_5,19,19,0,0,3.421
+cmu,app_observed,US,RI,2026-08,cmu_1_5,19,19,0,0,3.053
+cmu,app_observed,US,RI,2026-09,cmu_1_5,29,29,0,0,3.655
+cmu,app_observed,US,RI,2026-10,cmu_1_5,14,14,0,0,3.643
+cmu,app_observed,US,RI,2026-11,cmu_1_5,16,13,0,3,3.125
+cmu,app_observed,US,RI,2026-12,cmu_1_5,4,4,0,0,4.25
+cmu,app_observed,US,SC,2019-08,cmu_1_5,2,1,0,1,3.0
+cmu,app_observed,US,SC,2019-09,cmu_1_5,3,2,0,1,2.333
+cmu,app_observed,US,SC,2019-10,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,SC,2021-03,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,SC,2021-04,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,SC,2021-06,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,SC,2021-08,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,SC,2021-11,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,SC,2021-12,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,SC,2022-01,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,SC,2022-03,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,SC,2022-07,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,SC,2022-09,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,SC,2022-10,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,SC,2022-11,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,SC,2023-01,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,SC,2023-02,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,SC,2023-03,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,SC,2023-06,cmu_1_5,2,1,0,1,3.0
+cmu,app_observed,US,SC,2023-10,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,SC,2023-11,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,SC,2024-03,cmu_1_5,4,2,0,2,2.75
+cmu,app_observed,US,SC,2024-04,cmu_1_5,4,3,0,1,3.0
+cmu,app_observed,US,SC,2024-05,cmu_1_5,12,11,0,1,4.25
+cmu,app_observed,US,SC,2024-06,cmu_1_5,16,15,0,1,4.063
+cmu,app_observed,US,SC,2024-07,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,SC,2024-08,cmu_1_5,12,11,0,1,3.25
+cmu,app_observed,US,SC,2024-09,cmu_1_5,10,7,0,3,2.4
+cmu,app_observed,US,SC,2024-10,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,SC,2024-11,cmu_1_5,7,7,0,0,3.571
+cmu,app_observed,US,SC,2024-12,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,SC,2025-01,cmu_1_5,4,4,0,0,4.5
+cmu,app_observed,US,SC,2025-02,cmu_1_5,11,10,0,1,3.909
+cmu,app_observed,US,SC,2025-03,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,US,SC,2025-06,cmu_1_5,3,2,0,1,3.333
+cmu,app_observed,US,SC,2025-07,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,SC,2025-08,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,SC,2025-09,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,SC,2025-10,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,SC,2025-11,cmu_1_5,5,5,0,0,3.8
+cmu,app_observed,US,SC,2025-12,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,SC,2026-01,cmu_1_5,3,3,0,0,3.0
+cmu,app_observed,US,SC,2026-02,cmu_1_5,5,5,0,0,4.0
+cmu,app_observed,US,SC,2026-03,cmu_1_5,4,4,0,0,4.25
+cmu,app_observed,US,SC,2026-04,cmu_1_5,3,3,0,0,3.333
+cmu,app_observed,US,SC,2026-05,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,SC,2026-06,cmu_1_5,2,2,0,0,4.5
+cmu,app_observed,US,SC,2026-07,cmu_1_5,8,8,0,0,4.25
+cmu,app_observed,US,SC,2026-08,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,SC,2026-09,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,SC,2026-10,cmu_1_5,3,1,0,2,1.667
+cmu,app_observed,US,SC,2026-11,cmu_1_5,6,2,0,4,1.667
+cmu,app_observed,US,SD,2020-07,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,TN,2017-02,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,TN,2017-04,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,TN,2019-07,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,TN,2019-08,cmu_1_5,6,6,0,0,4.333
+cmu,app_observed,US,TN,2019-09,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,TN,2019-10,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,TN,2020-05,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,TN,2021-01,cmu_1_5,124,115,0,9,3.589
+cmu,app_observed,US,TN,2021-02,cmu_1_5,179,160,0,19,3.598
+cmu,app_observed,US,TN,2021-03,cmu_1_5,231,212,0,19,3.519
+cmu,app_observed,US,TN,2021-04,cmu_1_5,222,211,0,11,3.869
+cmu,app_observed,US,TN,2021-05,cmu_1_5,163,158,1,4,4.006
+cmu,app_observed,US,TN,2021-06,cmu_1_5,258,244,0,14,3.981
+cmu,app_observed,US,TN,2021-07,cmu_1_5,453,446,0,7,4.276
+cmu,app_observed,US,TN,2021-08,cmu_1_5,638,634,0,4,4.448
+cmu,app_observed,US,TN,2021-09,cmu_1_5,619,612,0,7,4.475
+cmu,app_observed,US,TN,2021-10,cmu_1_5,593,575,0,18,4.266
+cmu,app_observed,US,TN,2021-11,cmu_1_5,1246,1219,0,27,4.344
+cmu,app_observed,US,TN,2021-12,cmu_1_5,2083,2027,0,56,4.225
+cmu,app_observed,US,TN,2022-01,cmu_1_5,1446,1403,0,43,4.362
+cmu,app_observed,US,TN,2022-02,cmu_1_5,907,892,0,15,4.341
+cmu,app_observed,US,TN,2022-03,cmu_1_5,430,424,0,6,4.184
+cmu,app_observed,US,TN,2022-04,cmu_1_5,473,467,0,6,4.317
+cmu,app_observed,US,TN,2022-05,cmu_1_5,432,428,0,4,4.243
+cmu,app_observed,US,TN,2022-06,cmu_1_5,282,279,0,3,4.337
+cmu,app_observed,US,TN,2022-07,cmu_1_5,235,235,0,0,4.472
+cmu,app_observed,US,TN,2022-08,cmu_1_5,204,203,0,1,4.309
+cmu,app_observed,US,TN,2022-09,cmu_1_5,221,217,0,4,4.276
+cmu,app_observed,US,TN,2022-10,cmu_1_5,265,265,0,0,4.491
+cmu,app_observed,US,TN,2022-11,cmu_1_5,243,241,0,2,4.498
+cmu,app_observed,US,TN,2022-12,cmu_1_5,304,304,0,0,4.461
+cmu,app_observed,US,TN,2023-01,cmu_1_5,270,268,0,2,4.581
+cmu,app_observed,US,TN,2023-02,cmu_1_5,120,120,0,0,4.375
+cmu,app_observed,US,TN,2023-03,cmu_1_5,67,67,0,0,4.164
+cmu,app_observed,US,TN,2023-04,cmu_1_5,35,34,0,1,4.2
+cmu,app_observed,US,TN,2023-05,cmu_1_5,42,40,0,2,4.0
+cmu,app_observed,US,TN,2023-06,cmu_1_5,22,22,0,0,4.182
+cmu,app_observed,US,TN,2023-07,cmu_1_5,20,20,0,0,3.95
+cmu,app_observed,US,TN,2023-08,cmu_1_5,25,24,0,1,3.88
+cmu,app_observed,US,TN,2023-09,cmu_1_5,31,30,0,1,4.065
+cmu,app_observed,US,TN,2023-10,cmu_1_5,45,45,0,0,4.578
+cmu,app_observed,US,TN,2023-11,cmu_1_5,37,37,0,0,4.568
+cmu,app_observed,US,TN,2023-12,cmu_1_5,51,51,0,0,4.529
+cmu,app_observed,US,TN,2024-01,cmu_1_5,26,26,0,0,4.577
+cmu,app_observed,US,TN,2024-02,cmu_1_5,27,27,0,0,4.889
+cmu,app_observed,US,TN,2024-03,cmu_1_5,10,9,0,1,4.2
+cmu,app_observed,US,TN,2024-04,cmu_1_5,18,16,0,2,4.222
+cmu,app_observed,US,TN,2024-05,cmu_1_5,9,9,0,0,4.667
+cmu,app_observed,US,TN,2024-06,cmu_1_5,15,15,0,0,4.667
+cmu,app_observed,US,TN,2024-07,cmu_1_5,13,11,0,2,4.231
+cmu,app_observed,US,TN,2024-08,cmu_1_5,21,20,0,1,4.19
+cmu,app_observed,US,TN,2024-09,cmu_1_5,14,14,0,0,4.429
+cmu,app_observed,US,TN,2024-10,cmu_1_5,25,25,0,0,4.76
+cmu,app_observed,US,TN,2024-11,cmu_1_5,19,19,0,0,4.737
+cmu,app_observed,US,TN,2024-12,cmu_1_5,18,18,0,0,4.889
+cmu,app_observed,US,TN,2025-01,cmu_1_5,16,16,0,0,4.813
+cmu,app_observed,US,TN,2025-02,cmu_1_5,20,20,0,0,4.65
+cmu,app_observed,US,TN,2025-03,cmu_1_5,8,8,0,0,4.25
+cmu,app_observed,US,TN,2025-04,cmu_1_5,3,1,0,2,2.0
+cmu,app_observed,US,TN,2025-05,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,TN,2025-06,cmu_1_5,2,2,0,0,4.5
+cmu,app_observed,US,TN,2025-08,cmu_1_5,9,8,0,1,4.111
+cmu,app_observed,US,TN,2025-09,cmu_1_5,6,5,0,1,3.667
+cmu,app_observed,US,TN,2025-10,cmu_1_5,3,2,0,1,2.333
+cmu,app_observed,US,TN,2025-11,cmu_1_5,5,5,0,0,4.0
+cmu,app_observed,US,TN,2025-12,cmu_1_5,6,5,0,1,4.0
+cmu,app_observed,US,TN,2026-02,cmu_1_5,16,15,0,1,3.313
+cmu,app_observed,US,TN,2026-03,cmu_1_5,12,12,0,0,3.5
+cmu,app_observed,US,TN,2026-04,cmu_1_5,7,7,0,0,3.143
+cmu,app_observed,US,TN,2026-05,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,TN,2026-06,cmu_1_5,4,4,0,0,3.25
+cmu,app_observed,US,TN,2026-07,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,TN,2026-08,cmu_1_5,40,39,0,1,4.675
+cmu,app_observed,US,TN,2026-09,cmu_1_5,15,15,0,0,4.667
+cmu,app_observed,US,TN,2026-10,cmu_1_5,7,6,0,1,3.714
+cmu,app_observed,US,TN,2026-11,cmu_1_5,8,8,0,0,5.0
+cmu,app_observed,US,TN,2026-12,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,TX,2017-08,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,TX,2017-12,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,TX,2018-12,cmu_1_5,3,1,0,2,2.333
+cmu,app_observed,US,TX,2019-04,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,TX,2019-11,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,TX,2019-12,cmu_1_5,4,2,0,2,1.75
+cmu,app_observed,US,TX,2020-01,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,TX,2020-03,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,TX,2020-05,cmu_1_5,3,2,0,1,2.667
+cmu,app_observed,US,TX,2020-06,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,TX,2020-07,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,TX,2020-08,cmu_1_5,3,2,0,1,2.667
+cmu,app_observed,US,TX,2020-09,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,TX,2020-10,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,TX,2021-02,cmu_1_5,3,0,0,3,1.0
+cmu,app_observed,US,TX,2021-03,cmu_1_5,2,2,0,0,2.5
+cmu,app_observed,US,TX,2021-04,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,TX,2021-06,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,TX,2021-07,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,TX,2021-08,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,TX,2021-10,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,TX,2021-11,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,TX,2021-12,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,TX,2022-01,cmu_1_5,4,1,0,3,2.0
+cmu,app_observed,US,TX,2022-02,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,TX,2022-03,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,TX,2022-04,cmu_1_5,3,2,0,1,2.333
+cmu,app_observed,US,TX,2022-05,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,TX,2022-06,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,TX,2022-08,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,TX,2022-10,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,TX,2022-11,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,TX,2023-02,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,TX,2023-03,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,TX,2023-06,cmu_1_5,2,1,0,1,1.5
+cmu,app_observed,US,TX,2023-08,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,TX,2023-09,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,TX,2023-11,cmu_1_5,7,3,0,4,2.0
+cmu,app_observed,US,TX,2023-12,cmu_1_5,5,3,0,2,2.4
+cmu,app_observed,US,TX,2024-01,cmu_1_5,9,9,0,0,3.333
+cmu,app_observed,US,TX,2024-02,cmu_1_5,2,1,0,1,1.5
+cmu,app_observed,US,TX,2024-03,cmu_1_5,4,4,0,0,3.5
+cmu,app_observed,US,TX,2024-05,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,TX,2024-06,cmu_1_5,4,3,0,1,2.75
+cmu,app_observed,US,TX,2024-07,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,TX,2024-08,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,TX,2024-09,cmu_1_5,3,3,0,0,4.333
+cmu,app_observed,US,TX,2024-10,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,TX,2024-11,cmu_1_5,3,2,0,1,3.667
+cmu,app_observed,US,TX,2024-12,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,US,TX,2025-01,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,TX,2025-03,cmu_1_5,5,4,0,1,3.6
+cmu,app_observed,US,TX,2025-04,cmu_1_5,4,4,0,0,3.5
+cmu,app_observed,US,TX,2025-05,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,TX,2025-07,cmu_1_5,2,2,0,0,2.5
+cmu,app_observed,US,TX,2025-08,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,TX,2025-09,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,TX,2025-10,cmu_1_5,2,2,0,0,4.5
+cmu,app_observed,US,TX,2026-01,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,TX,2026-02,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,TX,2026-03,cmu_1_5,5,5,0,0,4.6
+cmu,app_observed,US,TX,2026-04,cmu_1_5,4,4,0,0,4.25
+cmu,app_observed,US,TX,2026-05,cmu_1_5,4,4,0,0,4.75
+cmu,app_observed,US,TX,2026-06,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,US,TX,2026-07,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,TX,2026-08,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,TX,2026-09,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,TX,2026-10,cmu_1_5,4,4,0,0,4.0
+cmu,app_observed,US,TX,2026-11,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,TX,2026-12,cmu_1_5,6,6,0,0,3.833
+cmu,app_observed,US,UT,2019-11,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,UT,2020-03,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,UT,2023-06,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,UT,2025-05,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,UT,2026-07,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,UT,2026-09,cmu_1_5,2,2,0,0,4.5
+cmu,app_observed,US,UT,2026-11,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,VA,2017-02,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,VA,2018-10,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,VA,2019-04,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,VA,2019-06,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,VA,2019-08,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,VA,2019-12,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,VA,2020-01,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,VA,2020-04,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,VA,2020-05,cmu_1_5,3,0,0,3,1.0
+cmu,app_observed,US,VA,2020-06,cmu_1_5,2,1,0,1,1.5
+cmu,app_observed,US,VA,2020-07,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,VA,2020-08,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,VA,2020-09,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,VA,2020-10,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,VA,2020-11,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,VA,2021-01,cmu_1_5,67,49,1,17,2.791
+cmu,app_observed,US,VA,2021-02,cmu_1_5,116,104,1,11,4.147
+cmu,app_observed,US,VA,2021-03,cmu_1_5,113,110,1,2,4.133
+cmu,app_observed,US,VA,2021-04,cmu_1_5,72,72,0,0,4.083
+cmu,app_observed,US,VA,2021-05,cmu_1_5,50,50,0,0,4.24
+cmu,app_observed,US,VA,2021-06,cmu_1_5,64,63,0,1,4.109
+cmu,app_observed,US,VA,2021-07,cmu_1_5,114,113,0,1,4.272
+cmu,app_observed,US,VA,2021-08,cmu_1_5,147,147,0,0,4.354
+cmu,app_observed,US,VA,2021-09,cmu_1_5,133,130,0,3,4.12
+cmu,app_observed,US,VA,2021-10,cmu_1_5,253,253,0,0,4.134
+cmu,app_observed,US,VA,2021-11,cmu_1_5,580,515,0,65,3.841
+cmu,app_observed,US,VA,2021-12,cmu_1_5,1142,1015,0,127,3.848
+cmu,app_observed,US,VA,2022-01,cmu_1_5,574,535,0,39,4.118
+cmu,app_observed,US,VA,2022-02,cmu_1_5,410,373,0,37,3.968
+cmu,app_observed,US,VA,2022-03,cmu_1_5,270,253,0,17,4.03
+cmu,app_observed,US,VA,2022-04,cmu_1_5,242,230,0,12,4.103
+cmu,app_observed,US,VA,2022-05,cmu_1_5,234,226,1,7,4.115
+cmu,app_observed,US,VA,2022-06,cmu_1_5,239,220,0,19,3.828
+cmu,app_observed,US,VA,2022-07,cmu_1_5,167,158,0,9,4.18
+cmu,app_observed,US,VA,2022-08,cmu_1_5,143,136,0,7,3.853
+cmu,app_observed,US,VA,2022-09,cmu_1_5,88,87,0,1,4.091
+cmu,app_observed,US,VA,2022-10,cmu_1_5,100,100,0,0,4.32
+cmu,app_observed,US,VA,2022-11,cmu_1_5,121,119,0,2,4.314
+cmu,app_observed,US,VA,2022-12,cmu_1_5,139,138,0,1,4.46
+cmu,app_observed,US,VA,2023-01,cmu_1_5,126,126,0,0,4.492
+cmu,app_observed,US,VA,2023-02,cmu_1_5,65,61,0,4,4.262
+cmu,app_observed,US,VA,2023-03,cmu_1_5,45,45,0,0,4.267
+cmu,app_observed,US,VA,2023-04,cmu_1_5,34,34,0,0,4.647
+cmu,app_observed,US,VA,2023-05,cmu_1_5,37,37,0,0,4.351
+cmu,app_observed,US,VA,2023-06,cmu_1_5,70,70,0,0,4.8
+cmu,app_observed,US,VA,2023-07,cmu_1_5,44,44,0,0,4.341
+cmu,app_observed,US,VA,2023-08,cmu_1_5,76,76,0,0,4.645
+cmu,app_observed,US,VA,2023-09,cmu_1_5,83,83,0,0,4.554
+cmu,app_observed,US,VA,2023-10,cmu_1_5,81,81,0,0,4.481
+cmu,app_observed,US,VA,2023-11,cmu_1_5,33,32,0,1,4.212
+cmu,app_observed,US,VA,2023-12,cmu_1_5,32,31,0,1,4.344
+cmu,app_observed,US,VA,2024-01,cmu_1_5,18,17,0,1,4.111
+cmu,app_observed,US,VA,2024-02,cmu_1_5,20,20,0,0,4.1
+cmu,app_observed,US,VA,2024-03,cmu_1_5,37,34,0,3,3.811
+cmu,app_observed,US,VA,2024-04,cmu_1_5,6,6,0,0,3.833
+cmu,app_observed,US,VA,2024-05,cmu_1_5,23,23,0,0,4.304
+cmu,app_observed,US,VA,2024-06,cmu_1_5,16,16,0,0,4.25
+cmu,app_observed,US,VA,2024-07,cmu_1_5,13,12,0,1,3.846
+cmu,app_observed,US,VA,2024-08,cmu_1_5,23,20,0,3,4.174
+cmu,app_observed,US,VA,2024-09,cmu_1_5,32,32,0,0,4.281
+cmu,app_observed,US,VA,2024-10,cmu_1_5,30,30,0,0,4.233
+cmu,app_observed,US,VA,2024-11,cmu_1_5,21,21,0,0,4.143
+cmu,app_observed,US,VA,2024-12,cmu_1_5,18,18,0,0,4.111
+cmu,app_observed,US,VA,2025-01,cmu_1_5,6,6,0,0,4.5
+cmu,app_observed,US,VA,2025-02,cmu_1_5,6,6,0,0,4.5
+cmu,app_observed,US,VA,2025-03,cmu_1_5,19,19,0,0,4.105
+cmu,app_observed,US,VA,2025-04,cmu_1_5,11,11,0,0,3.818
+cmu,app_observed,US,VA,2025-05,cmu_1_5,15,15,0,0,3.733
+cmu,app_observed,US,VA,2025-06,cmu_1_5,11,11,0,0,3.818
+cmu,app_observed,US,VA,2025-07,cmu_1_5,5,5,0,0,3.8
+cmu,app_observed,US,VA,2025-08,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,VA,2025-09,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,VA,2025-10,cmu_1_5,5,5,0,0,3.2
+cmu,app_observed,US,VA,2025-11,cmu_1_5,4,3,0,1,2.5
+cmu,app_observed,US,VA,2025-12,cmu_1_5,5,5,0,0,4.0
+cmu,app_observed,US,VA,2026-01,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,VA,2026-02,cmu_1_5,3,3,0,0,4.333
+cmu,app_observed,US,VA,2026-03,cmu_1_5,8,6,0,2,3.0
+cmu,app_observed,US,VA,2026-04,cmu_1_5,9,8,0,1,3.333
+cmu,app_observed,US,VA,2026-05,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,VA,2026-06,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,US,VA,2026-07,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,VA,2026-08,cmu_1_5,3,3,0,0,4.0
+cmu,app_observed,US,VA,2026-09,cmu_1_5,8,3,0,5,1.75
+cmu,app_observed,US,VA,2026-10,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,VA,2026-11,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,VT,2019-03,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,VT,2021-07,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,VT,2021-08,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,VT,2021-09,cmu_1_5,2,1,0,1,1.5
+cmu,app_observed,US,VT,2023-08,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,WA,2018-10,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,WA,2019-01,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,US,WA,2019-04,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,WA,2019-05,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,WA,2019-09,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,WA,2019-11,cmu_1_5,5,3,0,2,2.2
+cmu,app_observed,US,WA,2019-12,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,WA,2020-01,cmu_1_5,6,6,0,0,4.167
+cmu,app_observed,US,WA,2020-02,cmu_1_5,5,5,0,0,4.0
+cmu,app_observed,US,WA,2020-03,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,WA,2020-05,cmu_1_5,4,4,0,0,4.0
+cmu,app_observed,US,WA,2020-07,cmu_1_5,3,3,0,0,4.0
+cmu,app_observed,US,WA,2020-08,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,WA,2020-09,cmu_1_5,12,10,0,2,3.833
+cmu,app_observed,US,WA,2020-10,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,WA,2020-11,cmu_1_5,5,3,0,2,2.4
+cmu,app_observed,US,WA,2020-12,cmu_1_5,4,4,0,0,3.75
+cmu,app_observed,US,WA,2021-01,cmu_1_5,3,3,0,0,4.0
+cmu,app_observed,US,WA,2021-02,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,WA,2021-03,cmu_1_5,4,2,0,2,2.25
+cmu,app_observed,US,WA,2021-04,cmu_1_5,3,2,0,1,3.0
+cmu,app_observed,US,WA,2021-05,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,WA,2021-06,cmu_1_5,5,5,0,0,4.0
+cmu,app_observed,US,WA,2021-07,cmu_1_5,5,5,0,0,4.0
+cmu,app_observed,US,WA,2021-08,cmu_1_5,4,3,0,1,3.0
+cmu,app_observed,US,WA,2021-09,cmu_1_5,2,1,0,1,2.5
+cmu,app_observed,US,WA,2021-10,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,WA,2021-11,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,WA,2022-02,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,WA,2022-03,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,WA,2022-04,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,WA,2022-05,cmu_1_5,3,3,0,0,4.0
+cmu,app_observed,US,WA,2022-06,cmu_1_5,7,7,0,0,3.714
+cmu,app_observed,US,WA,2022-07,cmu_1_5,7,7,0,0,4.0
+cmu,app_observed,US,WA,2022-08,cmu_1_5,13,13,0,0,4.0
+cmu,app_observed,US,WA,2022-09,cmu_1_5,7,7,0,0,3.714
+cmu,app_observed,US,WA,2022-10,cmu_1_5,6,6,0,0,4.167
+cmu,app_observed,US,WA,2022-11,cmu_1_5,4,4,0,0,4.5
+cmu,app_observed,US,WA,2022-12,cmu_1_5,5,5,0,0,3.4
+cmu,app_observed,US,WA,2023-01,cmu_1_5,5,5,0,0,4.0
+cmu,app_observed,US,WA,2023-02,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,WA,2023-03,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,WA,2023-04,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,WA,2023-05,cmu_1_5,9,9,0,0,4.0
+cmu,app_observed,US,WA,2023-06,cmu_1_5,6,6,0,0,3.833
+cmu,app_observed,US,WA,2023-07,cmu_1_5,6,6,0,0,3.667
+cmu,app_observed,US,WA,2023-08,cmu_1_5,15,15,0,0,3.4
+cmu,app_observed,US,WA,2023-09,cmu_1_5,7,7,0,0,3.571
+cmu,app_observed,US,WA,2023-10,cmu_1_5,7,7,0,0,3.429
+cmu,app_observed,US,WA,2023-11,cmu_1_5,8,8,0,0,3.5
+cmu,app_observed,US,WA,2023-12,cmu_1_5,8,8,0,0,4.125
+cmu,app_observed,US,WA,2024-01,cmu_1_5,5,5,0,0,4.0
+cmu,app_observed,US,WA,2024-02,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,WA,2024-03,cmu_1_5,10,10,0,0,3.6
+cmu,app_observed,US,WA,2024-04,cmu_1_5,6,6,0,0,3.0
+cmu,app_observed,US,WA,2024-05,cmu_1_5,19,19,0,0,3.263
+cmu,app_observed,US,WA,2024-06,cmu_1_5,12,12,0,0,3.417
+cmu,app_observed,US,WA,2024-07,cmu_1_5,21,21,0,0,3.095
+cmu,app_observed,US,WA,2024-08,cmu_1_5,30,30,0,0,3.167
+cmu,app_observed,US,WA,2024-09,cmu_1_5,28,28,0,0,3.5
+cmu,app_observed,US,WA,2024-10,cmu_1_5,12,10,0,2,2.833
+cmu,app_observed,US,WA,2024-11,cmu_1_5,8,8,0,0,3.25
+cmu,app_observed,US,WA,2024-12,cmu_1_5,10,10,0,0,3.3
+cmu,app_observed,US,WA,2025-01,cmu_1_5,12,12,0,0,3.167
+cmu,app_observed,US,WA,2025-02,cmu_1_5,10,10,0,0,3.2
+cmu,app_observed,US,WA,2025-03,cmu_1_5,11,11,0,0,3.0
+cmu,app_observed,US,WA,2025-04,cmu_1_5,15,15,0,0,3.333
+cmu,app_observed,US,WA,2025-05,cmu_1_5,15,15,0,0,3.267
+cmu,app_observed,US,WA,2025-06,cmu_1_5,18,18,0,0,3.667
+cmu,app_observed,US,WA,2025-07,cmu_1_5,19,19,0,0,3.368
+cmu,app_observed,US,WA,2025-08,cmu_1_5,25,25,0,0,3.24
+cmu,app_observed,US,WA,2025-09,cmu_1_5,24,24,0,0,3.292
+cmu,app_observed,US,WA,2025-10,cmu_1_5,23,23,0,0,3.261
+cmu,app_observed,US,WA,2025-11,cmu_1_5,22,22,0,0,3.182
+cmu,app_observed,US,WA,2025-12,cmu_1_5,22,22,0,0,3.182
+cmu,app_observed,US,WA,2026-01,cmu_1_5,24,24,0,0,3.208
+cmu,app_observed,US,WA,2026-02,cmu_1_5,16,16,0,0,3.188
+cmu,app_observed,US,WA,2026-03,cmu_1_5,24,24,0,0,3.167
+cmu,app_observed,US,WA,2026-04,cmu_1_5,23,23,0,0,3.13
+cmu,app_observed,US,WA,2026-05,cmu_1_5,20,20,0,0,3.1
+cmu,app_observed,US,WA,2026-06,cmu_1_5,21,21,0,0,3.286
+cmu,app_observed,US,WA,2026-07,cmu_1_5,28,28,0,0,3.357
+cmu,app_observed,US,WA,2026-08,cmu_1_5,17,17,0,0,3.118
+cmu,app_observed,US,WA,2026-09,cmu_1_5,16,16,0,0,3.063
+cmu,app_observed,US,WA,2026-10,cmu_1_5,16,16,0,0,3.125
+cmu,app_observed,US,WA,2026-11,cmu_1_5,21,21,0,0,3.0
+cmu,app_observed,US,WA,2026-12,cmu_1_5,17,16,0,1,3.176
+cmu,app_observed,US,WI,2023-05,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,WI,2023-06,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,WI,2023-12,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,WI,2024-01,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,WI,2024-04,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,WI,2024-08,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,WI,2024-09,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,WI,2024-11,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,WI,2024-12,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,WI,2025-05,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,WI,2025-06,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,WI,2025-07,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,WI,2025-08,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,WI,2025-09,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,WI,2026-03,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,WI,2026-05,cmu_1_5,3,3,0,0,4.0
+cmu,app_observed,US,WI,2026-06,cmu_1_5,3,3,0,0,3.667
+cmu,app_observed,US,WI,2026-07,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,US,WI,2026-09,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,WV,2016-10,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,WV,2016-11,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,WV,2017-01,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,WV,2018-02,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,WV,2018-06,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,WV,2019-08,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,WV,2020-01,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,WV,2020-06,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,WV,2022-01,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,WV,2022-02,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,WV,2023-01,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,WV,2023-04,cmu_1_5,2,2,0,0,4.5
+cmu,app_observed,US,WV,2023-09,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,WV,2023-10,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,WV,2024-03,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,WV,2024-04,cmu_1_5,2,2,0,0,4.5
+cmu,app_observed,US,WV,2024-09,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,WV,2024-11,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,WV,2024-12,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,WV,2026-08,cmu_1_5,7,7,0,0,4.0
+cmu,app_observed,US,WV,2026-09,cmu_1_5,4,4,0,0,4.5
+cmu,app_observed,US,WV,2026-10,cmu_1_5,3,3,0,0,4.333
+cmu,app_observed,US,WV,2026-11,cmu_1_5,6,5,0,1,4.167
+cmu,app_observed,US,WV,2026-12,cmu_1_5,4,4,0,0,5.0
+cmu,app_observed,US,WY,2019-08,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,,2017-07,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,,2017-08,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,,2018-12,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,,2019-01,cmu_1_5,2,0,0,2,1.0
+cmu,app_observed,US,,2019-03,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,,2019-06,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,US,,2019-07,cmu_1_5,2,2,0,0,2.5
+cmu,app_observed,US,,2019-08,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,,2020-01,cmu_1_5,3,3,0,0,4.0
+cmu,app_observed,US,,2020-05,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,,2020-08,cmu_1_5,3,2,0,1,2.333
+cmu,app_observed,US,,2020-09,cmu_1_5,5,5,0,0,5.0
+cmu,app_observed,US,,2020-10,cmu_1_5,2,1,0,1,2.0
+cmu,app_observed,US,,2020-11,cmu_1_5,4,4,0,0,4.25
+cmu,app_observed,US,,2020-12,cmu_1_5,10,9,0,1,3.7
+cmu,app_observed,US,,2021-01,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,,2021-02,cmu_1_5,3,3,0,0,4.333
+cmu,app_observed,US,,2021-03,cmu_1_5,8,8,0,0,3.75
+cmu,app_observed,US,,2021-04,cmu_1_5,15,14,0,1,4.133
+cmu,app_observed,US,,2021-05,cmu_1_5,12,9,0,3,2.917
+cmu,app_observed,US,,2021-06,cmu_1_5,7,7,0,0,4.714
+cmu,app_observed,US,,2021-07,cmu_1_5,7,7,0,0,3.571
+cmu,app_observed,US,,2021-08,cmu_1_5,8,7,0,1,3.5
+cmu,app_observed,US,,2021-09,cmu_1_5,14,13,0,1,3.714
+cmu,app_observed,US,,2021-10,cmu_1_5,13,12,0,1,3.846
+cmu,app_observed,US,,2022-02,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,,2022-03,cmu_1_5,2,1,0,1,2.5
+cmu,app_observed,US,,2022-04,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,,2022-05,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,,2022-06,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,,2022-08,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,,2022-09,cmu_1_5,2,1,0,1,2.5
+cmu,app_observed,US,,2022-10,cmu_1_5,3,3,0,0,4.333
+cmu,app_observed,US,,2023-04,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,,2023-05,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,,2023-09,cmu_1_5,3,3,0,0,5.0
+cmu,app_observed,US,,2023-10,cmu_1_5,3,3,0,0,3.0
+cmu,app_observed,US,,2023-11,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,,2024-02,cmu_1_5,2,1,0,1,2.5
+cmu,app_observed,US,,2024-03,cmu_1_5,2,2,0,0,4.5
+cmu,app_observed,US,,2024-04,cmu_1_5,4,4,0,0,4.5
+cmu,app_observed,US,,2024-05,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,,2024-06,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,,2024-07,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,,2024-08,cmu_1_5,3,2,0,1,3.0
+cmu,app_observed,US,,2024-09,cmu_1_5,3,2,0,1,3.333
+cmu,app_observed,US,,2024-10,cmu_1_5,5,4,0,1,3.6
+cmu,app_observed,US,,2024-12,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,,2025-02,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,,2025-03,cmu_1_5,4,4,0,0,3.25
+cmu,app_observed,US,,2025-04,cmu_1_5,7,7,0,0,4.143
+cmu,app_observed,US,,2025-05,cmu_1_5,2,2,0,0,4.5
+cmu,app_observed,US,,2025-06,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,,2025-07,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,,2025-08,cmu_1_5,3,3,0,0,4.333
+cmu,app_observed,US,,2025-09,cmu_1_5,2,2,0,0,4.5
+cmu,app_observed,US,,2025-11,cmu_1_5,2,2,0,0,5.0
+cmu,app_observed,US,,2025-12,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,,2026-02,cmu_1_5,2,2,0,0,3.0
+cmu,app_observed,US,,2026-03,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,US,,2026-05,cmu_1_5,5,5,0,0,3.8
+cmu,app_observed,US,,2026-06,cmu_1_5,4,4,0,0,4.5
+cmu,app_observed,US,,2026-07,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,US,,2026-08,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,US,,2026-09,cmu_1_5,2,2,0,0,4.0
+cmu,app_observed,US,,2026-10,cmu_1_5,2,2,0,0,3.5
+cmu,app_observed,US,,2026-12,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,VN,,2019-12,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,ZA,,2022-01,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,ZA,,2022-10,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,ZA,,2022-12,cmu_1_5,1,1,0,0,2.0
+cmu,app_observed,ZA,,2023-11,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,ZA,,2024-04,cmu_1_5,1,1,0,0,4.0
+cmu,app_observed,ZA,,2024-08,cmu_1_5,1,1,0,0,3.0
+cmu,app_observed,ZA,,2025-01,cmu_1_5,2,1,0,1,2.5
+cmu,app_observed,ZA,,2026-10,cmu_1_5,7,3,0,4,2.429
+cmu,app_observed,ZA,,2026-11,cmu_1_5,5,5,0,0,4.4
+cmu,app_observed,ZA,,2026-12,cmu_1_5,9,7,0,2,3.667
+cmu,app_observed,,,2017-01,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,,,2019-08,cmu_1_5,12,12,0,0,5.0
+cmu,app_observed,,,2019-09,cmu_1_5,9,9,0,0,5.0
+cmu,app_observed,,,2019-10,cmu_1_5,10,10,0,0,5.0
+cmu,app_observed,,,2020-01,cmu_1_5,3,3,0,0,4.667
+cmu,app_observed,,,2021-08,cmu_1_5,2,2,0,0,2.0
+cmu,app_observed,,,2021-10,cmu_1_5,1,1,0,0,5.0
+cmu,app_observed,,,2024-09,cmu_1_5,1,0,0,1,1.0
+cmu,app_observed,,,2024-12,cmu_1_5,1,0,0,1,1.0
+dnoses,app_date_unspecified_zone,AR,,2019-06,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,AR,,2019-09,dnoses_ordinal_0_6,1,1,0,0,2.0
+dnoses,app_date_unspecified_zone,AR,,2020-07,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,AR,,2021-10,dnoses_ordinal_0_6,1,0,1,0,1.0
+dnoses,app_date_unspecified_zone,AT,,2019-03,dnoses_ordinal_0_6,1,1,0,0,1.0
+dnoses,app_date_unspecified_zone,AT,,2019-06,dnoses_ordinal_0_6,7,7,0,0,2.571
+dnoses,app_date_unspecified_zone,AT,,2019-07,dnoses_ordinal_0_6,2,2,0,0,2.5
+dnoses,app_date_unspecified_zone,AT,,2021-02,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,AU,,2019-09,dnoses_ordinal_0_6,2,2,0,0,4.0
+dnoses,app_date_unspecified_zone,AU,,2020-09,dnoses_ordinal_0_6,1,0,1,0,1.0
+dnoses,app_date_unspecified_zone,AU,,2020-11,dnoses_ordinal_0_6,1,1,0,0,6.0
+dnoses,app_date_unspecified_zone,AU,,2020-12,dnoses_ordinal_0_6,4,2,2,0,1.75
+dnoses,app_date_unspecified_zone,AU,,2021-06,dnoses_ordinal_0_6,1,1,0,0,6.0
+dnoses,app_date_unspecified_zone,BE,,2019-06,dnoses_ordinal_0_6,5,5,0,0,3.4
+dnoses,app_date_unspecified_zone,BE,,2019-07,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,BE,,2019-09,dnoses_ordinal_0_6,2,2,0,0,4.5
+dnoses,app_date_unspecified_zone,BE,,2019-10,dnoses_ordinal_0_6,5,5,0,0,3.0
+dnoses,app_date_unspecified_zone,BE,,2019-12,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,BE,,2020-11,dnoses_ordinal_0_6,1,1,0,0,6.0
+dnoses,app_date_unspecified_zone,BF,,2021-04,dnoses_ordinal_0_6,1,1,0,0,6.0
+dnoses,app_date_unspecified_zone,BG,,2019-11,dnoses_ordinal_0_6,6,6,0,0,3.333
+dnoses,app_date_unspecified_zone,BG,,2020-09,dnoses_ordinal_0_6,4,4,0,0,4.5
+dnoses,app_date_unspecified_zone,BG,,2020-10,dnoses_ordinal_0_6,1,1,0,0,5.0
+dnoses,app_date_unspecified_zone,BG,,2021-06,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,BN,,2020-10,dnoses_ordinal_0_6,21,5,16,0,1.333
+dnoses,app_date_unspecified_zone,CA,,2021-08,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,CH,,2021-04,dnoses_ordinal_0_6,2,2,0,0,6.0
+dnoses,app_date_unspecified_zone,CL,"Los Alamos, Chile",2019-11,dnoses_ordinal_0_6,18,18,0,0,2.5
+dnoses,app_date_unspecified_zone,CL,"Los Alamos, Chile",2019-12,dnoses_ordinal_0_6,79,79,0,0,1.165
+dnoses,app_date_unspecified_zone,CL,"Los Alamos, Chile",2020-01,dnoses_ordinal_0_6,345,345,0,0,3.067
+dnoses,app_date_unspecified_zone,CL,"Los Alamos, Chile",2020-02,dnoses_ordinal_0_6,1048,1048,0,0,3.335
+dnoses,app_date_unspecified_zone,CL,"Los Alamos, Chile",2020-03,dnoses_ordinal_0_6,928,928,0,0,2.814
+dnoses,app_date_unspecified_zone,CL,"Los Alamos, Chile",2020-04,dnoses_ordinal_0_6,703,703,0,0,2.691
+dnoses,app_date_unspecified_zone,CL,"Los Alamos, Chile",2020-05,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,CL,"Los Alamos, Chile",2020-06,dnoses_ordinal_0_6,48,48,0,0,2.333
+dnoses,app_date_unspecified_zone,CL,"Los Alamos, Chile",2020-09,dnoses_ordinal_0_6,51,37,14,0,2.294
+dnoses,app_date_unspecified_zone,CL,"Los Alamos, Chile",2020-12,dnoses_ordinal_0_6,49,13,36,0,1.327
+dnoses,app_date_unspecified_zone,CL,,2019-06,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,CL,,2019-07,dnoses_ordinal_0_6,2,2,0,0,3.5
+dnoses,app_date_unspecified_zone,CL,,2019-08,dnoses_ordinal_0_6,2,2,0,0,2.0
+dnoses,app_date_unspecified_zone,CL,,2019-10,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,CL,,2019-11,dnoses_ordinal_0_6,7,7,0,0,3.143
+dnoses,app_date_unspecified_zone,CL,,2019-12,dnoses_ordinal_0_6,3,3,0,0,3.667
+dnoses,app_date_unspecified_zone,CL,,2020-01,dnoses_ordinal_0_6,2,2,0,0,3.5
+dnoses,app_date_unspecified_zone,CL,,2020-02,dnoses_ordinal_0_6,1,1,0,0,5.0
+dnoses,app_date_unspecified_zone,CL,,2020-03,dnoses_ordinal_0_6,2,2,0,0,2.5
+dnoses,app_date_unspecified_zone,CL,,2020-06,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,CL,,2020-08,dnoses_ordinal_0_6,5,5,0,0,2.6
+dnoses,app_date_unspecified_zone,CL,,2020-09,dnoses_ordinal_0_6,1,1,0,0,5.0
+dnoses,app_date_unspecified_zone,CL,,2020-12,dnoses_ordinal_0_6,2,2,0,0,2.5
+dnoses,app_date_unspecified_zone,CL,,2021-02,dnoses_ordinal_0_6,1,1,0,0,2.0
+dnoses,app_date_unspecified_zone,CL,,2021-05,dnoses_ordinal_0_6,1,1,0,0,6.0
+dnoses,app_date_unspecified_zone,CL,,2021-08,dnoses_ordinal_0_6,1,1,0,0,2.0
+dnoses,app_date_unspecified_zone,CL,,2021-11,dnoses_ordinal_0_6,1,1,0,0,5.0
+dnoses,app_date_unspecified_zone,CO,,2019-06,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,CO,,2019-11,dnoses_ordinal_0_6,4,4,0,0,2.5
+dnoses,app_date_unspecified_zone,CO,,2019-12,dnoses_ordinal_0_6,5,5,0,0,5.0
+dnoses,app_date_unspecified_zone,CO,,2020-05,dnoses_ordinal_0_6,2,2,0,0,3.0
+dnoses,app_date_unspecified_zone,CO,,2020-06,dnoses_ordinal_0_6,10,10,0,0,2.7
+dnoses,app_date_unspecified_zone,CO,,2020-07,dnoses_ordinal_0_6,36,36,0,0,3.833
+dnoses,app_date_unspecified_zone,CO,,2020-08,dnoses_ordinal_0_6,6,6,0,0,4.667
+dnoses,app_date_unspecified_zone,CO,,2020-09,dnoses_ordinal_0_6,11,11,0,0,3.455
+dnoses,app_date_unspecified_zone,CO,,2020-10,dnoses_ordinal_0_6,5,5,0,0,4.2
+dnoses,app_date_unspecified_zone,CO,,2020-11,dnoses_ordinal_0_6,6,6,0,0,4.333
+dnoses,app_date_unspecified_zone,CO,,2020-12,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,CO,,2021-02,dnoses_ordinal_0_6,6,5,1,0,3.333
+dnoses,app_date_unspecified_zone,CO,,2021-04,dnoses_ordinal_0_6,1,0,1,0,1.0
+dnoses,app_date_unspecified_zone,CO,,2021-05,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,CO,,2021-06,dnoses_ordinal_0_6,3,3,0,0,4.333
+dnoses,app_date_unspecified_zone,CO,,2021-08,dnoses_ordinal_0_6,1,1,0,0,5.0
+dnoses,app_date_unspecified_zone,CO,,2021-09,dnoses_ordinal_0_6,24,19,5,0,2.833
+dnoses,app_date_unspecified_zone,CO,,2021-10,dnoses_ordinal_0_6,12,10,2,0,2.917
+dnoses,app_date_unspecified_zone,CO,,2021-11,dnoses_ordinal_0_6,4,3,1,0,4.25
+dnoses,app_date_unspecified_zone,CZ,,2020-08,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,DE,Schermbeck,2019-09,dnoses_ordinal_0_6,3,3,0,0,2.333
+dnoses,app_date_unspecified_zone,DE,Schermbeck,2020-08,dnoses_ordinal_0_6,3,2,1,0,2.667
+dnoses,app_date_unspecified_zone,DE,Schermbeck,2020-09,dnoses_ordinal_0_6,2,2,0,0,2.5
+dnoses,app_date_unspecified_zone,DE,Schermbeck,2020-10,dnoses_ordinal_0_6,4,1,3,0,1.0
+dnoses,app_date_unspecified_zone,DE,Schermbeck,2020-11,dnoses_ordinal_0_6,5,0,5,0,1.0
+dnoses,app_date_unspecified_zone,DE,Schermbeck,2020-12,dnoses_ordinal_0_6,7,0,7,0,1.0
+dnoses,app_date_unspecified_zone,DE,Schermbeck,2021-01,dnoses_ordinal_0_6,7,1,6,0,1.143
+dnoses,app_date_unspecified_zone,DE,,2019-05,dnoses_ordinal_0_6,1,1,0,0,1.0
+dnoses,app_date_unspecified_zone,DE,,2019-06,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,DE,,2020-04,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,DE,,2020-09,dnoses_ordinal_0_6,2,1,1,0,2.0
+dnoses,app_date_unspecified_zone,DE,,2020-10,dnoses_ordinal_0_6,1,1,0,0,6.0
+dnoses,app_date_unspecified_zone,DE,,2020-11,dnoses_ordinal_0_6,4,1,3,0,1.0
+dnoses,app_date_unspecified_zone,DE,,2021-01,dnoses_ordinal_0_6,1,1,0,0,1.0
+dnoses,app_date_unspecified_zone,DE,,2021-04,dnoses_ordinal_0_6,1,0,1,0,1.0
+dnoses,app_date_unspecified_zone,DE,,2021-08,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,DK,,2021-06,dnoses_ordinal_0_6,15,15,0,0,4.867
+dnoses,app_date_unspecified_zone,DK,,2021-07,dnoses_ordinal_0_6,6,6,0,0,4.333
+dnoses,app_date_unspecified_zone,DK,,2021-08,dnoses_ordinal_0_6,3,3,0,0,5.0
+dnoses,app_date_unspecified_zone,EC,,2019-12,dnoses_ordinal_0_6,1,1,0,0,1.0
+dnoses,app_date_unspecified_zone,EC,,2020-02,dnoses_ordinal_0_6,2,2,0,0,1.0
+dnoses,app_date_unspecified_zone,EG,,2020-11,dnoses_ordinal_0_6,2,2,0,0,1.0
+dnoses,app_date_unspecified_zone,EG,,2021-05,dnoses_ordinal_0_6,1,1,0,0,2.0
+dnoses,app_date_unspecified_zone,ES,Forum,2019-04,dnoses_ordinal_0_6,5,5,0,0,3.8
+dnoses,app_date_unspecified_zone,ES,Forum,2019-05,dnoses_ordinal_0_6,68,68,0,0,3.147
+dnoses,app_date_unspecified_zone,ES,Forum,2019-06,dnoses_ordinal_0_6,90,90,0,0,3.989
+dnoses,app_date_unspecified_zone,ES,Forum,2019-07,dnoses_ordinal_0_6,81,81,0,0,4.296
+dnoses,app_date_unspecified_zone,ES,Forum,2019-08,dnoses_ordinal_0_6,28,28,0,0,4.786
+dnoses,app_date_unspecified_zone,ES,Forum,2019-09,dnoses_ordinal_0_6,29,29,0,0,4.414
+dnoses,app_date_unspecified_zone,ES,Forum,2019-10,dnoses_ordinal_0_6,28,28,0,0,4.036
+dnoses,app_date_unspecified_zone,ES,Forum,2019-11,dnoses_ordinal_0_6,7,7,0,0,4.143
+dnoses,app_date_unspecified_zone,ES,Forum,2019-12,dnoses_ordinal_0_6,8,8,0,0,3.25
+dnoses,app_date_unspecified_zone,ES,Forum,2020-01,dnoses_ordinal_0_6,12,12,0,0,4.583
+dnoses,app_date_unspecified_zone,ES,Forum,2020-02,dnoses_ordinal_0_6,23,23,0,0,4.304
+dnoses,app_date_unspecified_zone,ES,Forum,2020-03,dnoses_ordinal_0_6,21,21,0,0,4.571
+dnoses,app_date_unspecified_zone,ES,Forum,2020-04,dnoses_ordinal_0_6,6,6,0,0,4.333
+dnoses,app_date_unspecified_zone,ES,Forum,2020-05,dnoses_ordinal_0_6,47,47,0,0,4.362
+dnoses,app_date_unspecified_zone,ES,Forum,2020-06,dnoses_ordinal_0_6,68,68,0,0,4.441
+dnoses,app_date_unspecified_zone,ES,Forum,2020-07,dnoses_ordinal_0_6,79,79,0,0,4.696
+dnoses,app_date_unspecified_zone,ES,Forum,2020-08,dnoses_ordinal_0_6,24,23,1,0,4.667
+dnoses,app_date_unspecified_zone,ES,Forum,2020-09,dnoses_ordinal_0_6,24,24,0,0,4.5
+dnoses,app_date_unspecified_zone,ES,Forum,2020-10,dnoses_ordinal_0_6,24,23,1,0,5.042
+dnoses,app_date_unspecified_zone,ES,Forum,2020-11,dnoses_ordinal_0_6,7,7,0,0,4.286
+dnoses,app_date_unspecified_zone,ES,Forum,2020-12,dnoses_ordinal_0_6,4,3,1,0,4.25
+dnoses,app_date_unspecified_zone,ES,Forum,2021-01,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,ES,Forum,2021-02,dnoses_ordinal_0_6,5,5,0,0,4.8
+dnoses,app_date_unspecified_zone,ES,Forum,2021-03,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,ES,Forum,2021-04,dnoses_ordinal_0_6,3,3,0,0,3.333
+dnoses,app_date_unspecified_zone,ES,Forum,2021-05,dnoses_ordinal_0_6,73,71,2,0,2.205
+dnoses,app_date_unspecified_zone,ES,Forum,2021-06,dnoses_ordinal_0_6,5,4,1,0,4.8
+dnoses,app_date_unspecified_zone,ES,Forum,2021-07,dnoses_ordinal_0_6,2,2,0,0,5.0
+dnoses,app_date_unspecified_zone,ES,Forum,2021-08,dnoses_ordinal_0_6,7,7,0,0,5.143
+dnoses,app_date_unspecified_zone,ES,Forum,2021-09,dnoses_ordinal_0_6,4,4,0,0,5.5
+dnoses,app_date_unspecified_zone,ES,Forum,2021-10,dnoses_ordinal_0_6,6,6,0,0,5.5
+dnoses,app_date_unspecified_zone,ES,Garraf,2019-09,dnoses_ordinal_0_6,14,14,0,0,3.429
+dnoses,app_date_unspecified_zone,ES,Garraf,2019-10,dnoses_ordinal_0_6,20,20,0,0,3.8
+dnoses,app_date_unspecified_zone,ES,Garraf,2019-11,dnoses_ordinal_0_6,4,4,0,0,3.5
+dnoses,app_date_unspecified_zone,ES,Garraf,2019-12,dnoses_ordinal_0_6,3,3,0,0,2.333
+dnoses,app_date_unspecified_zone,ES,Garraf,2020-01,dnoses_ordinal_0_6,4,4,0,0,2.0
+dnoses,app_date_unspecified_zone,ES,Garraf,2020-02,dnoses_ordinal_0_6,2,2,0,0,1.5
+dnoses,app_date_unspecified_zone,ES,Garraf,2020-03,dnoses_ordinal_0_6,2,2,0,0,2.0
+dnoses,app_date_unspecified_zone,ES,Garraf,2020-04,dnoses_ordinal_0_6,6,6,0,0,3.5
+dnoses,app_date_unspecified_zone,ES,Garraf,2020-05,dnoses_ordinal_0_6,12,12,0,0,3.667
+dnoses,app_date_unspecified_zone,ES,Garraf,2020-06,dnoses_ordinal_0_6,8,8,0,0,4.0
+dnoses,app_date_unspecified_zone,ES,Garraf,2020-07,dnoses_ordinal_0_6,14,14,0,0,3.643
+dnoses,app_date_unspecified_zone,ES,Garraf,2020-08,dnoses_ordinal_0_6,9,9,0,0,3.667
+dnoses,app_date_unspecified_zone,ES,Garraf,2020-09,dnoses_ordinal_0_6,7,7,0,0,4.143
+dnoses,app_date_unspecified_zone,ES,Garraf,2020-10,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,ES,Garraf,2020-11,dnoses_ordinal_0_6,5,5,0,0,2.6
+dnoses,app_date_unspecified_zone,ES,Garraf,2020-12,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,ES,Garraf,2021-03,dnoses_ordinal_0_6,2,2,0,0,1.5
+dnoses,app_date_unspecified_zone,ES,Garraf,2021-05,dnoses_ordinal_0_6,2,2,0,0,3.5
+dnoses,app_date_unspecified_zone,ES,Garraf,2021-06,dnoses_ordinal_0_6,2,2,0,0,3.0
+dnoses,app_date_unspecified_zone,ES,Institut Joan de Austria (OC escuelas FECYT),2021-05,dnoses_ordinal_0_6,1,1,0,0,2.0
+dnoses,app_date_unspecified_zone,ES,"Masquefa, Esparraguera, Pierola, Colbató y Els Hostalets de Pierola",2021-05,dnoses_ordinal_0_6,7,7,0,0,4.714
+dnoses,app_date_unspecified_zone,ES,"Masquefa, Esparraguera, Pierola, Colbató y Els Hostalets de Pierola",2021-06,dnoses_ordinal_0_6,22,21,1,0,3.727
+dnoses,app_date_unspecified_zone,ES,"Masquefa, Esparraguera, Pierola, Colbató y Els Hostalets de Pierola",2021-07,dnoses_ordinal_0_6,57,55,2,0,4.333
+dnoses,app_date_unspecified_zone,ES,"Masquefa, Esparraguera, Pierola, Colbató y Els Hostalets de Pierola",2021-08,dnoses_ordinal_0_6,19,19,0,0,4.158
+dnoses,app_date_unspecified_zone,ES,"Masquefa, Esparraguera, Pierola, Colbató y Els Hostalets de Pierola",2021-09,dnoses_ordinal_0_6,49,48,1,0,4.857
+dnoses,app_date_unspecified_zone,ES,"Masquefa, Esparraguera, Pierola, Colbató y Els Hostalets de Pierola",2021-10,dnoses_ordinal_0_6,20,19,1,0,5.05
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2019-05,dnoses_ordinal_0_6,18,18,0,0,4.333
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2019-06,dnoses_ordinal_0_6,25,25,0,0,4.28
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2019-07,dnoses_ordinal_0_6,20,20,0,0,4.8
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2019-08,dnoses_ordinal_0_6,23,23,0,0,4.565
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2019-09,dnoses_ordinal_0_6,5,5,0,0,3.8
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2019-10,dnoses_ordinal_0_6,11,11,0,0,4.364
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2019-11,dnoses_ordinal_0_6,3,3,0,0,4.333
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2019-12,dnoses_ordinal_0_6,8,8,0,0,5.0
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2020-01,dnoses_ordinal_0_6,4,4,0,0,4.0
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2020-02,dnoses_ordinal_0_6,18,18,0,0,5.111
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2020-03,dnoses_ordinal_0_6,10,10,0,0,5.0
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2020-04,dnoses_ordinal_0_6,17,17,0,0,5.235
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2020-05,dnoses_ordinal_0_6,19,19,0,0,4.211
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2020-06,dnoses_ordinal_0_6,30,30,0,0,4.8
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2020-07,dnoses_ordinal_0_6,13,13,0,0,4.538
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2020-08,dnoses_ordinal_0_6,15,15,0,0,4.867
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2020-09,dnoses_ordinal_0_6,7,7,0,0,5.286
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2020-10,dnoses_ordinal_0_6,8,8,0,0,4.75
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2020-11,dnoses_ordinal_0_6,4,4,0,0,5.0
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2020-12,dnoses_ordinal_0_6,3,3,0,0,4.0
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2021-01,dnoses_ordinal_0_6,7,7,0,0,5.286
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2021-02,dnoses_ordinal_0_6,10,10,0,0,5.7
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2021-03,dnoses_ordinal_0_6,4,4,0,0,5.75
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2021-04,dnoses_ordinal_0_6,1,1,0,0,6.0
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2021-05,dnoses_ordinal_0_6,7,7,0,0,5.857
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2021-06,dnoses_ordinal_0_6,10,10,0,0,5.4
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2021-07,dnoses_ordinal_0_6,10,10,0,0,5.5
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2021-08,dnoses_ordinal_0_6,5,5,0,0,5.4
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2021-09,dnoses_ordinal_0_6,3,3,0,0,6.0
+dnoses,app_date_unspecified_zone,ES,Villanueva del Pardillo,2021-10,dnoses_ordinal_0_6,8,8,0,0,6.0
+dnoses,app_date_unspecified_zone,ES,Villarrobledo,2021-04,dnoses_ordinal_0_6,10,10,0,0,4.4
+dnoses,app_date_unspecified_zone,ES,Villarrobledo,2021-05,dnoses_ordinal_0_6,29,27,2,0,4.69
+dnoses,app_date_unspecified_zone,ES,Villarrobledo,2021-06,dnoses_ordinal_0_6,27,27,0,0,4.852
+dnoses,app_date_unspecified_zone,ES,Villarrobledo,2021-07,dnoses_ordinal_0_6,8,8,0,0,5.625
+dnoses,app_date_unspecified_zone,ES,Villarrobledo,2021-08,dnoses_ordinal_0_6,1,1,0,0,6.0
+dnoses,app_date_unspecified_zone,ES,Ólvega,2021-05,dnoses_ordinal_0_6,7,4,3,0,2.571
+dnoses,app_date_unspecified_zone,ES,Ólvega,2021-06,dnoses_ordinal_0_6,5,5,0,0,4.2
+dnoses,app_date_unspecified_zone,ES,Ólvega,2021-08,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,ES,,2019-02,dnoses_ordinal_0_6,5,5,0,0,2.6
+dnoses,app_date_unspecified_zone,ES,,2019-03,dnoses_ordinal_0_6,4,4,0,0,4.0
+dnoses,app_date_unspecified_zone,ES,,2019-04,dnoses_ordinal_0_6,26,26,0,0,3.385
+dnoses,app_date_unspecified_zone,ES,,2019-05,dnoses_ordinal_0_6,35,35,0,0,3.286
+dnoses,app_date_unspecified_zone,ES,,2019-06,dnoses_ordinal_0_6,46,46,0,0,3.804
+dnoses,app_date_unspecified_zone,ES,,2019-07,dnoses_ordinal_0_6,14,14,0,0,2.714
+dnoses,app_date_unspecified_zone,ES,,2019-08,dnoses_ordinal_0_6,25,25,0,0,3.76
+dnoses,app_date_unspecified_zone,ES,,2019-09,dnoses_ordinal_0_6,38,38,0,0,3.658
+dnoses,app_date_unspecified_zone,ES,,2019-10,dnoses_ordinal_0_6,34,34,0,0,4.206
+dnoses,app_date_unspecified_zone,ES,,2019-11,dnoses_ordinal_0_6,10,10,0,0,3.5
+dnoses,app_date_unspecified_zone,ES,,2019-12,dnoses_ordinal_0_6,7,7,0,0,4.286
+dnoses,app_date_unspecified_zone,ES,,2020-01,dnoses_ordinal_0_6,5,5,0,0,3.6
+dnoses,app_date_unspecified_zone,ES,,2020-02,dnoses_ordinal_0_6,11,11,0,0,3.364
+dnoses,app_date_unspecified_zone,ES,,2020-03,dnoses_ordinal_0_6,7,7,0,0,4.0
+dnoses,app_date_unspecified_zone,ES,,2020-04,dnoses_ordinal_0_6,5,5,0,0,3.8
+dnoses,app_date_unspecified_zone,ES,,2020-05,dnoses_ordinal_0_6,10,10,0,0,2.8
+dnoses,app_date_unspecified_zone,ES,,2020-06,dnoses_ordinal_0_6,9,9,0,0,4.0
+dnoses,app_date_unspecified_zone,ES,,2020-07,dnoses_ordinal_0_6,27,18,9,0,2.0
+dnoses,app_date_unspecified_zone,ES,,2020-08,dnoses_ordinal_0_6,26,26,0,0,3.5
+dnoses,app_date_unspecified_zone,ES,,2020-09,dnoses_ordinal_0_6,14,12,2,0,3.786
+dnoses,app_date_unspecified_zone,ES,,2020-10,dnoses_ordinal_0_6,4,3,1,0,3.0
+dnoses,app_date_unspecified_zone,ES,,2020-11,dnoses_ordinal_0_6,28,19,9,0,1.393
+dnoses,app_date_unspecified_zone,ES,,2020-12,dnoses_ordinal_0_6,6,4,2,0,2.667
+dnoses,app_date_unspecified_zone,ES,,2021-01,dnoses_ordinal_0_6,2,2,0,0,3.5
+dnoses,app_date_unspecified_zone,ES,,2021-02,dnoses_ordinal_0_6,3,2,1,0,2.0
+dnoses,app_date_unspecified_zone,ES,,2021-03,dnoses_ordinal_0_6,3,3,0,0,5.0
+dnoses,app_date_unspecified_zone,ES,,2021-04,dnoses_ordinal_0_6,71,63,8,0,3.465
+dnoses,app_date_unspecified_zone,ES,,2021-05,dnoses_ordinal_0_6,34,31,3,0,3.265
+dnoses,app_date_unspecified_zone,ES,,2021-06,dnoses_ordinal_0_6,37,33,4,0,3.243
+dnoses,app_date_unspecified_zone,ES,,2021-07,dnoses_ordinal_0_6,6,3,3,0,3.0
+dnoses,app_date_unspecified_zone,ES,,2021-08,dnoses_ordinal_0_6,6,6,0,0,4.167
+dnoses,app_date_unspecified_zone,ES,,2021-09,dnoses_ordinal_0_6,28,25,3,0,3.5
+dnoses,app_date_unspecified_zone,ES,,2021-10,dnoses_ordinal_0_6,5,5,0,0,3.8
+dnoses,app_date_unspecified_zone,ES,,2021-11,dnoses_ordinal_0_6,15,15,0,0,4.467
+dnoses,app_date_unspecified_zone,FJ,,2021-04,dnoses_ordinal_0_6,1,0,1,0,3.0
+dnoses,app_date_unspecified_zone,FR,,2019-02,dnoses_ordinal_0_6,1,1,0,0,2.0
+dnoses,app_date_unspecified_zone,FR,,2019-08,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,FR,,2019-11,dnoses_ordinal_0_6,1,1,0,0,2.0
+dnoses,app_date_unspecified_zone,FR,,2020-04,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,FR,,2020-08,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,FR,,2020-09,dnoses_ordinal_0_6,1,0,1,0,1.0
+dnoses,app_date_unspecified_zone,FR,,2020-12,dnoses_ordinal_0_6,1,0,1,0,1.0
+dnoses,app_date_unspecified_zone,FR,,2021-05,dnoses_ordinal_0_6,2,1,1,0,5.0
+dnoses,app_date_unspecified_zone,FR,,2021-07,dnoses_ordinal_0_6,1,0,1,0,1.0
+dnoses,app_date_unspecified_zone,GB,Plaistow,2020-08,dnoses_ordinal_0_6,1,0,1,0,1.0
+dnoses,app_date_unspecified_zone,GB,Plaistow,2020-11,dnoses_ordinal_0_6,16,12,4,0,1.125
+dnoses,app_date_unspecified_zone,GB,Plaistow,2021-04,dnoses_ordinal_0_6,2,0,2,0,1.0
+dnoses,app_date_unspecified_zone,GB,Plaistow,2021-05,dnoses_ordinal_0_6,2,0,2,0,1.0
+dnoses,app_date_unspecified_zone,GB,Plaistow,2021-07,dnoses_ordinal_0_6,24,15,9,0,1.75
+dnoses,app_date_unspecified_zone,GB,Plaistow,2021-08,dnoses_ordinal_0_6,1,1,0,0,1.0
+dnoses,app_date_unspecified_zone,GB,Rossington,2020-10,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,GB,Rossington,2020-11,dnoses_ordinal_0_6,8,2,6,0,1.625
+dnoses,app_date_unspecified_zone,GB,Rossington,2020-12,dnoses_ordinal_0_6,6,3,3,0,2.167
+dnoses,app_date_unspecified_zone,GB,Rossington,2021-01,dnoses_ordinal_0_6,9,8,1,0,4.0
+dnoses,app_date_unspecified_zone,GB,Rossington,2021-02,dnoses_ordinal_0_6,4,4,0,0,3.0
+dnoses,app_date_unspecified_zone,GB,Rossington,2021-03,dnoses_ordinal_0_6,12,12,0,0,4.083
+dnoses,app_date_unspecified_zone,GB,Rossington,2021-04,dnoses_ordinal_0_6,4,4,0,0,4.5
+dnoses,app_date_unspecified_zone,GB,Rossington,2021-07,dnoses_ordinal_0_6,1,1,0,0,6.0
+dnoses,app_date_unspecified_zone,GB,Royal Docks London,2019-10,dnoses_ordinal_0_6,3,3,0,0,3.667
+dnoses,app_date_unspecified_zone,GB,Royal Docks London,2020-03,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,GB,Southall,2020-08,dnoses_ordinal_0_6,23,11,12,0,2.304
+dnoses,app_date_unspecified_zone,GB,Southall,2020-09,dnoses_ordinal_0_6,85,54,31,0,2.659
+dnoses,app_date_unspecified_zone,GB,Southall,2020-10,dnoses_ordinal_0_6,62,35,27,0,2.984
+dnoses,app_date_unspecified_zone,GB,Southall,2020-11,dnoses_ordinal_0_6,27,26,1,0,4.667
+dnoses,app_date_unspecified_zone,GB,Southall,2020-12,dnoses_ordinal_0_6,17,11,6,0,3.0
+dnoses,app_date_unspecified_zone,GB,Southall,2021-01,dnoses_ordinal_0_6,6,5,1,0,5.0
+dnoses,app_date_unspecified_zone,GB,Southall,2021-02,dnoses_ordinal_0_6,7,4,3,0,3.0
+dnoses,app_date_unspecified_zone,GB,Southall,2021-03,dnoses_ordinal_0_6,15,13,2,0,2.667
+dnoses,app_date_unspecified_zone,GB,Southall,2021-04,dnoses_ordinal_0_6,4,2,2,0,2.75
+dnoses,app_date_unspecified_zone,GB,Southall,2021-05,dnoses_ordinal_0_6,19,19,0,0,4.789
+dnoses,app_date_unspecified_zone,GB,Southall,2021-06,dnoses_ordinal_0_6,25,25,0,0,4.48
+dnoses,app_date_unspecified_zone,GB,Southall,2021-07,dnoses_ordinal_0_6,28,27,1,0,4.107
+dnoses,app_date_unspecified_zone,GB,Southall,2021-08,dnoses_ordinal_0_6,51,46,5,0,4.0
+dnoses,app_date_unspecified_zone,GB,Southall,2021-09,dnoses_ordinal_0_6,94,77,17,0,3.819
+dnoses,app_date_unspecified_zone,GB,Southall,2021-10,dnoses_ordinal_0_6,35,33,2,0,4.571
+dnoses,app_date_unspecified_zone,GB,Southall,2021-11,dnoses_ordinal_0_6,17,17,0,0,5.0
+dnoses,app_date_unspecified_zone,GB,,2019-03,dnoses_ordinal_0_6,1,1,0,0,1.0
+dnoses,app_date_unspecified_zone,GB,,2019-08,dnoses_ordinal_0_6,1,1,0,0,2.0
+dnoses,app_date_unspecified_zone,GB,,2019-10,dnoses_ordinal_0_6,2,2,0,0,3.0
+dnoses,app_date_unspecified_zone,GB,,2019-11,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,GB,,2020-01,dnoses_ordinal_0_6,14,14,0,0,2.929
+dnoses,app_date_unspecified_zone,GB,,2020-02,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,GB,,2020-03,dnoses_ordinal_0_6,6,6,0,0,4.167
+dnoses,app_date_unspecified_zone,GB,,2020-05,dnoses_ordinal_0_6,2,2,0,0,5.5
+dnoses,app_date_unspecified_zone,GB,,2020-06,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,GB,,2020-07,dnoses_ordinal_0_6,5,5,0,0,3.0
+dnoses,app_date_unspecified_zone,GB,,2020-08,dnoses_ordinal_0_6,2,2,0,0,5.0
+dnoses,app_date_unspecified_zone,GB,,2020-09,dnoses_ordinal_0_6,9,6,3,0,3.333
+dnoses,app_date_unspecified_zone,GB,,2020-10,dnoses_ordinal_0_6,9,8,1,0,2.667
+dnoses,app_date_unspecified_zone,GB,,2020-11,dnoses_ordinal_0_6,11,1,10,0,1.0
+dnoses,app_date_unspecified_zone,GB,,2020-12,dnoses_ordinal_0_6,1,0,1,0,1.0
+dnoses,app_date_unspecified_zone,GB,,2021-01,dnoses_ordinal_0_6,4,2,2,0,2.0
+dnoses,app_date_unspecified_zone,GB,,2021-02,dnoses_ordinal_0_6,2,2,0,0,4.0
+dnoses,app_date_unspecified_zone,GB,,2021-03,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,GB,,2021-05,dnoses_ordinal_0_6,2,0,2,0,1.0
+dnoses,app_date_unspecified_zone,GB,,2021-07,dnoses_ordinal_0_6,2,1,1,0,2.0
+dnoses,app_date_unspecified_zone,GB,,2021-09,dnoses_ordinal_0_6,1,0,1,0,1.0
+dnoses,app_date_unspecified_zone,GB,,2021-11,dnoses_ordinal_0_6,10,10,0,0,4.5
+dnoses,app_date_unspecified_zone,GR,Thessaloniki,2019-07,dnoses_ordinal_0_6,3,3,0,0,2.333
+dnoses,app_date_unspecified_zone,GR,Thessaloniki,2019-09,dnoses_ordinal_0_6,10,10,0,0,3.8
+dnoses,app_date_unspecified_zone,GR,Thessaloniki,2019-11,dnoses_ordinal_0_6,29,29,0,0,2.414
+dnoses,app_date_unspecified_zone,GR,Thessaloniki,2019-12,dnoses_ordinal_0_6,30,30,0,0,2.533
+dnoses,app_date_unspecified_zone,GR,Thessaloniki,2020-01,dnoses_ordinal_0_6,6,6,0,0,4.167
+dnoses,app_date_unspecified_zone,GR,Thessaloniki,2020-02,dnoses_ordinal_0_6,2,2,0,0,4.0
+dnoses,app_date_unspecified_zone,GR,Thessaloniki,2020-03,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,GR,Thessaloniki,2020-10,dnoses_ordinal_0_6,23,19,4,0,2.783
+dnoses,app_date_unspecified_zone,GR,Thessaloniki,2020-11,dnoses_ordinal_0_6,4,4,0,0,4.25
+dnoses,app_date_unspecified_zone,GR,Thessaloniki,2020-12,dnoses_ordinal_0_6,1,0,1,0,1.0
+dnoses,app_date_unspecified_zone,GR,Thessaloniki,2021-01,dnoses_ordinal_0_6,2,2,0,0,3.5
+dnoses,app_date_unspecified_zone,GR,Thessaloniki,2021-04,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,GR,Thessaloniki,2021-05,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,GR,Thessaloniki,2021-06,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,GR,,2019-05,dnoses_ordinal_0_6,1,1,0,0,2.0
+dnoses,app_date_unspecified_zone,GR,,2019-06,dnoses_ordinal_0_6,2,2,0,0,3.5
+dnoses,app_date_unspecified_zone,GR,,2019-07,dnoses_ordinal_0_6,1,1,0,0,2.0
+dnoses,app_date_unspecified_zone,GR,,2019-08,dnoses_ordinal_0_6,3,3,0,0,3.667
+dnoses,app_date_unspecified_zone,GR,,2019-09,dnoses_ordinal_0_6,8,8,0,0,3.5
+dnoses,app_date_unspecified_zone,GR,,2019-10,dnoses_ordinal_0_6,4,4,0,0,2.75
+dnoses,app_date_unspecified_zone,GR,,2019-11,dnoses_ordinal_0_6,5,5,0,0,4.0
+dnoses,app_date_unspecified_zone,GR,,2019-12,dnoses_ordinal_0_6,2,2,0,0,3.0
+dnoses,app_date_unspecified_zone,GR,,2020-03,dnoses_ordinal_0_6,2,2,0,0,3.5
+dnoses,app_date_unspecified_zone,GR,,2020-06,dnoses_ordinal_0_6,1,1,0,0,5.0
+dnoses,app_date_unspecified_zone,GR,,2020-07,dnoses_ordinal_0_6,2,2,0,0,4.0
+dnoses,app_date_unspecified_zone,GR,,2020-10,dnoses_ordinal_0_6,7,5,2,0,2.714
+dnoses,app_date_unspecified_zone,GR,,2020-11,dnoses_ordinal_0_6,5,5,0,0,3.4
+dnoses,app_date_unspecified_zone,GR,,2020-12,dnoses_ordinal_0_6,32,26,6,0,2.375
+dnoses,app_date_unspecified_zone,GR,,2021-01,dnoses_ordinal_0_6,2,2,0,0,3.5
+dnoses,app_date_unspecified_zone,GR,,2021-02,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,GR,,2021-03,dnoses_ordinal_0_6,20,20,0,0,2.6
+dnoses,app_date_unspecified_zone,GR,,2021-04,dnoses_ordinal_0_6,23,23,0,0,3.217
+dnoses,app_date_unspecified_zone,GR,,2021-05,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,HU,,2019-06,dnoses_ordinal_0_6,5,5,0,0,3.6
+dnoses,app_date_unspecified_zone,HU,,2019-10,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,ID,,2019-10,dnoses_ordinal_0_6,1,1,0,0,6.0
+dnoses,app_date_unspecified_zone,IL,,2021-06,dnoses_ordinal_0_6,1,0,1,0,5.0
+dnoses,app_date_unspecified_zone,IN,,2019-07,dnoses_ordinal_0_6,1,1,0,0,1.0
+dnoses,app_date_unspecified_zone,IN,,2019-10,dnoses_ordinal_0_6,1,1,0,0,6.0
+dnoses,app_date_unspecified_zone,IN,,2020-05,dnoses_ordinal_0_6,3,3,0,0,3.0
+dnoses,app_date_unspecified_zone,IN,,2020-06,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,IN,,2021-01,dnoses_ordinal_0_6,1,1,0,0,1.0
+dnoses,app_date_unspecified_zone,IN,,2021-05,dnoses_ordinal_0_6,1,1,0,0,1.0
+dnoses,app_date_unspecified_zone,IN,,2021-10,dnoses_ordinal_0_6,2,2,0,0,2.0
+dnoses,app_date_unspecified_zone,IR,,2020-11,dnoses_ordinal_0_6,5,5,0,0,4.6
+dnoses,app_date_unspecified_zone,IT,Castellanza,2019-12,dnoses_ordinal_0_6,2,2,0,0,3.5
+dnoses,app_date_unspecified_zone,IT,Castellanza,2020-01,dnoses_ordinal_0_6,6,6,0,0,4.0
+dnoses,app_date_unspecified_zone,IT,Castellanza,2020-02,dnoses_ordinal_0_6,35,35,0,0,3.371
+dnoses,app_date_unspecified_zone,IT,Castellanza,2020-03,dnoses_ordinal_0_6,4,4,0,0,4.0
+dnoses,app_date_unspecified_zone,IT,Castellanza,2020-04,dnoses_ordinal_0_6,6,6,0,0,4.833
+dnoses,app_date_unspecified_zone,IT,Castellanza,2020-05,dnoses_ordinal_0_6,31,31,0,0,3.161
+dnoses,app_date_unspecified_zone,IT,Castellanza,2020-06,dnoses_ordinal_0_6,60,60,0,0,3.3
+dnoses,app_date_unspecified_zone,IT,Castellanza,2020-07,dnoses_ordinal_0_6,120,120,0,0,3.9
+dnoses,app_date_unspecified_zone,IT,Castellanza,2020-08,dnoses_ordinal_0_6,49,49,0,0,3.939
+dnoses,app_date_unspecified_zone,IT,Castellanza,2020-09,dnoses_ordinal_0_6,99,94,5,0,3.838
+dnoses,app_date_unspecified_zone,IT,Castellanza,2020-10,dnoses_ordinal_0_6,7,7,0,0,3.714
+dnoses,app_date_unspecified_zone,IT,Castellanza,2020-11,dnoses_ordinal_0_6,29,28,1,0,4.517
+dnoses,app_date_unspecified_zone,IT,Castellanza,2020-12,dnoses_ordinal_0_6,7,6,1,0,3.857
+dnoses,app_date_unspecified_zone,IT,Castellanza,2021-01,dnoses_ordinal_0_6,9,9,0,0,3.889
+dnoses,app_date_unspecified_zone,IT,Castellanza,2021-02,dnoses_ordinal_0_6,23,22,1,0,3.304
+dnoses,app_date_unspecified_zone,IT,Castellanza,2021-03,dnoses_ordinal_0_6,44,44,0,0,3.455
+dnoses,app_date_unspecified_zone,IT,Castellanza,2021-04,dnoses_ordinal_0_6,14,14,0,0,4.071
+dnoses,app_date_unspecified_zone,IT,Castellanza,2021-05,dnoses_ordinal_0_6,17,17,0,0,3.235
+dnoses,app_date_unspecified_zone,IT,Castellanza,2021-06,dnoses_ordinal_0_6,42,41,1,0,3.833
+dnoses,app_date_unspecified_zone,IT,Castellanza,2021-07,dnoses_ordinal_0_6,69,68,1,0,4.464
+dnoses,app_date_unspecified_zone,IT,Castellanza,2021-08,dnoses_ordinal_0_6,12,12,0,0,4.167
+dnoses,app_date_unspecified_zone,IT,Castellanza,2021-09,dnoses_ordinal_0_6,76,71,5,0,4.355
+dnoses,app_date_unspecified_zone,IT,Castellanza,2021-10,dnoses_ordinal_0_6,47,47,0,0,4.979
+dnoses,app_date_unspecified_zone,IT,,2019-07,dnoses_ordinal_0_6,1,1,0,0,2.0
+dnoses,app_date_unspecified_zone,IT,,2019-08,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,IT,,2019-09,dnoses_ordinal_0_6,2,2,0,0,4.5
+dnoses,app_date_unspecified_zone,IT,,2020-05,dnoses_ordinal_0_6,4,4,0,0,3.75
+dnoses,app_date_unspecified_zone,IT,,2020-09,dnoses_ordinal_0_6,1,1,0,0,6.0
+dnoses,app_date_unspecified_zone,IT,,2020-10,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,IT,,2020-11,dnoses_ordinal_0_6,1,1,0,0,2.0
+dnoses,app_date_unspecified_zone,IT,,2021-01,dnoses_ordinal_0_6,3,3,0,0,3.0
+dnoses,app_date_unspecified_zone,IT,,2021-02,dnoses_ordinal_0_6,4,4,0,0,3.75
+dnoses,app_date_unspecified_zone,IT,,2021-03,dnoses_ordinal_0_6,4,4,0,0,3.75
+dnoses,app_date_unspecified_zone,IT,,2021-04,dnoses_ordinal_0_6,9,9,0,0,3.778
+dnoses,app_date_unspecified_zone,IT,,2021-05,dnoses_ordinal_0_6,3,3,0,0,4.0
+dnoses,app_date_unspecified_zone,IT,,2021-06,dnoses_ordinal_0_6,4,4,0,0,4.5
+dnoses,app_date_unspecified_zone,IT,,2021-07,dnoses_ordinal_0_6,6,6,0,0,4.833
+dnoses,app_date_unspecified_zone,IT,,2021-08,dnoses_ordinal_0_6,7,7,0,0,3.714
+dnoses,app_date_unspecified_zone,IT,,2021-09,dnoses_ordinal_0_6,2,2,0,0,4.5
+dnoses,app_date_unspecified_zone,IT,,2021-10,dnoses_ordinal_0_6,2,2,0,0,4.0
+dnoses,app_date_unspecified_zone,IT,,2021-11,dnoses_ordinal_0_6,31,31,0,0,5.032
+dnoses,app_date_unspecified_zone,JP,,2021-07,dnoses_ordinal_0_6,2,2,0,0,6.0
+dnoses,app_date_unspecified_zone,JP,,2021-08,dnoses_ordinal_0_6,2,2,0,0,4.5
+dnoses,app_date_unspecified_zone,JP,,2021-09,dnoses_ordinal_0_6,2,2,0,0,4.5
+dnoses,app_date_unspecified_zone,JP,,2021-10,dnoses_ordinal_0_6,2,2,0,0,3.5
+dnoses,app_date_unspecified_zone,JP,,2021-11,dnoses_ordinal_0_6,2,2,0,0,4.5
+dnoses,app_date_unspecified_zone,KI,,2020-01,dnoses_ordinal_0_6,1,1,0,0,6.0
+dnoses,app_date_unspecified_zone,KR,,2019-06,dnoses_ordinal_0_6,1,1,0,0,5.0
+dnoses,app_date_unspecified_zone,LV,,2019-06,dnoses_ordinal_0_6,3,3,0,0,1.667
+dnoses,app_date_unspecified_zone,MX,,2019-05,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,MX,,2019-06,dnoses_ordinal_0_6,2,2,0,0,4.0
+dnoses,app_date_unspecified_zone,MY,,2019-11,dnoses_ordinal_0_6,4,4,0,0,2.25
+dnoses,app_date_unspecified_zone,MY,,2019-12,dnoses_ordinal_0_6,1,1,0,0,2.0
+dnoses,app_date_unspecified_zone,NA,,2019-05,dnoses_ordinal_0_6,1,1,0,0,5.0
+dnoses,app_date_unspecified_zone,NG,,2021-05,dnoses_ordinal_0_6,1,0,1,0,3.0
+dnoses,app_date_unspecified_zone,NG,,2021-06,dnoses_ordinal_0_6,1,1,0,0,2.0
+dnoses,app_date_unspecified_zone,NL,,2020-05,dnoses_ordinal_0_6,1,1,0,0,5.0
+dnoses,app_date_unspecified_zone,NL,,2020-07,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,NL,,2020-09,dnoses_ordinal_0_6,1,0,1,0,1.0
+dnoses,app_date_unspecified_zone,NL,,2020-12,dnoses_ordinal_0_6,1,1,0,0,2.0
+dnoses,app_date_unspecified_zone,NL,,2021-03,dnoses_ordinal_0_6,1,0,1,0,1.0
+dnoses,app_date_unspecified_zone,NZ,,2020-02,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,NZ,,2020-04,dnoses_ordinal_0_6,1,1,0,0,5.0
+dnoses,app_date_unspecified_zone,NZ,,2020-09,dnoses_ordinal_0_6,1,0,1,0,1.0
+dnoses,app_date_unspecified_zone,NZ,,2021-03,dnoses_ordinal_0_6,1,1,0,0,5.0
+dnoses,app_date_unspecified_zone,NZ,,2021-06,dnoses_ordinal_0_6,2,2,0,0,5.0
+dnoses,app_date_unspecified_zone,PE,,2020-06,dnoses_ordinal_0_6,3,3,0,0,4.0
+dnoses,app_date_unspecified_zone,PE,,2021-09,dnoses_ordinal_0_6,1,0,1,0,1.0
+dnoses,app_date_unspecified_zone,PE,,2021-10,dnoses_ordinal_0_6,2,0,2,0,1.0
+dnoses,app_date_unspecified_zone,PG,,2021-05,dnoses_ordinal_0_6,2,1,1,0,1.0
+dnoses,app_date_unspecified_zone,PG,,2021-06,dnoses_ordinal_0_6,6,6,0,0,1.0
+dnoses,app_date_unspecified_zone,PL,,2021-10,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,PR,,2019-06,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,PT,LIPOR,2019-01,dnoses_ordinal_0_6,115,0,115,0,0.0
+dnoses,app_date_unspecified_zone,PT,LIPOR,2019-02,dnoses_ordinal_0_6,100,2,98,0,0.08
+dnoses,app_date_unspecified_zone,PT,LIPOR,2019-03,dnoses_ordinal_0_6,106,1,105,0,0.038
+dnoses,app_date_unspecified_zone,PT,LIPOR,2019-04,dnoses_ordinal_0_6,110,0,110,0,0.0
+dnoses,app_date_unspecified_zone,PT,LIPOR,2019-05,dnoses_ordinal_0_6,119,4,115,0,0.067
+dnoses,app_date_unspecified_zone,PT,LIPOR,2019-06,dnoses_ordinal_0_6,100,0,100,0,0.0
+dnoses,app_date_unspecified_zone,PT,LIPOR,2019-07,dnoses_ordinal_0_6,115,1,114,0,0.035
+dnoses,app_date_unspecified_zone,PT,LIPOR,2019-08,dnoses_ordinal_0_6,110,1,109,0,0.036
+dnoses,app_date_unspecified_zone,PT,LIPOR,2019-09,dnoses_ordinal_0_6,105,2,103,0,0.076
+dnoses,app_date_unspecified_zone,PT,LIPOR,2019-10,dnoses_ordinal_0_6,126,13,113,0,0.349
+dnoses,app_date_unspecified_zone,PT,LIPOR,2019-11,dnoses_ordinal_0_6,105,0,105,0,0.0
+dnoses,app_date_unspecified_zone,PT,LIPOR,2019-12,dnoses_ordinal_0_6,110,2,108,0,0.073
+dnoses,app_date_unspecified_zone,PT,LIPOR,2020-01,dnoses_ordinal_0_6,115,2,113,0,0.07
+dnoses,app_date_unspecified_zone,PT,LIPOR,2020-02,dnoses_ordinal_0_6,100,0,100,0,0.0
+dnoses,app_date_unspecified_zone,PT,LIPOR,2020-03,dnoses_ordinal_0_6,55,0,55,0,0.0
+dnoses,app_date_unspecified_zone,PT,LIPOR,2020-06,dnoses_ordinal_0_6,8,8,0,0,2.75
+dnoses,app_date_unspecified_zone,PT,LIPOR,2020-07,dnoses_ordinal_0_6,121,6,115,0,0.256
+dnoses,app_date_unspecified_zone,PT,LIPOR,2020-08,dnoses_ordinal_0_6,108,2,106,0,0.074
+dnoses,app_date_unspecified_zone,PT,LIPOR,2020-09,dnoses_ordinal_0_6,113,3,110,0,0.088
+dnoses,app_date_unspecified_zone,PT,LIPOR,2020-10,dnoses_ordinal_0_6,114,4,110,0,0.175
+dnoses,app_date_unspecified_zone,PT,LIPOR,2020-11,dnoses_ordinal_0_6,106,5,101,0,0.16
+dnoses,app_date_unspecified_zone,PT,LIPOR,2020-12,dnoses_ordinal_0_6,116,2,114,0,0.086
+dnoses,app_date_unspecified_zone,PT,LIPOR,2021-05,dnoses_ordinal_0_6,1,0,1,0,5.0
+dnoses,app_date_unspecified_zone,PT,LIPOR,2021-08,dnoses_ordinal_0_6,2,2,0,0,4.0
+dnoses,app_date_unspecified_zone,PT,LIPOR,2021-10,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,PT,SJDM,2019-03,dnoses_ordinal_0_6,2,2,0,0,4.5
+dnoses,app_date_unspecified_zone,PT,SJDM,2019-05,dnoses_ordinal_0_6,2,2,0,0,3.5
+dnoses,app_date_unspecified_zone,PT,SJDM,2019-06,dnoses_ordinal_0_6,4,4,0,0,3.5
+dnoses,app_date_unspecified_zone,PT,SJDM,2019-07,dnoses_ordinal_0_6,3,3,0,0,3.0
+dnoses,app_date_unspecified_zone,PT,SJDM,2019-08,dnoses_ordinal_0_6,2,2,0,0,4.0
+dnoses,app_date_unspecified_zone,PT,SJDM,2019-09,dnoses_ordinal_0_6,3,3,0,0,4.333
+dnoses,app_date_unspecified_zone,PT,SJDM,2019-10,dnoses_ordinal_0_6,2,2,0,0,4.5
+dnoses,app_date_unspecified_zone,PT,SJDM,2019-12,dnoses_ordinal_0_6,2,2,0,0,4.0
+dnoses,app_date_unspecified_zone,PT,SJDM,2020-01,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,PT,SJDM,2020-02,dnoses_ordinal_0_6,3,3,0,0,4.0
+dnoses,app_date_unspecified_zone,PT,SJDM,2020-03,dnoses_ordinal_0_6,41,41,0,0,2.122
+dnoses,app_date_unspecified_zone,PT,SJDM,2020-04,dnoses_ordinal_0_6,34,34,0,0,1.647
+dnoses,app_date_unspecified_zone,PT,SJDM,2020-05,dnoses_ordinal_0_6,19,19,0,0,3.0
+dnoses,app_date_unspecified_zone,PT,SJDM,2020-06,dnoses_ordinal_0_6,18,18,0,0,3.889
+dnoses,app_date_unspecified_zone,PT,SJDM,2020-07,dnoses_ordinal_0_6,19,19,0,0,4.263
+dnoses,app_date_unspecified_zone,PT,SJDM,2020-08,dnoses_ordinal_0_6,3,2,1,0,3.0
+dnoses,app_date_unspecified_zone,PT,SJDM,2020-09,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,PT,SJDM,2020-10,dnoses_ordinal_0_6,11,3,8,0,1.091
+dnoses,app_date_unspecified_zone,PT,SJDM,2020-11,dnoses_ordinal_0_6,4,1,3,0,1.75
+dnoses,app_date_unspecified_zone,PT,SJDM,2021-01,dnoses_ordinal_0_6,2,1,1,0,3.5
+dnoses,app_date_unspecified_zone,PT,SJDM,2021-02,dnoses_ordinal_0_6,1,1,0,0,2.0
+dnoses,app_date_unspecified_zone,PT,SJDM,2021-04,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,PT,SJDM,2021-05,dnoses_ordinal_0_6,4,3,1,0,2.25
+dnoses,app_date_unspecified_zone,PT,SJDM,2021-06,dnoses_ordinal_0_6,3,3,0,0,4.0
+dnoses,app_date_unspecified_zone,PT,SJDM,2021-07,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,PT,SJDM,2021-08,dnoses_ordinal_0_6,1,0,1,0,1.0
+dnoses,app_date_unspecified_zone,PT,SJDM,2021-09,dnoses_ordinal_0_6,1,1,0,0,5.0
+dnoses,app_date_unspecified_zone,PT,,2019-05,dnoses_ordinal_0_6,7,7,0,0,3.571
+dnoses,app_date_unspecified_zone,PT,,2019-08,dnoses_ordinal_0_6,1,1,0,0,5.0
+dnoses,app_date_unspecified_zone,PT,,2019-09,dnoses_ordinal_0_6,8,8,0,0,4.25
+dnoses,app_date_unspecified_zone,PT,,2019-10,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,PT,,2019-12,dnoses_ordinal_0_6,3,3,0,0,2.333
+dnoses,app_date_unspecified_zone,PT,,2020-01,dnoses_ordinal_0_6,2,2,0,0,5.5
+dnoses,app_date_unspecified_zone,PT,,2020-03,dnoses_ordinal_0_6,28,28,0,0,5.75
+dnoses,app_date_unspecified_zone,PT,,2020-04,dnoses_ordinal_0_6,25,25,0,0,5.68
+dnoses,app_date_unspecified_zone,PT,,2020-05,dnoses_ordinal_0_6,8,8,0,0,5.5
+dnoses,app_date_unspecified_zone,PT,,2020-06,dnoses_ordinal_0_6,10,10,0,0,4.3
+dnoses,app_date_unspecified_zone,PT,,2020-07,dnoses_ordinal_0_6,3,3,0,0,4.333
+dnoses,app_date_unspecified_zone,PT,,2020-08,dnoses_ordinal_0_6,2,2,0,0,3.5
+dnoses,app_date_unspecified_zone,PT,,2020-11,dnoses_ordinal_0_6,20,13,7,0,1.65
+dnoses,app_date_unspecified_zone,PT,,2020-12,dnoses_ordinal_0_6,2,2,0,0,6.0
+dnoses,app_date_unspecified_zone,PT,,2021-01,dnoses_ordinal_0_6,2,2,0,0,2.5
+dnoses,app_date_unspecified_zone,PT,,2021-06,dnoses_ordinal_0_6,1,1,0,0,6.0
+dnoses,app_date_unspecified_zone,PT,,2021-07,dnoses_ordinal_0_6,1,1,0,0,5.0
+dnoses,app_date_unspecified_zone,PT,,2021-10,dnoses_ordinal_0_6,1,1,0,0,6.0
+dnoses,app_date_unspecified_zone,PT,,2021-11,dnoses_ordinal_0_6,3,3,0,0,3.0
+dnoses,app_date_unspecified_zone,RO,,2019-08,dnoses_ordinal_0_6,1,1,0,0,5.0
+dnoses,app_date_unspecified_zone,RU,,2020-11,dnoses_ordinal_0_6,4,4,0,0,2.0
+dnoses,app_date_unspecified_zone,SE,,2019-05,dnoses_ordinal_0_6,2,2,0,0,4.0
+dnoses,app_date_unspecified_zone,SI,,2020-10,dnoses_ordinal_0_6,2,2,0,0,4.5
+dnoses,app_date_unspecified_zone,SV,,2020-08,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,TH,,2020-06,dnoses_ordinal_0_6,1,1,0,0,5.0
+dnoses,app_date_unspecified_zone,TR,,2019-03,dnoses_ordinal_0_6,2,2,0,0,4.5
+dnoses,app_date_unspecified_zone,TR,,2020-05,dnoses_ordinal_0_6,9,9,0,0,3.0
+dnoses,app_date_unspecified_zone,TR,,2020-07,dnoses_ordinal_0_6,7,7,0,0,2.143
+dnoses,app_date_unspecified_zone,TR,,2020-08,dnoses_ordinal_0_6,3,3,0,0,4.333
+dnoses,app_date_unspecified_zone,TR,,2020-09,dnoses_ordinal_0_6,1,1,0,0,2.0
+dnoses,app_date_unspecified_zone,TR,,2020-10,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,TR,,2020-12,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,TR,,2021-07,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,UA,,2019-12,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,UG,Kampala NOSES,2020-01,dnoses_ordinal_0_6,2,2,0,0,3.0
+dnoses,app_date_unspecified_zone,UG,Kampala NOSES,2020-02,dnoses_ordinal_0_6,4,4,0,0,4.25
+dnoses,app_date_unspecified_zone,UG,Kampala NOSES,2020-10,dnoses_ordinal_0_6,5,5,0,0,2.6
+dnoses,app_date_unspecified_zone,UG,Kampala NOSES,2021-07,dnoses_ordinal_0_6,7,7,0,0,3.571
+dnoses,app_date_unspecified_zone,US,,2019-04,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,US,,2019-08,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,US,,2019-10,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,US,,2020-01,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,US,,2020-02,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,US,,2020-05,dnoses_ordinal_0_6,1,1,0,0,6.0
+dnoses,app_date_unspecified_zone,US,,2020-08,dnoses_ordinal_0_6,1,1,0,0,4.0
+dnoses,app_date_unspecified_zone,US,,2020-12,dnoses_ordinal_0_6,34,34,0,0,3.382
+dnoses,app_date_unspecified_zone,US,,2021-05,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,US,,2021-06,dnoses_ordinal_0_6,4,3,1,0,2.25
+dnoses,app_date_unspecified_zone,US,,2021-07,dnoses_ordinal_0_6,5,4,1,0,3.8
+dnoses,app_date_unspecified_zone,,,2019-10,dnoses_ordinal_0_6,1,1,0,0,3.0
+dnoses,app_date_unspecified_zone,,,2019-12,dnoses_ordinal_0_6,2,2,0,0,3.5
+dnoses,app_date_unspecified_zone,,,2021-05,dnoses_ordinal_0_6,3,3,0,0,6.0

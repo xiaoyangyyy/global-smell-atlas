@@ -1,0 +1,9 @@
+﻿context_decision,candidates,meaning_zh
+outside_or_opening_to_indoor,116,描述来自室外或经窗、门、通风等通道传入室内。不能据此定位排放源。
+other_premises_to_indoor,131,描述在室内闻到邻近营业场所、住户或其他空间的气味，室内可包括公用走廊。来源环境留空。
+noticeable_outside_premises,5,描述在相关房间或场所以外也能闻到。区域边界不明确，不能据此推断向户外排放。
+indoor_no_clear_link,329,有室内气味描述，缺乏从外部传入的明确关系。
+outdoor_no_clear_link,17,有露台、街道等户外气味描述，缺乏可用的跨空间关系。
+external_reference_only,35,提到外部场所或相对位置，无法判定感知者所处环境。
+mixed_or_uncertain,44,多个场景或线索冲突，环境字段按保守口径留空。
+no_direct_perception,5,否定、设备需求、推测等，不支持直接感知，已从明细剔除。

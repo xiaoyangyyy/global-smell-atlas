@@ -1,0 +1,40 @@
+{
+  "samples": [
+    {
+      "sample": "country_equal_10",
+      "n": 970,
+      "areas": 97,
+      "regions": 6
+    },
+    {
+      "sample": "country_equal_100",
+      "n": 5900,
+      "areas": 59,
+      "regions": 6
+    },
+    {
+      "sample": "same_source_region_year",
+      "n": 23814,
+      "areas": 36,
+      "regions": 6
+    },
+    {
+      "sample": "same_source_fixed",
+      "n": 3078,
+      "areas": 36,
+      "regions": 6
+    }
+  ],
+  "booking": {
+    "areas": 63,
+    "n": 1556691,
+    "matches": 28886,
+    "months_with_zero_mentions": 3
+  },
+  "inside_airbnb": {
+    "markets": 85,
+    "areas": 36,
+    "n": 45664360,
+    "matches": 413873
+  }
+}

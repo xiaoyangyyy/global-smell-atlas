@@ -1,0 +1,21 @@
+﻿code,meaning_zh,rows_in_release,rows_supplemental
+review_publication,评价发表日。入住月可能不同。,604033,0
+service_created,政府服务请求创建时间，可能晚于事发时间。,253955,0
+app_observed,CMU 的 observed_at 时间戳，转为当地观察时间。UTC 复核使用 recorded_at_utc。,211038,0
+review_publication_year,只知评论发表年份。入住月另见 checkin_month。,29990,0
+app_date_unspecified_zone,OdourCollect 原始 day 和 time，未给出可靠时区。保留来源时钟，未补入独立确认的体验年、月、日、时。,10321,0
+nature_observation_date,经核对的生物观察日期，气味描述可能后来补写。未推断闻味时刻。,9918,19872
+patrol_visit,实地巡查日。时钟以香港当地时间解释，有分钟证据才换算为 UTC。香港净化海港计划的部分记录仅保留到日。,3955,0
+case_code_date,从受理编号解析的批次日期。并非现场观察日期，也不能保证是实际受理日。,898,0
+case_notified,澳大利亚登记册通知时间。事发时间在年、月、日、时字段及 nsw_notification_times.csv。,456,0
+post_submission,Geograph 提交时刻，无可核实的统一时区。拍摄日期另存于署名表。,297,0
+review_month_as_published,来源只给评论年月，查 record_year 和 record_month。,120,0
+map_comment_posted,地图备注中匹配评论的发布时间。,101,0
+account_publication,当地新闻、访谈、机构通报或现场记录的公开日期或刊期，非体验日期。,61,0
+journal_period,行程或日志月份，仅作资料的粗粒度索引。,3,0
+historical_publication,历史专著或回顾性访谈的出版年份。叙述的情况可能远早于出版时间。,2,0
+agency_data_cutoff,资料所标的汇总截止日。无法按此还原现场体验日或网页发布日期。,1,0
+document_submitted,项目文件注明的提交日期，现场描述的实际发生日未知。,1,0
+recalled_period,回忆材料所述的时段，网页发布时间不详。日期未精确到天。,1,0
+specimen_collection,标本采集日期。描述与入库可能更晚。,0,6338
+undated_review,资料无可靠年月。保留无日期记录供词类分析。,0,1448

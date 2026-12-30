@@ -1,0 +1,111 @@
+﻿item_key,country,fieldwork_from,fieldwork_to,wave,indicator,interpretation_zh,source_variable,response_code,response_label,frequency,in_denominator,usable_n,file_rows,pct_of_usable,flags
+69_5619,IQ,2006-11,2007-12,survey,area_odor_impact,居住环境中难闻气味的影响程度,q0331_03,1,very much,3559,True,17808,17822,19.9854,unweighted_file_counts
+69_5619,IQ,2006-11,2007-12,survey,area_odor_impact,居住环境中难闻气味的影响程度,q0331_03,2,some,4556,True,17808,17822,25.58401,unweighted_file_counts
+69_5619,IQ,2006-11,2007-12,survey,area_odor_impact,居住环境中难闻气味的影响程度,q0331_03,3,no so much,3044,True,17808,17822,17.09344,unweighted_file_counts
+69_5619,IQ,2006-11,2007-12,survey,area_odor_impact,居住环境中难闻气味的影响程度,q0331_03,4,not at all,6649,True,17808,17822,37.33715,unweighted_file_counts
+69_5619,IQ,2006-11,2007-12,survey,area_odor_impact,居住环境中难闻气味的影响程度,q0331_03,Sysmiss,,14,False,17808,17822,,unweighted_file_counts
+2334_365,IQ,2012-01,2013-02,survey,area_odor_impact,居住环境中异味的影响程度,q0439_3,1,Largely affected,4253,True,25145,25146,16.9139,unweighted_file_counts
+2334_365,IQ,2012-01,2013-02,survey,area_odor_impact,居住环境中异味的影响程度,q0439_3,2,Little effect,8238,True,25145,25146,32.76198,unweighted_file_counts
+2334_365,IQ,2012-01,2013-02,survey,area_odor_impact,居住环境中异味的影响程度,q0439_3,3,Very little effect,5301,True,25145,25146,21.08173,unweighted_file_counts
+2334_365,IQ,2012-01,2013-02,survey,area_odor_impact,居住环境中异味的影响程度,q0439_3,4,No affect at all,7353,True,25145,25146,29.24239,unweighted_file_counts
+2334_365,IQ,2012-01,2013-02,survey,area_odor_impact,居住环境中异味的影响程度,q0439_3,Sysmiss,,1,False,25145,25146,,unweighted_file_counts
+8300_145,PS,2023-01,2023-12,survey,area_odor_frequency,住宅附近气味问题严重的频率,s4qh35_a_2,1,No,2878,True,4369,4373,65.8732,unweighted_file_counts
+8300_145,PS,2023-01,2023-12,survey,area_odor_frequency,住宅附近气味问题严重的频率,s4qh35_a_2,2,Rarely,665,True,4369,4373,15.22087,unweighted_file_counts
+8300_145,PS,2023-01,2023-12,survey,area_odor_frequency,住宅附近气味问题严重的频率,s4qh35_a_2,3,Sometime,477,True,4369,4373,10.91783,unweighted_file_counts
+8300_145,PS,2023-01,2023-12,survey,area_odor_frequency,住宅附近气味问题严重的频率,s4qh35_a_2,4,Mostly,349,True,4369,4373,7.9881,unweighted_file_counts
+8300_145,PS,2023-01,2023-12,survey,area_odor_frequency,住宅附近气味问题严重的频率,s4qh35_a_2,Sysmiss,,4,False,4369,4373,,unweighted_file_counts
+8300_146,PS,2023-01,2023-12,follow_up,area_odor_peak,进一步询问异味影响时段,s4qh35_b_2,1,6 morning - 11:59 noon,65,True,826,4373,7.86925,unweighted_file_counts|conditional_item
+8300_146,PS,2023-01,2023-12,follow_up,area_odor_peak,进一步询问异味影响时段,s4qh35_b_2,2,12 noon-7:59 evening,166,True,826,4373,20.09685,unweighted_file_counts|conditional_item
+8300_146,PS,2023-01,2023-12,follow_up,area_odor_peak,进一步询问异味影响时段,s4qh35_b_2,3,8 evening - 5:59 morning,176,True,826,4373,21.30751,unweighted_file_counts|conditional_item
+8300_146,PS,2023-01,2023-12,follow_up,area_odor_peak,进一步询问异味影响时段,s4qh35_b_2,4,No determined time,419,True,826,4373,50.72639,unweighted_file_counts|conditional_item
+8300_146,PS,2023-01,2023-12,follow_up,area_odor_peak,进一步询问异味影响时段,s4qh35_b_2,Sysmiss,,3547,False,826,4373,,unweighted_file_counts|conditional_item
+8300_147,PS,2023-01,2023-12,follow_up,area_odor_origin,进一步询问主要异味来源,s4qh35_c_2,1,wastewater,254,True,826,4373,30.75061,unweighted_file_counts|conditional_item
+8300_147,PS,2023-01,2023-12,follow_up,area_odor_origin,进一步询问主要异味来源,s4qh35_c_2,2,landfill,114,True,826,4373,13.80145,unweighted_file_counts|conditional_item
+8300_147,PS,2023-01,2023-12,follow_up,area_odor_origin,进一步询问主要异味来源,s4qh35_c_2,3,public baths,4,True,826,4373,0.48426,unweighted_file_counts|conditional_item
+8300_147,PS,2023-01,2023-12,follow_up,area_odor_origin,进一步询问主要异味来源,s4qh35_c_2,4,Transportation,26,True,826,4373,3.1477,unweighted_file_counts|conditional_item
+8300_147,PS,2023-01,2023-12,follow_up,area_odor_origin,进一步询问主要异味来源,s4qh35_c_2,5,Agricultural waste (plant and animal,348,True,826,4373,42.13075,unweighted_file_counts|conditional_item
+8300_147,PS,2023-01,2023-12,follow_up,area_odor_origin,进一步询问主要异味来源,s4qh35_c_2,6,Other industrial activities,38,True,826,4373,4.60048,unweighted_file_counts|conditional_item
+8300_147,PS,2023-01,2023-12,follow_up,area_odor_origin,进一步询问主要异味来源,s4qh35_c_2,7,"Others, Specify",42,True,826,4373,5.08475,unweighted_file_counts|conditional_item
+8300_147,PS,2023-01,2023-12,follow_up,area_odor_origin,进一步询问主要异味来源,s4qh35_c_2,Sysmiss,,3547,False,826,4373,,unweighted_file_counts|conditional_item
+2232_2656,TZ,2012-05,2012-11,endline,fecal_odor_near_home,住宅内外能否闻到人或动物粪便味,G_13_3,-99,CANNOT TELL,18,False,3601,3724,,unweighted_file_counts
+2232_2656,TZ,2012-05,2012-11,endline,fecal_odor_near_home,住宅内外能否闻到人或动物粪便味,G_13_3,1,YES,457,True,3601,3724,12.69092,unweighted_file_counts
+2232_2656,TZ,2012-05,2012-11,endline,fecal_odor_near_home,住宅内外能否闻到人或动物粪便味,G_13_3,2,NO,3144,True,3601,3724,87.30908,unweighted_file_counts
+2232_2656,TZ,2012-05,2012-11,endline,fecal_odor_near_home,住宅内外能否闻到人或动物粪便味,G_13_3,Sysmiss,,105,False,3601,3724,,unweighted_file_counts
+2232_2778,TZ,2012-05,2012-11,endline,latrine_odor_intensity,厕所内粪尿气味强度,G_12C_8,-99,COULD NOT OBSERVE,4,False,2892,3724,,unweighted_file_counts
+2232_2778,TZ,2012-05,2012-11,endline,latrine_odor_intensity,厕所内粪尿气味强度,G_12C_8,1,VERY STRONG ODOR,466,True,2892,3724,16.11342,unweighted_file_counts
+2232_2778,TZ,2012-05,2012-11,endline,latrine_odor_intensity,厕所内粪尿气味强度,G_12C_8,2,SOME ODOR,1407,True,2892,3724,48.65145,unweighted_file_counts
+2232_2778,TZ,2012-05,2012-11,endline,latrine_odor_intensity,厕所内粪尿气味强度,G_12C_8,3,LITTLE OR NO ODOR,1019,True,2892,3724,35.23513,unweighted_file_counts
+2232_2778,TZ,2012-05,2012-11,endline,latrine_odor_intensity,厕所内粪尿气味强度,G_12C_8,Sysmiss,,828,False,2892,3724,,unweighted_file_counts
+6114_2349,ET,2017-03,2017-04,baseline,latrine_odor_code,调查员记录的厕所粪尿气味代码，未标注方向,G_4_2_13,0,,196,True,1040,1695,18.84615,unweighted_file_counts|unlabelled_codes
+6114_2349,ET,2017-03,2017-04,baseline,latrine_odor_code,调查员记录的厕所粪尿气味代码，未标注方向,G_4_2_13,1,,844,True,1040,1695,81.15385,unweighted_file_counts|unlabelled_codes
+6114_2349,ET,2017-03,2017-04,baseline,latrine_odor_code,调查员记录的厕所粪尿气味代码，未标注方向,G_4_2_13,999,,7,False,1040,1695,,unweighted_file_counts|unlabelled_codes
+6114_2349,ET,2017-03,2017-04,baseline,latrine_odor_code,调查员记录的厕所粪尿气味代码，未标注方向,G_4_2_13,Sysmiss,,648,False,1040,1695,,unweighted_file_counts|unlabelled_codes
+6114_3152,ET,2018-03,2018-04,midline,latrine_odor_code,调查员记录的厕所粪尿气味代码，未标注方向,G_4_2_13,0,,206,True,1018,1595,20.23576,unweighted_file_counts|unlabelled_codes
+6114_3152,ET,2018-03,2018-04,midline,latrine_odor_code,调查员记录的厕所粪尿气味代码，未标注方向,G_4_2_13,1,,812,True,1018,1595,79.76424,unweighted_file_counts|unlabelled_codes
+6114_3152,ET,2018-03,2018-04,midline,latrine_odor_code,调查员记录的厕所粪尿气味代码，未标注方向,G_4_2_13,999,,1,False,1018,1595,,unweighted_file_counts|unlabelled_codes
+6114_3152,ET,2018-03,2018-04,midline,latrine_odor_code,调查员记录的厕所粪尿气味代码，未标注方向,G_4_2_13,Sysmiss,,576,False,1018,1595,,unweighted_file_counts|unlabelled_codes
+6114_2609,ET,2019-03,2019-04,endline,latrine_odor_code,调查员记录的厕所粪尿气味代码，未标注方向,G_4_2_13,0,,146,True,913,1570,15.99124,unweighted_file_counts|unlabelled_codes
+6114_2609,ET,2019-03,2019-04,endline,latrine_odor_code,调查员记录的厕所粪尿气味代码，未标注方向,G_4_2_13,1,,767,True,913,1570,84.00876,unweighted_file_counts|unlabelled_codes
+6114_2609,ET,2019-03,2019-04,endline,latrine_odor_code,调查员记录的厕所粪尿气味代码，未标注方向,G_4_2_13,999,,2,False,913,1570,,unweighted_file_counts|unlabelled_codes
+6114_2609,ET,2019-03,2019-04,endline,latrine_odor_code,调查员记录的厕所粪尿气味代码，未标注方向,G_4_2_13,Sysmiss,,655,False,913,1570,,unweighted_file_counts|unlabelled_codes
+1555_1136,PE,2008-04,2008-08,baseline,fecal_odor_near_home,住宅内外能否闻到粪便味,G13_03,1,Yes,744,True,3573,3721,20.82284,unweighted_file_counts|use_ddi_fieldwork_dates
+1555_1136,PE,2008-04,2008-08,baseline,fecal_odor_near_home,住宅内外能否闻到粪便味,G13_03,2,No,2829,True,3573,3721,79.17716,unweighted_file_counts|use_ddi_fieldwork_dates
+1555_1136,PE,2008-04,2008-08,baseline,fecal_odor_near_home,住宅内外能否闻到粪便味,G13_03,Sysmiss,,148,False,3573,3721,,unweighted_file_counts|use_ddi_fieldwork_dates
+1555_2514,PE,2011-02,2011-06,endline,fecal_odor_near_home,能否闻到人或动物粪便味,G13_03,1,Yes,605,True,3545,3547,17.06629,unweighted_file_counts
+1555_2514,PE,2011-02,2011-06,endline,fecal_odor_near_home,能否闻到人或动物粪便味,G13_03,2,No,2940,True,3545,3547,82.93371,unweighted_file_counts
+1555_2514,PE,2011-02,2011-06,endline,fecal_odor_near_home,能否闻到人或动物粪便味,G13_03,Sysmiss,,2,False,3545,3547,,unweighted_file_counts
+2033_1962,IN,2009-06,2009-07,baseline,fecal_odor_near_home,住宅内外能否闻到粪便味,G13_03,1,Yes,1714,True,3903,3913,43.91494,unweighted_file_counts
+2033_1962,IN,2009-06,2009-07,baseline,fecal_odor_near_home,住宅内外能否闻到粪便味,G13_03,2,No,2189,True,3903,3913,56.08506,unweighted_file_counts
+2033_1962,IN,2009-06,2009-07,baseline,fecal_odor_near_home,住宅内外能否闻到粪便味,G13_03,Sysmiss,,10,False,3903,3913,,unweighted_file_counts
+2033_2682,IN,2011-02,2011-03,endline,fecal_odor_near_home,住宅内外能否闻到粪便味,G13_03,-95,,6,False,3043,3333,,unweighted_file_counts
+2033_2682,IN,2011-02,2011-03,endline,fecal_odor_near_home,住宅内外能否闻到粪便味,G13_03,1,Yes,1535,True,3043,3333,50.44364,unweighted_file_counts
+2033_2682,IN,2011-02,2011-03,endline,fecal_odor_near_home,住宅内外能否闻到粪便味,G13_03,2,No,1508,True,3043,3333,49.55636,unweighted_file_counts
+2033_2682,IN,2011-02,2011-03,endline,fecal_odor_near_home,住宅内外能否闻到粪便味,G13_03,Sysmiss,,284,False,3043,3333,,unweighted_file_counts
+1242_7460,VN,2011,2011,endline,fecal_odor_near_home,能否闻到人或动物粪便味,G13_03,1,Yes,614,True,3147,3323,19.51065,unweighted_file_counts
+1242_7460,VN,2011,2011,endline,fecal_odor_near_home,能否闻到人或动物粪便味,G13_03,2,No,2533,True,3147,3323,80.48935,unweighted_file_counts
+1242_7460,VN,2011,2011,endline,fecal_odor_near_home,能否闻到人或动物粪便味,G13_03,Sysmiss,,176,False,3147,3323,,unweighted_file_counts
+6001_73,YE,2023-01,2023-03,round_2,drinking_water_smell_rating,饮用水气味评价，1 至 5 分,sec3_q08,1,Very poor,53,True,1455,1455,3.64261,unweighted_file_counts
+6001_73,YE,2023-01,2023-03,round_2,drinking_water_smell_rating,饮用水气味评价，1 至 5 分,sec3_q08,2,Somewhat poor,122,True,1455,1455,8.38488,unweighted_file_counts
+6001_73,YE,2023-01,2023-03,round_2,drinking_water_smell_rating,饮用水气味评价，1 至 5 分,sec3_q08,3,Neutral,799,True,1455,1455,54.91409,unweighted_file_counts
+6001_73,YE,2023-01,2023-03,round_2,drinking_water_smell_rating,饮用水气味评价，1 至 5 分,sec3_q08,4,Good,281,True,1455,1455,19.31271,unweighted_file_counts
+6001_73,YE,2023-01,2023-03,round_2,drinking_water_smell_rating,饮用水气味评价，1 至 5 分,sec3_q08,5,Very good,200,True,1455,1455,13.7457,unweighted_file_counts
+919_1013,ZA,2002,2002,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,q410odou,1,Yes,23399,True,26106,26218,89.63074,unweighted_file_counts
+919_1013,ZA,2002,2002,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,q410odou,2,No,2707,True,26106,26218,10.36926,unweighted_file_counts
+919_1013,ZA,2002,2002,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,q410odou,9,Unspecified,112,False,26106,26218,,unweighted_file_counts
+920_865,ZA,2003,2003,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,q414odou,1,Yes,23735,True,26249,26371,90.42249,unweighted_file_counts
+920_865,ZA,2003,2003,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,q414odou,2,No,2514,True,26249,26371,9.57751,unweighted_file_counts
+920_865,ZA,2003,2003,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,q414odou,9,Unspecified,122,False,26249,26371,,unweighted_file_counts
+922_970,ZA,2005,2005,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,q4344odo,1,Yes,24783,True,28076,28102,88.27112,unweighted_file_counts
+922_970,ZA,2005,2005,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,q4344odo,2,No,3293,True,28076,28102,11.72888,unweighted_file_counts
+922_970,ZA,2005,2005,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,q4344odo,9,Unspecified,26,False,28076,28102,,unweighted_file_counts
+923_1147,ZA,2006,2006,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,q4214odo,1,Yes,25000,True,27937,27999,89.48706,unweighted_file_counts
+923_1147,ZA,2006,2006,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,q4214odo,2,No,2937,True,27937,27999,10.51294,unweighted_file_counts
+923_1147,ZA,2006,2006,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,q4214odo,9,Unspecified,62,False,27937,27999,,unweighted_file_counts
+924_821,ZA,2007,2007,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,q4214odo,1,Yes,26408,True,29153,29236,90.58416,unweighted_file_counts
+924_821,ZA,2007,2007,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,q4214odo,2,No,2745,True,29153,29236,9.41584,unweighted_file_counts
+924_821,ZA,2007,2007,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,q4214odo,9,Unspecified,83,False,29153,29236,,unweighted_file_counts
+925_1125,ZA,2008,2008,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,q4214odo,1,Yes,22085,True,24257,24333,91.04588,unweighted_file_counts
+925_1125,ZA,2008,2008,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,q4214odo,2,No,2172,True,24257,24333,8.95412,unweighted_file_counts
+925_1125,ZA,2008,2008,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,q4214odo,9,Unspecified,76,False,24257,24333,,unweighted_file_counts
+926_395,ZA,2009,2009,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,q315odo,1,Yes,23352,True,25301,25303,92.29675,unweighted_file_counts
+926_395,ZA,2009,2009,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,q315odo,2,No,1949,True,25301,25303,7.70325,unweighted_file_counts
+926_395,ZA,2009,2009,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,q315odo,9,Unspecified,2,False,25301,25303,,unweighted_file_counts
+927_41,ZA,2010,2010,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,Q315Odo,1,Yes,23416,True,25389,25548,92.22892,unweighted_file_counts
+927_41,ZA,2010,2010,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,Q315Odo,2,No,1973,True,25389,25548,7.77108,unweighted_file_counts
+927_41,ZA,2010,2010,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,Q315Odo,9,Unspecified,159,False,25389,25548,,unweighted_file_counts
+2068_49,ZA,2013,2013,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,Q514Odo,1,Yes,23588,True,25691,25786,91.81425,unweighted_file_counts
+2068_49,ZA,2013,2013,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,Q514Odo,2,No,2103,True,25691,25786,8.18575,unweighted_file_counts
+2068_49,ZA,2013,2013,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,Q514Odo,9,Unspecified,95,False,25691,25786,,unweighted_file_counts
+2773_44,ZA,2015,2015,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,Q514Odo,1,Yes,19944,True,21495,21601,92.78437,unweighted_file_counts
+2773_44,ZA,2015,2015,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,Q514Odo,2,No,1551,True,21495,21601,7.21563,unweighted_file_counts
+2773_44,ZA,2015,2015,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,Q514Odo,3,Unspecified,0,False,21495,21601,,unweighted_file_counts
+2773_44,ZA,2015,2015,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,Q514Odo,9,,106,False,21495,21601,,unweighted_file_counts
+2879_531,ZA,2016,2016,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,Q514Odo,1,Yes,19566,True,21061,21218,92.90157,unweighted_file_counts
+2879_531,ZA,2016,2016,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,Q514Odo,2,No,1495,True,21061,21218,7.09843,unweighted_file_counts
+2879_531,ZA,2016,2016,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,Q514Odo,9,Unspecified,157,False,21061,21218,,unweighted_file_counts
+3512_44,ZA,2018,2018,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,Q514Odo,1,Yes,19324,True,20769,20908,93.04252,unweighted_file_counts
+3512_44,ZA,2018,2018,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,Q514Odo,2,No,1445,True,20769,20908,6.95748,unweighted_file_counts
+3512_44,ZA,2018,2018,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,Q514Odo,9,Unspecified,139,False,20769,20908,,unweighted_file_counts
+6792_632,ZA,2024,2024,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,WAT_QLT_smell,1,Yes,883,True,1000,1000,88.3,unweighted_file_counts|limited_1000_rows
+6792_632,ZA,2024,2024,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,WAT_QLT_smell,2,No,117,True,1000,1000,11.7,unweighted_file_counts|limited_1000_rows
+6792_632,ZA,2024,2024,annual,drinking_water_free_of_smell,饮用水是否无异味，肯定回答为无异味,WAT_QLT_smell,9,Unspecified,0,False,1000,1000,,unweighted_file_counts|limited_1000_rows

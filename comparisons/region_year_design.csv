@@ -1,0 +1,55 @@
+﻿record_year,comparison_region,eligible_mentions,supported_areas,supported_markets,same_source_region_year,same_source_fixed,drawn_areas,drawn_markets
+2017,Africa,57,2,2,57,57,2,2
+2017,Asia,618,6,6,57,57,6,6
+2017,Europe,6524,19,52,57,57,19,37
+2017,Latin America and the Caribbean,607,6,7,57,57,6,7
+2017,Northern America,776,2,11,57,57,2,11
+2017,Oceania,630,2,10,57,57,2,10
+2018,Africa,85,2,2,85,57,2,2
+2018,Asia,1018,6,6,85,57,6,6
+2018,Europe,9514,19,52,85,57,19,44
+2018,Latin America and the Caribbean,1099,6,7,85,57,6,7
+2018,Northern America,1263,2,11,85,57,2,11
+2018,Oceania,1038,2,10,85,57,2,10
+2019,Africa,146,2,2,146,57,2,2
+2019,Asia,1561,6,6,146,57,6,6
+2019,Europe,13763,19,52,146,57,19,50
+2019,Latin America and the Caribbean,1915,6,7,146,57,6,7
+2019,Northern America,1597,2,11,146,57,2,11
+2019,Oceania,1463,2,10,146,57,2,10
+2020,Africa,96,2,2,96,57,2,2
+2020,Asia,593,6,6,96,57,6,6
+2020,Europe,4714,19,52,96,57,19,45
+2020,Latin America and the Caribbean,1145,6,7,96,57,6,7
+2020,Northern America,845,2,11,96,57,2,11
+2020,Oceania,1200,2,10,96,57,2,10
+2021,Africa,157,2,2,157,57,2,2
+2021,Asia,587,6,6,157,57,6,6
+2021,Europe,9422,19,52,157,57,19,50
+2021,Latin America and the Caribbean,2114,6,7,157,57,6,7
+2021,Northern America,1849,2,11,157,57,2,11
+2021,Oceania,1512,2,10,157,57,2,10
+2022,Africa,318,2,2,318,57,2,2
+2022,Asia,1860,6,6,318,57,6,6
+2022,Europe,25137,19,52,318,57,19,52
+2022,Latin America and the Caribbean,5857,6,7,318,57,6,7
+2022,Northern America,2956,2,11,318,57,2,11
+2022,Oceania,3022,2,10,318,57,2,10
+2023,Africa,639,2,2,639,57,2,2
+2023,Asia,5128,6,6,639,57,6,6
+2023,Europe,45947,19,52,639,57,19,52
+2023,Latin America and the Caribbean,13402,6,7,639,57,6,7
+2023,Northern America,4567,2,11,639,57,2,11
+2023,Oceania,5394,2,10,639,57,2,10
+2024,Africa,962,2,2,962,57,2,2
+2024,Asia,8166,6,6,962,57,6,6
+2024,Europe,61224,19,52,962,57,19,52
+2024,Latin America and the Caribbean,20255,6,7,962,57,6,7
+2024,Northern America,4901,2,11,962,57,2,11
+2024,Oceania,6966,2,10,962,57,2,10
+2025,Africa,1509,2,2,1509,57,2,2
+2025,Asia,11610,6,6,1509,57,6,6
+2025,Europe,80026,19,52,1509,57,19,52
+2025,Latin America and the Caribbean,32796,6,7,1509,57,6,7
+2025,Northern America,6501,2,11,1509,57,2,11
+2025,Oceania,9402,2,10,1509,57,2,10

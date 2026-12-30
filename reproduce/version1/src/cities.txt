@@ -1,0 +1,43 @@
+bangkok|TH|Bangkok|Asia/Bangkok|thailand/central-thailand/bangkok/2026-09-22
+amsterdam|NL|Amsterdam|Europe/Amsterdam|the-netherlands/north-holland/amsterdam/2026-09-16
+taipei|TW|Taipei|Asia/Taipei|taiwan/northern-taiwan/taipei/2026-09-28
+tokyo|JP|Tokyo|Asia/Tokyo|japan/kant%C5%8D/tokyo/2026-09-25
+hongkong|HK|Hong Kong|Asia/Hong_Kong|china/hk/hong-kong/2026-09-20
+singapore|SG|Singapore|Asia/Singapore|singapore/sg/singapore/2026-09-23
+nairobi|KE|Nairobi|Africa/Nairobi|kenya/nairobi/nairobi/2026-09-14
+capetown|ZA|Cape Town|Africa/Johannesburg|south-africa/wc/cape-town/2026-09-23
+bogota|CO|Bogotá|America/Bogota|colombia/dc/bogot%C3%A1/2026-09-14
+buenosaires|AR|Buenos Aires|America/Argentina/Buenos_Aires|argentina/ciudad-aut%C3%B3noma-de-buenos-aires/buenos-aires/2026-09-23
+rio|BR|Rio de Janeiro|America/Sao_Paulo|brazil/rj/rio-de-janeiro/2026-09-22
+mexico|MX|Mexico City|America/Mexico_City|mexico/df/mexico-city/2026-09-23
+belize|BZ|Belize (national)|America/Belize|belize/bz/belize/2026-09-25
+toronto|CA|Toronto|America/Toronto|canada/on/toronto/2026-09-16
+sydney|AU|Sydney|Australia/Sydney|australia/nsw/sydney/2026-09-16
+istanbul|TR|Istanbul|Europe/Istanbul|turkey/marmara/istanbul/2026-09-25
+newzealand|NZ|New Zealand (national)||new-zealand/2026-11-01
+berlin|DE|Berlin|Europe/Berlin|germany/be/berlin/2026-09-19
+budapest|HU|Budapest|Europe/Budapest|hungary/k%C3%B6z%C3%A9p-magyarorsz%C3%A1g/budapest/2026-09-21
+copenhagen|DK|Copenhagen|Europe/Copenhagen|denmark/hovedstaden/copenhagen/2026-09-25
+dublin|IE|Dublin|Europe/Dublin|ireland/leinster/dublin/2026-09-17
+lisbon|PT|Lisbon|Europe/Lisbon|portugal/lisbon/lisbon/2026-09-19
+london|GB|London|Europe/London|united-kingdom/england/london/2026-09-17
+madrid|ES|Madrid|Europe/Madrid|spain/comunidad-de-madrid/madrid/2026-09-17
+paris|FR|Paris|Europe/Paris|france/ile-de-france/paris/2026-09-16
+rome|IT|Rome|Europe/Rome|italy/lazio/rome/2026-09-17
+stockholm|SE|Stockholm|Europe/Stockholm|sweden/stockholms-l%C3%A4n/stockholm/2026-09-25
+vienna|AT|Vienna|Europe/Vienna|austria/vienna/vienna/2026-09-17
+oslo|NO|Oslo|Europe/Oslo|norway/oslo/oslo/2026-09-25
+riga|LV|Riga|Europe/Riga|latvia/riga/riga/2026-09-25
+zurich|CH|Zurich|Europe/Zurich|switzerland/z%C3%BCrich/zurich/2026-09-25
+athens|GR|Athens|Europe/Athens|greece/attica/athens/2026-09-22
+nyc|US|New York City|America/New_York|united-states/ny/new-york-city/2026-09-14
+brussels|BE|Brussels|Europe/Brussels|belgium/bru/brussels/2026-09-20
+malta|MT|Malta (national)|Europe/Malta|malta/2026-09-21
+saopaulo|BR|São Paulo|America/Sao_Paulo|brazil/sp/s%C3%A3o-paulo/2026-09-14
+santiago|CL|Santiago|America/Santiago|chile/rm/santiago/2026-09-23
+portland|US|Portland|America/Los_Angeles|united-states/or/portland/2026-09-14
+sanfrancisco|US|San Francisco|America/Los_Angeles|united-states/ca/san-francisco/2026-09-14
+vancouver|CA|Vancouver|America/Vancouver|canada/bc/vancouver/2026-09-17
+porto|PT|Porto|Europe/Lisbon|portugal/norte/porto/2026-09-19
+barcelona|ES|Barcelona|Europe/Madrid|spain/catalonia/barcelona/2026-09-17
+prague|CZ|Prague|Europe/Prague|czech-republic/prague/prague/2026-09-20

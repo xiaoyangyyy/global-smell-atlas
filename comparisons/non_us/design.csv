@@ -1,0 +1,55 @@
+﻿comparison_region,record_year,candidates,same_source_region_year,same_source_fixed
+Africa,2017,57,57,57
+Africa,2018,85,85,57
+Africa,2019,146,146,57
+Africa,2020,96,96,57
+Africa,2021,157,157,57
+Africa,2022,318,318,57
+Africa,2023,639,639,57
+Africa,2024,962,962,57
+Africa,2025,1509,1509,57
+Asia,2017,618,57,57
+Asia,2018,1018,85,57
+Asia,2019,1561,146,57
+Asia,2020,593,96,57
+Asia,2021,587,157,57
+Asia,2022,1860,318,57
+Asia,2023,5128,639,57
+Asia,2024,8166,962,57
+Asia,2025,11610,1509,57
+Europe,2017,6524,57,57
+Europe,2018,9514,85,57
+Europe,2019,13763,146,57
+Europe,2020,4714,96,57
+Europe,2021,9422,157,57
+Europe,2022,25137,318,57
+Europe,2023,45947,639,57
+Europe,2024,61224,962,57
+Europe,2025,80026,1509,57
+Latin America and the Caribbean,2017,607,57,57
+Latin America and the Caribbean,2018,1099,85,57
+Latin America and the Caribbean,2019,1915,146,57
+Latin America and the Caribbean,2020,1145,96,57
+Latin America and the Caribbean,2021,2114,157,57
+Latin America and the Caribbean,2022,5857,318,57
+Latin America and the Caribbean,2023,13402,639,57
+Latin America and the Caribbean,2024,20255,962,57
+Latin America and the Caribbean,2025,32796,1509,57
+Northern America,2017,239,57,57
+Northern America,2018,486,85,57
+Northern America,2019,658,146,57
+Northern America,2020,332,96,57
+Northern America,2021,645,157,57
+Northern America,2022,1219,318,57
+Northern America,2023,2166,639,57
+Northern America,2024,2847,962,57
+Northern America,2025,4062,1509,57
+Oceania,2017,630,57,57
+Oceania,2018,1038,85,57
+Oceania,2019,1463,146,57
+Oceania,2020,1200,96,57
+Oceania,2021,1512,157,57
+Oceania,2022,3022,318,57
+Oceania,2023,5394,639,57
+Oceania,2024,6966,962,57
+Oceania,2025,9402,1509,57
